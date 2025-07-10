@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **file_dates**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html"
+  href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md"
   class="el">GetGitArchiveFileYears</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Public Member Functions](#pub-methods) \| [Protected
 Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Class Reference
 <div class="contents">
 
 File creation and last modification from git archive class.
-[More...](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -134,7 +134,7 @@ class="even memitem:a9b990f445a252efcc7ef2959f58a0f1a">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html#a9b990f445a252efcc7ef2959f58a0f1a"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md#a9b990f445a252efcc7ef2959f58a0f1a"
 class="el">__init__</a> (self, str file_path)</td>
 </tr>
 <tr class="odd memdesc:a9b990f445a252efcc7ef2959f58a0f1a">
@@ -150,7 +150,7 @@ class="odd memitem:ac90b9112de213d5aabe88b402076ce33">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html#ac90b9112de213d5aabe88b402076ce33"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md#ac90b9112de213d5aabe88b402076ce33"
 class="el">get_creation_year</a> (self)</td>
 </tr>
 <tr class="even memdesc:ac90b9112de213d5aabe88b402076ce33">
@@ -167,7 +167,7 @@ class="even memitem:a52344528b0ab4dbf225742708601f960">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html#a52344528b0ab4dbf225742708601f960"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md#a52344528b0ab4dbf225742708601f960"
 class="el">get_last_modification_year</a> (self)</td>
 </tr>
 <tr class="odd memdesc:a52344528b0ab4dbf225742708601f960">
@@ -184,7 +184,7 @@ class="odd memitem:ae9602bda576727a6701b0dd5e03ecfff">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html#ae9602bda576727a6701b0dd5e03ecfff"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md#ae9602bda576727a6701b0dd5e03ecfff"
 class="el">get_file_years</a> (self)</td>
 </tr>
 <tr class="even memdesc:ae9602bda576727a6701b0dd5e03ecfff">
@@ -358,4 +358,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

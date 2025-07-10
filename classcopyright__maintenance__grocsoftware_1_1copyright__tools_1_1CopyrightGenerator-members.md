@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"
   class="el">CopyrightGenerator</a>
 
 </div>
@@ -106,56 +106,56 @@ Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>,
 including all inherited members.
 
 |                                                                                                                                   |                                                                                                 |                                                                         |
 |-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#a9d0e98e6bbc9b0b255b6258cb58129c5"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#a9d0e98e6bbc9b0b255b6258cb58129c5"  
  class="el">__init__</a>(self, parser=None)                                                                                         | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             |                                                                         |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#a1b515fd5058fe1b24c19b7d5b656bc05"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#a1b515fd5058fe1b24c19b7d5b656bc05"  
  class="el">_getDefaultCopyrightMsg</a>(self, int createYear, int\|None lastModYear=None)                                           | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             | <span class="mlabel">protected</span>                                   |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#ae95f7f5b010e8edd5be8eefd16efcbf8"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#ae95f7f5b010e8edd5be8eefd16efcbf8"  
  class="el">_getNewCopyrightMsg</a>(self, int createYear, int\|None lastModYear=None)                                               | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             | <span class="mlabel">protected</span>                                   |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#acadd39e11f6b97443faf72e3d89cb161"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#acadd39e11f6b97443faf72e3d89cb161"  
  class="el">_isMultiYear</a>(int createYear, int\|None lastModYear)                                                                 | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             | <span class="mlabel">protected</span><span class="mlabel">static</span> |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#ad43ac1c728076968d0336088a1b01d52"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#ad43ac1c728076968d0336088a1b01d52"  
  class="el">addCopyrightOwner</a>(self, int createYear, int lastModYear, str newOwner)                                              | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             |                                                                         |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#a6b3d1009bf5cacc68ba17c8e6245d6b6"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#a6b3d1009bf5cacc68ba17c8e6245d6b6"  
  class="el">createCopyrightTransition</a>(self, int createYear, int transitionYear, int lastModYear, str newOwner)                  | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             |                                                                         |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#a23de574ea1d1147acc5c82629561dde0"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#a23de574ea1d1147acc5c82629561dde0"  
  class="el">createNewCopyright</a>(self, str owner, int createYear, int\|None lastModYear=None)                                     | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             |                                                                         |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#afead02531ffb266a07ae4c50d1319669"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#afead02531ffb266a07ae4c50d1319669"  
  class="el">getNewCopyrightMsg</a>(self, int createYear, int\|None lastModYear=None)                                                | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             |                                                                         |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html#a73d9c658d1513bd6699eaa8b43cf1cbc"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md#a73d9c658d1513bd6699eaa8b43cf1cbc"  
  class="el">parser</a>                                                                                                              | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.html"  
+                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightGenerator.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightGenerator</a>             |                                                                         |
 
 </div>
@@ -164,4 +164,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

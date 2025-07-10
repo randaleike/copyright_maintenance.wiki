@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
   class="el">SubTextMarker</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Public Member Functions](#pub-methods) \| [Public
 Attributes](#pub-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Reference
 <div class="contents">
 
 Regex trimmed substrng text and location information.
-[More...](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -134,7 +134,7 @@ class="even memitem:a486c5581e4a2973fd12106cd1eb9074c">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#a486c5581e4a2973fd12106cd1eb9074c"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#a486c5581e4a2973fd12106cd1eb9074c"
 class="el">__init__</a> (self, str new_text, int original_start)</td>
 </tr>
 <tr class="odd memdesc:a486c5581e4a2973fd12106cd1eb9074c">
@@ -151,7 +151,7 @@ class="odd memitem:a5a26cbff8df7e310ef558e97d44b464b">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#a5a26cbff8df7e310ef558e97d44b464b"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#a5a26cbff8df7e310ef558e97d44b464b"
 class="el">get_text</a> (self)</td>
 </tr>
 <tr class="even memdesc:a5a26cbff8df7e310ef558e97d44b464b">
@@ -167,7 +167,7 @@ class="even memitem:ae5501e4351bbe78bd368f9256f5ab277">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">int </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#ae5501e4351bbe78bd368f9256f5ab277"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#ae5501e4351bbe78bd368f9256f5ab277"
 class="el">get_start</a> (self)</td>
 </tr>
 <tr class="odd memdesc:ae5501e4351bbe78bd368f9256f5ab277">
@@ -184,7 +184,7 @@ class="odd memitem:aa2622dabca28d7e62c16b483f7de1a9c">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">int </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#aa2622dabca28d7e62c16b483f7de1a9c"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#aa2622dabca28d7e62c16b483f7de1a9c"
 class="el">get_end</a> (self)</td>
 </tr>
 <tr class="even memdesc:aa2622dabca28d7e62c16b483f7de1a9c">
@@ -400,4 +400,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **oscmdshell**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.html"
+  href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md"
   class="el">LinuxShell</a>
 
 </div>
@@ -95,7 +95,7 @@ No Matches
 <div class="summary">
 
 [Public Member Functions](#pub-methods) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell-members.md)
 
 </div>
 
@@ -114,7 +114,7 @@ copyright_maintenance_grocsoftware.oscmdshell.LinuxShell Class Reference
 <div class="contents">
 
 Linux shell version.
-[More...](classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -132,7 +132,7 @@ class="even memitem:a6155751233807012dab98ddb8e49b508">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.html#a6155751233807012dab98ddb8e49b508"
+href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md#a6155751233807012dab98ddb8e49b508"
 class="el">stream_edit</a> (self, str input_file_name, str searchregx,
 str replaceregx, str output_file_name=None)</td>
 </tr>
@@ -149,7 +149,7 @@ class="odd memitem:a9161cf9c7270fa92e9d734404f63a233">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.html#a9161cf9c7270fa92e9d734404f63a233"
+href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md#a9161cf9c7270fa92e9d734404f63a233"
 class="el">seach_file</a> (self, str input_file_name, str
 searchregx)</td>
 </tr>
@@ -266,4 +266,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

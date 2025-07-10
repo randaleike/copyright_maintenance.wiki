@@ -94,7 +94,7 @@ utility Namespace Reference
 
 <div class="contents">
 
-Common utility functions. [More...](namespaceutility.html#details)
+Common utility functions. [More...](namespaceutility.md#details)
 
 <span id="details"></span>
 
@@ -112,4 +112,4 @@ Common utility functions.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

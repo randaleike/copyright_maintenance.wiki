@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"
   class="el">CopyrightFinder</a>
 
 </div>
@@ -106,36 +106,36 @@ Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightFinder</a>,
 including all inherited members.
 
 |                                                                                                                                |                                                                                              |                                       |
 |--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#a392ded808cf0608471b1c497d78386a9"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#a392ded808cf0608471b1c497d78386a9"  
  class="el">__init__</a>(self, parser=None)                                                                                      | <a                                                                                           
-                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"  
+                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"  
                                                                                                                                   class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightFinder</a>             |                                       |
 | <a                                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#a92d3256f2123acd3a107117d406a2f76"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#a92d3256f2123acd3a107117d406a2f76"  
  class="el">_parser</a>                                                                                                          | <a                                                                                           
-                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"  
+                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"  
                                                                                                                                   class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightFinder</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#ab9134958f0545ba2dac0827b27e7806b"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#ab9134958f0545ba2dac0827b27e7806b"  
  class="el">findAllCopyrightMsg</a>(self, inputFile)                                                                             | <a                                                                                           
-                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"  
+                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"  
                                                                                                                                   class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightFinder</a>             |                                       |
 | <a                                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#a5e13423ab8e9e33219071e7c62c44110"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#a5e13423ab8e9e33219071e7c62c44110"  
  class="el">findCopyrightMsg</a>(self, inputFile)                                                                                | <a                                                                                           
-                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"  
+                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"  
                                                                                                                                   class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightFinder</a>             |                                       |
 | <a                                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#af62bb87517b73c3b47f8e20387e23564"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#af62bb87517b73c3b47f8e20387e23564"  
  class="el">findNextCopyrightMsg</a>(self, inputFile, int startOffset, int\|None endOffset=None)                                 | <a                                                                                           
-                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"  
+                                                                                                                                  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"  
                                                                                                                                   class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightFinder</a>             |                                       |
 
 </div>
@@ -144,4 +144,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

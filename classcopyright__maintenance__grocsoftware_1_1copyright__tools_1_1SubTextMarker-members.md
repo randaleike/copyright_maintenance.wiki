@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
   class="el">SubTextMarker</a>
 
 </div>
@@ -106,46 +106,46 @@ List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>,
 including all inherited members.
 
 |                                                                                                                              |                                                                                            |     |
 |------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-----|
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#a486c5581e4a2973fd12106cd1eb9074c"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#a486c5581e4a2973fd12106cd1eb9074c"  
  class="el">__init__</a>(self, str new_text, int original_start)                                                               | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#a858f96a6c6dc210f719ba076aff4f377"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#a858f96a6c6dc210f719ba076aff4f377"  
  class="el">end</a>                                                                                                            | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#aa2622dabca28d7e62c16b483f7de1a9c"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#aa2622dabca28d7e62c16b483f7de1a9c"  
  class="el">get_end</a>(self)                                                                                                  | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#ae5501e4351bbe78bd368f9256f5ab277"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#ae5501e4351bbe78bd368f9256f5ab277"  
  class="el">get_start</a>(self)                                                                                                | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#a5a26cbff8df7e310ef558e97d44b464b"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#a5a26cbff8df7e310ef558e97d44b464b"  
  class="el">get_text</a>(self)                                                                                                 | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#a93573e11c227ae36a793553e373f77d0"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#a93573e11c227ae36a793553e373f77d0"  
  class="el">start</a>                                                                                                          | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html#afa6c469637eab9a6ce4e748e203efc7a"  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md#afa6c469637eab9a6ce4e748e203efc7a"  
  class="el">text</a>                                                                                                           | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"  
+                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
 
 </div>
@@ -154,4 +154,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

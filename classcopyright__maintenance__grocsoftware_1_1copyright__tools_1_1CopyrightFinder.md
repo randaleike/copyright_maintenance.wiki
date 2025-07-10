@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md"
   class="el">CopyrightFinder</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Public Member Functions](#pub-methods) \| [Protected
 Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Reference
 <div class="contents">
 
 Copyright message finder class.
-[More...](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#details)
 
 <div class="dynheader">
 
@@ -137,7 +137,7 @@ alt="Inheritance graph" />
 
 </div>
 
-<span class="legend">\[[legend](graph_legend.html)\]</span>
+<span class="legend">\[[legend](graph_legend.md)\]</span>
 
 </div>
 
@@ -160,7 +160,7 @@ alt="Collaboration graph" />
 
 </div>
 
-<span class="legend">\[[legend](graph_legend.html)\]</span>
+<span class="legend">\[[legend](graph_legend.md)\]</span>
 
 </div>
 
@@ -180,7 +180,7 @@ class="even memitem:a392ded808cf0608471b1c497d78386a9">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#a392ded808cf0608471b1c497d78386a9"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#a392ded808cf0608471b1c497d78386a9"
 class="el">__init__</a> (self, parser=None)</td>
 </tr>
 <tr class="odd memdesc:a392ded808cf0608471b1c497d78386a9">
@@ -196,7 +196,7 @@ class="odd memitem:af62bb87517b73c3b47f8e20387e23564">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#af62bb87517b73c3b47f8e20387e23564"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#af62bb87517b73c3b47f8e20387e23564"
 class="el">findNextCopyrightMsg</a> (self, inputFile, int startOffset,
 int|None endOffset=None)</td>
 </tr>
@@ -214,7 +214,7 @@ class="even memitem:a5e13423ab8e9e33219071e7c62c44110">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#a5e13423ab8e9e33219071e7c62c44110"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#a5e13423ab8e9e33219071e7c62c44110"
 class="el">findCopyrightMsg</a> (self, inputFile)</td>
 </tr>
 <tr class="odd memdesc:a5e13423ab8e9e33219071e7c62c44110">
@@ -231,7 +231,7 @@ class="odd memitem:ab9134958f0545ba2dac0827b27e7806b">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.html#ab9134958f0545ba2dac0827b27e7806b"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightFinder.md#ab9134958f0545ba2dac0827b27e7806b"
 class="el">findAllCopyrightMsg</a> (self, inputFile)</td>
 </tr>
 <tr class="even memdesc:ab9134958f0545ba2dac0827b27e7806b">
@@ -445,4 +445,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

@@ -96,7 +96,7 @@ copyright_tools Namespace Reference
 
 Scan source files and find the copyright message, parse the copyright
 into it's component parts and generate updates copyright text.
-[More...](namespacecopyright__tools.html#details)
+[More...](namespacecopyright__tools.md#details)
 
 <span id="details"></span>
 
@@ -115,4 +115,4 @@ into it's component parts and generate updates copyright text.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

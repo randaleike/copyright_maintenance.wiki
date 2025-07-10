@@ -104,9 +104,9 @@ Here is a list of all documented namespaces with brief descriptions:
 
 |                                                                                                                                                                              |                                                                                                                                              |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">N</span></span><a href="namespacecopyright__maintenance.html" class="el"       
+| <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">N</span></span><a href="namespacecopyright__maintenance.md" class="el"       
  target="_self">copyright_maintenance</a>                                                                                                                                      | Utilities to get the creation and last modification years of a file                                                                          |
-| <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">N</span></span><a href="namespaceupcopyright__maintenancedate__copyright.html" 
+| <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">N</span></span><a href="namespaceupcopyright__maintenancedate__copyright.md" 
  class="el" target="_self">upcopyright_maintenancedate_copyright</a>                                                                                                           | Scan source files and update copyright years Scan the source files and update the copyright year in the header section of any modified files |
 
 </div>
@@ -117,4 +117,4 @@ Here is a list of all documented namespaces with brief descriptions:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

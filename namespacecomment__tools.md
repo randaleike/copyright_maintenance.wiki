@@ -95,7 +95,7 @@ comment_tools Namespace Reference
 <div class="contents">
 
 Comment block find and generate tools Scan source files to find comment
-block(s). [More...](namespacecomment__tools.html#details)
+block(s). [More...](namespacecomment__tools.md#details)
 
 <span id="details"></span>
 
@@ -116,4 +116,4 @@ Utility to generate new comment blocks
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

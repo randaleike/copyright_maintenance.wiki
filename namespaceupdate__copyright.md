@@ -95,7 +95,7 @@ update_copyright Namespace Reference
 <div class="contents">
 
 Scan source files and update copyright years.
-[More...](namespaceupdate__copyright.html#details)
+[More...](namespaceupdate__copyright.md#details)
 
 <span id="details"></span>
 
@@ -116,4 +116,4 @@ section of any modified files
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

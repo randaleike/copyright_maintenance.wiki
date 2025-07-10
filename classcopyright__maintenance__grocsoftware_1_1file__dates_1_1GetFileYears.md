@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **file_dates**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.html"
+  href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.md"
   class="el">GetFileYears</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Public Member Functions](#pub-methods) \| [Protected
 Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Reference
 <div class="contents">
 
 Get the file creation and last modification years for the file.
-[More...](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.md#details)
 
 <div class="dynheader">
 
@@ -137,7 +137,7 @@ alt="Inheritance graph" />
 
 </div>
 
-<span class="legend">\[[legend](graph_legend.html)\]</span>
+<span class="legend">\[[legend](graph_legend.md)\]</span>
 
 </div>
 
@@ -160,7 +160,7 @@ alt="Collaboration graph" />
 
 </div>
 
-<span class="legend">\[[legend](graph_legend.html)\]</span>
+<span class="legend">\[[legend](graph_legend.md)\]</span>
 
 </div>
 
@@ -180,7 +180,7 @@ class="even memitem:ad1a8246e62c0a1ba558e9c7fc2b1f590">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.html#ad1a8246e62c0a1ba558e9c7fc2b1f590"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.md#ad1a8246e62c0a1ba558e9c7fc2b1f590"
 class="el">__init__</a> (self, str filePath)</td>
 </tr>
 <tr class="odd memdesc:ad1a8246e62c0a1ba558e9c7fc2b1f590">
@@ -196,7 +196,7 @@ class="odd memitem:ab4eda70d0d71c3d29123f861f317e573">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.html#ab4eda70d0d71c3d29123f861f317e573"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileYears.md#ab4eda70d0d71c3d29123f861f317e573"
 class="el">getFileYears</a> (self)</td>
 </tr>
 <tr class="even memdesc:ab4eda70d0d71c3d29123f861f317e573">
@@ -314,4 +314,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

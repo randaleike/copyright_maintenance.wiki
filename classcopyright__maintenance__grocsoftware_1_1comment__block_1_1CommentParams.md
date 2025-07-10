@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **comment_block**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html"
+  href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md"
   class="el">CommentParams</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Static Public Member Functions](#pub-static-methods) \| [Static Public
 Attributes](#pub-static-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Reference
 <div class="contents">
 
 Comment marker definitions and static selection methods.
-[More...](classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -134,7 +134,7 @@ class="even memitem:adb4421e9fe6580b235e54c0ab2b4deac">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#adb4421e9fe6580b235e54c0ab2b4deac"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#adb4421e9fe6580b235e54c0ab2b4deac"
 class="el">get_comment_markers</a> (str filename)</td>
 </tr>
 <tr class="odd memdesc:adb4421e9fe6580b235e54c0ab2b4deac">
@@ -165,7 +165,7 @@ class="even memitem:a56ea57d11c210c751b2440841939b6a6">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#a56ea57d11c210c751b2440841939b6a6"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#a56ea57d11c210c751b2440841939b6a6"
 class="el">cCommentParms</a></td>
 </tr>
 <tr class="odd memdesc:a56ea57d11c210c751b2440841939b6a6">
@@ -182,7 +182,7 @@ class="odd memitem:a7f33d09e00ca67ef1e9d222aecc6fbee">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#a7f33d09e00ca67ef1e9d222aecc6fbee"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#a7f33d09e00ca67ef1e9d222aecc6fbee"
 class="el">pyCommentParms</a></td>
 </tr>
 <tr class="even memdesc:a7f33d09e00ca67ef1e9d222aecc6fbee">
@@ -198,7 +198,7 @@ class="even memitem:a6cf5f5507a5b4350d7d9b833e35f4cb7">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#a6cf5f5507a5b4350d7d9b833e35f4cb7"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#a6cf5f5507a5b4350d7d9b833e35f4cb7"
 class="el">shCommentParms</a></td>
 </tr>
 <tr class="odd memdesc:a6cf5f5507a5b4350d7d9b833e35f4cb7">
@@ -214,7 +214,7 @@ class="odd memitem:a50b0c0fafc9c33428184168e9ef01f5d">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#a50b0c0fafc9c33428184168e9ef01f5d"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#a50b0c0fafc9c33428184168e9ef01f5d"
 class="el">batCommentParms</a></td>
 </tr>
 <tr class="even memdesc:a50b0c0fafc9c33428184168e9ef01f5d">
@@ -230,7 +230,7 @@ class="even memitem:a98601989f38460214f3d69acee368770">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html#a98601989f38460214f3d69acee368770"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md#a98601989f38460214f3d69acee368770"
 class="el">commentBlockDelim</a></td>
 </tr>
 <tr class="odd memdesc:a98601989f38460214f3d69acee368770">
@@ -722,4 +722,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

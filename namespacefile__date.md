@@ -95,7 +95,7 @@ file_date Namespace Reference
 <div class="contents">
 
 Utilities to get the creation and last modification years of a file.
-[More...](namespacefile__date.html#details)
+[More...](namespacefile__date.md#details)
 
 <span id="details"></span>
 
@@ -115,4 +115,4 @@ Determine the creation date and last modification date of a given file.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

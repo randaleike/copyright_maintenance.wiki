@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md"
   class="el">CopyrightParse</a>
 
 </div>
@@ -97,7 +97,7 @@ No Matches
 [Public Member Functions](#pub-methods) \| [Public
 Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
 \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse-members.html)
+members](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse-members.md)
 
 </div>
 
@@ -117,7 +117,7 @@ Reference
 <div class="contents">
 
 Copyright parsing and new message class.
-[More...](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#details)
+[More...](classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#details)
 
 <div class="dynheader">
 
@@ -138,7 +138,7 @@ alt="Inheritance graph" />
 
 </div>
 
-<span class="legend">\[[legend](graph_legend.html)\]</span>
+<span class="legend">\[[legend](graph_legend.md)\]</span>
 
 </div>
 
@@ -158,7 +158,7 @@ class="even memitem:a1b26b86f222ecbeb562e4b32902ea05c">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a1b26b86f222ecbeb562e4b32902ea05c"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a1b26b86f222ecbeb562e4b32902ea05c"
 class="el">__init__</a> (self, str copyright_search_msg, str
 copyright_search_tag, str copyright_search_date, str
 copyright_owner_spec, bool use_unicode=False)</td>
@@ -176,7 +176,7 @@ class="odd memitem:a7a55631ff49806abdca25c9d3e4d2d81">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a7a55631ff49806abdca25c9d3e4d2d81"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a7a55631ff49806abdca25c9d3e4d2d81"
 class="el">is_copyright_text_valid</a> (self)</td>
 </tr>
 <tr class="even memdesc:a7a55631ff49806abdca25c9d3e4d2d81">
@@ -193,7 +193,7 @@ class="even memitem:aa920fe5cc63c3150011a54607ca616c5">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#aa920fe5cc63c3150011a54607ca616c5"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#aa920fe5cc63c3150011a54607ca616c5"
 class="el">get_copyright_text</a> (self)</td>
 </tr>
 <tr class="odd memdesc:aa920fe5cc63c3150011a54607ca616c5">
@@ -209,7 +209,7 @@ class="odd memitem:a3994e06c996d47e00901361ab7044a2d">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">list </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a3994e06c996d47e00901361ab7044a2d"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a3994e06c996d47e00901361ab7044a2d"
 class="el">get_copyright_dates</a> (self)</td>
 </tr>
 <tr class="even memdesc:a3994e06c996d47e00901361ab7044a2d">
@@ -226,7 +226,7 @@ class="even memitem:ad9bda5adbbf852413a664f2164e6c8b3">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#ad9bda5adbbf852413a664f2164e6c8b3"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#ad9bda5adbbf852413a664f2164e6c8b3"
 class="el">add_owner</a> (self, str new_owner)</td>
 </tr>
 <tr class="odd memdesc:ad9bda5adbbf852413a664f2164e6c8b3">
@@ -242,7 +242,7 @@ class="odd memitem:a9a4efd2febaaa90ce5809323f52c8f06">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a9a4efd2febaaa90ce5809323f52c8f06"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a9a4efd2febaaa90ce5809323f52c8f06"
 class="el">replace_owner</a> (self, str new_owner)</td>
 </tr>
 <tr class="even memdesc:a9a4efd2febaaa90ce5809323f52c8f06">
@@ -356,7 +356,7 @@ class="odd memitem:af4307df9fd5c090fca7c1a7e0dcd336f">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#af4307df9fd5c090fca7c1a7e0dcd336f"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#af4307df9fd5c090fca7c1a7e0dcd336f"
 class="el">copyright_text_valid</a></td>
 </tr>
 <tr class="even memdesc:af4307df9fd5c090fca7c1a7e0dcd336f">
@@ -486,10 +486,10 @@ Functions</h2></td>
 <tr id="r_a485b74936641d568baa50d4fbfdb8511"
 class="even memitem:a485b74936641d568baa50d4fbfdb8511">
 <td class="memItemLeft" style="text-align: right;" data-valign="top"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a485b74936641d568baa50d4fbfdb8511"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a485b74936641d568baa50d4fbfdb8511"
 class="el">_parse_eol_string</a> (self, str test_string, int
 base_index=0)</td>
 </tr>
@@ -505,10 +505,10 @@ substring.<br />
 <tr id="r_a71205c6e5298a2f1752b54276749b2f5"
 class="odd memitem:a71205c6e5298a2f1752b54276749b2f5">
 <td class="memItemLeft" style="text-align: right;" data-valign="top"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a71205c6e5298a2f1752b54276749b2f5"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a71205c6e5298a2f1752b54276749b2f5"
 class="el">_parse_owner_string</a> (self, str test_string, int
 base_index=0)</td>
 </tr>
@@ -524,10 +524,10 @@ substring.<br />
 <tr id="r_afa85380d3f5ef0bc0e5c6fa6894496c4"
 class="even memitem:afa85380d3f5ef0bc0e5c6fa6894496c4">
 <td class="memItemLeft" style="text-align: right;" data-valign="top"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#afa85380d3f5ef0bc0e5c6fa6894496c4"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#afa85380d3f5ef0bc0e5c6fa6894496c4"
 class="el">_parse_years</a> (self, str current_msg)</td>
 </tr>
 <tr class="odd memdesc:afa85380d3f5ef0bc0e5c6fa6894496c4">
@@ -543,7 +543,7 @@ class="odd memitem:a83ee410317e3b04e42666a3eb66055ee">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a83ee410317e3b04e42666a3eb66055ee"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a83ee410317e3b04e42666a3eb66055ee"
 class="el">_parse_copyright_components</a> (self, str current_msg)</td>
 </tr>
 <tr class="even memdesc:a83ee410317e3b04e42666a3eb66055ee">
@@ -560,12 +560,12 @@ class="even memitem:aceea5aefd79378d184f4c63d85c8792b">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#aceea5aefd79378d184f4c63d85c8792b"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#aceea5aefd79378d184f4c63d85c8792b"
 class="el">_check_components</a> (self, re.Match msg_marker, re.Match
 tag_marker, <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a> year_list, <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> owner)</td>
 </tr>
 <tr class="odd memdesc:aceea5aefd79378d184f4c63d85c8792b">
@@ -582,14 +582,14 @@ class="odd memitem:a1674d27143027ba706731fe228a60709">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a1674d27143027ba706731fe228a60709"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a1674d27143027ba706731fe228a60709"
 class="el">_set_parsed_copyright_data</a> (self, str current_msg,
 re.Match msg_marker, re.Match tag_marker, <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a> year_list, <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> owner, str sol_text, <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> eol_marker)</td>
 </tr>
 <tr class="even memdesc:a1674d27143027ba706731fe228a60709">
@@ -605,7 +605,7 @@ class="even memitem:ad217cd499f11633d88b112386ae0fa4e">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#ad217cd499f11633d88b112386ae0fa4e"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#ad217cd499f11633d88b112386ae0fa4e"
 class="el">_add_eol_text</a> (self, str new_copyright_msg)</td>
 </tr>
 <tr class="odd memdesc:ad217cd499f11633d88b112386ae0fa4e">
@@ -622,7 +622,7 @@ class="odd memitem:a11fdf5426e992e44861dceb5fb8b03d8">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html#a11fdf5426e992e44861dceb5fb8b03d8"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md#a11fdf5426e992e44861dceb5fb8b03d8"
 class="el">_build_copyright_year_string</a> (self, int create_year, int
 last_modify_year=None)</td>
 </tr>
@@ -687,7 +687,7 @@ Parameters
 | use_unicode           | (bool) - Set to true if unicode matching is required. Default is ASCII only processing                                 |
 
 Reimplemented in <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseEnglish.html#a93814114a047fd8b96dac0e85fbf3dbe"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseEnglish.md#a93814114a047fd8b96dac0e85fbf3dbe"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>.
 
 </div>
@@ -872,7 +872,7 @@ copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse._check_compone
 <td class="paramkey"></td>
 <td></td>
 <td class="paramtype"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a> </td>
 <td class="paramname"><em>year_list</em>,</td>
 </tr>
@@ -880,7 +880,7 @@ class="el">CopyrightYearsList</a> </td>
 <td class="paramkey"></td>
 <td></td>
 <td class="paramtype"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> </td>
 <td class="paramname"><em>owner</em> </td>
 </tr>
@@ -1008,7 +1008,7 @@ CopyrightYearsList object - List of copyright year matches
 <tbody>
 <tr class="odd">
 <td class="memname"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a>
 copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse._parse_eol_string</td>
 <td>(</td>
@@ -1085,7 +1085,7 @@ text.
 <tbody>
 <tr class="odd">
 <td class="memname"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a>
 copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse._parse_owner_string</td>
 <td>(</td>
@@ -1162,7 +1162,7 @@ valid owner string
 <tbody>
 <tr class="odd">
 <td class="memname"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a>
 copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse._parse_years</td>
 <td>(</td>
@@ -1255,7 +1255,7 @@ class="memname">copyright_maintenance_grocsoftware.copyright_tools.CopyrightPars
 <td class="paramkey"></td>
 <td></td>
 <td class="paramtype"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a> </td>
 <td class="paramname"><em>year_list</em>,</td>
 </tr>
@@ -1263,7 +1263,7 @@ class="el">CopyrightYearsList</a> </td>
 <td class="paramkey"></td>
 <td></td>
 <td class="paramtype"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> </td>
 <td class="paramname"><em>owner</em>,</td>
 </tr>
@@ -1277,7 +1277,7 @@ class="el">SubTextMarker</a> </td>
 <td class="paramkey"></td>
 <td></td>
 <td class="paramtype"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a> </td>
 <td class="paramname"><em>eol_marker</em> </td>
 </tr>
@@ -1497,4 +1497,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

@@ -104,52 +104,52 @@ Class Index
 
 <span id="letter_C">C</span>  
 <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.html"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md"
 class="el">CommentBlock</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.html"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentParams.md"
 class="el">CommentParams</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.html"
+href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md"
 class="el">CopyrightCommentBlock</a>
 (copyright_maintenance_grocsoftware.update_copyright)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__finder_1_1CopyrightFinder.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__finder_1_1CopyrightFinder.md"
 class="el">CopyrightFinder</a>
 (copyright_maintenance_grocsoftware.copyright_finder)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md"
 class="el">CopyrightGenerator</a>
 (copyright_maintenance_grocsoftware.copyright_generator)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParse.md"
 class="el">CopyrightParse</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseEnglish.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseEnglish.md"
 class="el">CopyrightParseEnglish</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder1.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder1.md"
 class="el">CopyrightParseOrder1</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"
 class="el">CopyrightParseOrder2</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightYearsList.md"
 class="el">CopyrightYearsList</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
@@ -157,12 +157,12 @@ class="el">CopyrightYearsList</a>
 
 <span id="letter_G">G</span>  
 <a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.html"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"
 class="el">GetFileSystemYears</a>
 (copyright_maintenance_grocsoftware.file_dates)
 
 <a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.html"
+href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetGitArchiveFileYears.md"
 class="el">GetGitArchiveFileYears</a>
 (copyright_maintenance_grocsoftware.file_dates)
 
@@ -170,7 +170,7 @@ class="el">GetGitArchiveFileYears</a>
 
 <span id="letter_L">L</span>  
 <a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.html"
+href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md"
 class="el">LinuxShell</a>
 (copyright_maintenance_grocsoftware.oscmdshell)
 
@@ -178,7 +178,7 @@ class="el">LinuxShell</a>
 
 <span id="letter_S">S</span>  
 <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
@@ -186,7 +186,7 @@ class="el">SubTextMarker</a>
 
 <span id="letter_T">T</span>  
 <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.html"
+href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"
 class="el">TextFileCommentBlock</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
@@ -194,7 +194,7 @@ class="el">TextFileCommentBlock</a>
 
 <span id="letter_W">W</span>  
 <a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell.html"
+href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell.md"
 class="el">WindowsPowerShell</a>
 (copyright_maintenance_grocsoftware.oscmdshell)
 
@@ -206,4 +206,4 @@ class="el">WindowsPowerShell</a>
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

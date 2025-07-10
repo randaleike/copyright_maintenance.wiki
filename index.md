@@ -86,7 +86,7 @@ No Matches
 
 <div class="title">
 
-<a href="namespacecopyright__maintenance.html" class="el"
+<a href="namespacecopyright__maintenance.md" class="el"
 title="Utilities to get the creation and last modification years of a file.">copyright_maintenance</a>
 
 </div>
@@ -134,4 +134,4 @@ project](https://github.com/randaleike/copyright_maintenance/master/CONTRIBUTING
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>

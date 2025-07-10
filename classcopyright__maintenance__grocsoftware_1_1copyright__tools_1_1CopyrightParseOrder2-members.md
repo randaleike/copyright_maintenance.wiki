@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"
+  href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"
   class="el">CopyrightParseOrder2</a>
 
 </div>
@@ -106,46 +106,46 @@ Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"
+href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>,
 including all inherited members.
 
 |                                                                                                                                                   |                                                                                                   |                                       |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html#a29eb3c89b8da597489f40b0df68c376e"                
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md#a29eb3c89b8da597489f40b0df68c376e"                
  class="el">_create_copyright_msg</a>(self, str owner, str copyright_msg_text, str copyright_tag_text, int create_year, int last_modify_year=None)  | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html#a0a6ea2c85fdd7fe9573ba9899d06fc20"                
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md#a0a6ea2c85fdd7fe9573ba9899d06fc20"                
  class="el">_find_owner_start</a>(self, str copyright_string, int copyright_start)                                                                  | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html#acf8dea9d4764b47ed26a0a4842f61598"                
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md#acf8dea9d4764b47ed26a0a4842f61598"                
  class="el">build_new_copyright_msg</a>(self, int create_year, int last_modify_year=None, bool add_start_end=False)                                 | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             |                                       |
 | **copyright_text_msg** (defined in <a                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"                                                  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"                                                  
  class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>)                                                            | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             |                                       |
 | **copyright_text_tag** (defined in <a                                                                                                             
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"                                                  
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"                                                  
  class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>)                                                            | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             |                                       |
 | <a                                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html#a1210f1bd4ac67c22a0b5546a60d46df9"                
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md#a1210f1bd4ac67c22a0b5546a60d46df9"                
  class="el">is_copyright_line</a>(self, str copyright_string)                                                                                       | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             |                                       |
 | <a                                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html#a9946928d3671e9eeb7844b0d17ca22e2"                
+ href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md#a9946928d3671e9eeb7844b0d17ca22e2"                
  class="el">parse_copyright_msg</a>(self, str copyright_string)                                                                                     | <a                                                                                                
-                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.html"  
+                                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1copyright__tools_1_1CopyrightParseOrder2.md"  
                                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>             |                                       |
 
 </div>
@@ -154,4 +154,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.html) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
