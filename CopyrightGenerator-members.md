@@ -14,11 +14,11 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-Loading...
 
-Searching...
 
-No Matches
+
+
+
 
 -   **copyright\_maintenance\_grocsoftware**
 -   **copyright\_generator**

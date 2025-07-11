@@ -14,11 +14,11 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-Loading...
 
-Searching...
 
-No Matches
+
+
+
 
 Here is a list of all documented class members with links to the class
 documentation for each member:

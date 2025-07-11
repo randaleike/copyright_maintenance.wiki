@@ -14,11 +14,11 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-Loading...
 
-Searching...
 
-No Matches
+
+
+
 
 upcopyright\_maintenancedate\_copyright Namespace Reference
 
