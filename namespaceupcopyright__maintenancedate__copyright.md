@@ -97,7 +97,7 @@ upcopyright_maintenancedate_copyright Namespace Reference
 
 Scan source files and update copyright years Scan the source files and
 update the copyright year in the header section of any modified files.
-[More...](namespaceupcopyright__maintenancedate__copyright.md#details)
+[More...](namespaceupcopyright__maintenancedate__copyright#details)
 
 <span id="details"></span>
 
@@ -116,4 +116,4 @@ update the copyright year in the header section of any modified files.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

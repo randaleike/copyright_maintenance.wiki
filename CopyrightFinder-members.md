@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_finder**
 - <a
-  href="CopyrightFinder.md"
+  href="CopyrightFinder"
   class="el">CopyrightFinder</a>
 
 </div>
@@ -106,36 +106,36 @@ Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="CopyrightFinder.md"
+href="CopyrightFinder"
 class="el">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>,
 including all inherited members.
 
 |                                                                                                                                 |                                                                                               |                                       |
 |---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                              
- href="CopyrightFinder.md#a08e2d54030a5d7083e847fb7feb4693b"  
+ href="CopyrightFinder#a08e2d54030a5d7083e847fb7feb4693b"  
  class="el">__init__</a>(self, parser=None)                                                                                       | <a                                                                                            
-                                                                                                                                   href="CopyrightFinder.md"  
+                                                                                                                                   href="CopyrightFinder"  
                                                                                                                                    class="el">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>             |                                       |
 | <a                                                                                                                              
- href="CopyrightFinder.md#ab78299843d6b2766e2023087f06cc075"  
+ href="CopyrightFinder#ab78299843d6b2766e2023087f06cc075"  
  class="el">_parser</a>                                                                                                           | <a                                                                                            
-                                                                                                                                   href="CopyrightFinder.md"  
+                                                                                                                                   href="CopyrightFinder"  
                                                                                                                                    class="el">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                              
- href="CopyrightFinder.md#a772665fcafc0c68428041eb5d346e0f7"  
+ href="CopyrightFinder#a772665fcafc0c68428041eb5d346e0f7"  
  class="el">find_all_copyright_msg</a>(self, input_file)                                                                          | <a                                                                                            
-                                                                                                                                   href="CopyrightFinder.md"  
+                                                                                                                                   href="CopyrightFinder"  
                                                                                                                                    class="el">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>             |                                       |
 | <a                                                                                                                              
- href="CopyrightFinder.md#ae8d21246592c765be6127942a3fbe37f"  
+ href="CopyrightFinder#ae8d21246592c765be6127942a3fbe37f"  
  class="el">find_copyright_msg</a>(self, input_file)                                                                              | <a                                                                                            
-                                                                                                                                   href="CopyrightFinder.md"  
+                                                                                                                                   href="CopyrightFinder"  
                                                                                                                                    class="el">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>             |                                       |
 | <a                                                                                                                              
- href="CopyrightFinder.md#a73f0f672d5b9b1aa27004a2bb12e1cd7"  
+ href="CopyrightFinder#a73f0f672d5b9b1aa27004a2bb12e1cd7"  
  class="el">find_next_copyright_msg</a>(self, input_file, int start_offset, int end_offset=None)                                  | <a                                                                                            
-                                                                                                                                   href="CopyrightFinder.md"  
+                                                                                                                                   href="CopyrightFinder"  
                                                                                                                                    class="el">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>             |                                       |
 
 </div>
@@ -144,4 +144,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

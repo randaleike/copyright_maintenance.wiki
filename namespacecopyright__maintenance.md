@@ -96,7 +96,7 @@ copyright_maintenance Namespace Reference
 <div class="contents">
 
 Utilities to get the creation and last modification years of a file.
-[More...](namespacecopyright__maintenance.md#details)
+[More...](namespacecopyright__maintenance#details)
 
 <span id="details"></span>
 
@@ -136,4 +136,4 @@ into it's component parts and generate updates copyright text
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

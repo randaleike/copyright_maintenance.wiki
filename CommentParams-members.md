@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **comment_block**
 - <a
-  href="CommentParams.md"
+  href="CommentParams"
   class="el">CommentParams</a>
 
 </div>
@@ -106,41 +106,41 @@ List
 <div class="contents">
 
 This is the complete list of members for <a
-href="CommentParams.md"
+href="CommentParams"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>,
 including all inherited members.
 
 |                                                                                                                            |                                                                                          |                                    |
 |----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|------------------------------------|
 | <a                                                                                                                         
- href="CommentParams.md#a50b0c0fafc9c33428184168e9ef01f5d"  
+ href="CommentParams#a50b0c0fafc9c33428184168e9ef01f5d"  
  class="el">batCommentParms</a>                                                                                              | <a                                                                                       
-                                                                                                                              href="CommentParams.md"  
+                                                                                                                              href="CommentParams"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>             | <span class="mlabel">static</span> |
 | <a                                                                                                                         
- href="CommentParams.md#a56ea57d11c210c751b2440841939b6a6"  
+ href="CommentParams#a56ea57d11c210c751b2440841939b6a6"  
  class="el">cCommentParms</a>                                                                                                | <a                                                                                       
-                                                                                                                              href="CommentParams.md"  
+                                                                                                                              href="CommentParams"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>             | <span class="mlabel">static</span> |
 | <a                                                                                                                         
- href="CommentParams.md#a98601989f38460214f3d69acee368770"  
+ href="CommentParams#a98601989f38460214f3d69acee368770"  
  class="el">commentBlockDelim</a>                                                                                            | <a                                                                                       
-                                                                                                                              href="CommentParams.md"  
+                                                                                                                              href="CommentParams"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>             | <span class="mlabel">static</span> |
 | <a                                                                                                                         
- href="CommentParams.md#adb4421e9fe6580b235e54c0ab2b4deac"  
+ href="CommentParams#adb4421e9fe6580b235e54c0ab2b4deac"  
  class="el">get_comment_markers</a>(str filename)                                                                            | <a                                                                                       
-                                                                                                                              href="CommentParams.md"  
+                                                                                                                              href="CommentParams"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>             | <span class="mlabel">static</span> |
 | <a                                                                                                                         
- href="CommentParams.md#a7f33d09e00ca67ef1e9d222aecc6fbee"  
+ href="CommentParams#a7f33d09e00ca67ef1e9d222aecc6fbee"  
  class="el">pyCommentParms</a>                                                                                               | <a                                                                                       
-                                                                                                                              href="CommentParams.md"  
+                                                                                                                              href="CommentParams"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>             | <span class="mlabel">static</span> |
 | <a                                                                                                                         
- href="CommentParams.md#a6cf5f5507a5b4350d7d9b833e35f4cb7"  
+ href="CommentParams#a6cf5f5507a5b4350d7d9b833e35f4cb7"  
  class="el">shCommentParms</a>                                                                                               | <a                                                                                       
-                                                                                                                              href="CommentParams.md"  
+                                                                                                                              href="CommentParams"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>             | <span class="mlabel">static</span> |
 
 </div>
@@ -149,4 +149,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

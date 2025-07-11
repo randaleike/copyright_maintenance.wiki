@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **comment_block**
 - <a
-  href="CommentBlock.md"
+  href="CommentBlock"
   class="el">CommentBlock</a>
 
 </div>
@@ -97,7 +97,7 @@ No Matches
 [Public Member Functions](#pub-methods) \| [Public
 Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
 \| [Protected Attributes](#pro-attribs) \| [List of all
-members](CommentBlock-members.md)
+members](CommentBlock-members)
 
 </div>
 
@@ -117,7 +117,7 @@ Reference
 <div class="contents">
 
 Identify the start and end of a comment block.
-[More...](CommentBlock.md#details)
+[More...](CommentBlock#details)
 
 <div class="dynheader">
 
@@ -138,7 +138,7 @@ alt="Inheritance graph" />
 
 </div>
 
-<span class="legend">\[[legend](graph_legend.md)\]</span>
+<span class="legend">\[[legend](graph_legend)\]</span>
 
 </div>
 
@@ -158,7 +158,7 @@ class="even memitem:aa0ec13b9b779b6a37f2a4b6e29a12649">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="CommentBlock.md#aa0ec13b9b779b6a37f2a4b6e29a12649"
+href="CommentBlock#aa0ec13b9b779b6a37f2a4b6e29a12649"
 class="el">__init__</a> (self, input_file, dict
 comment_markers=None)</td>
 </tr>
@@ -175,7 +175,7 @@ class="odd memitem:a18bf69dd1ed8de0b1224cce62327b2b1">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="CommentBlock.md#a18bf69dd1ed8de0b1224cce62327b2b1"
+href="CommentBlock#a18bf69dd1ed8de0b1224cce62327b2b1"
 class="el">is_current_line_comment_start</a> (self, str
 current_line)</td>
 </tr>
@@ -193,7 +193,7 @@ class="even memitem:a9ea821a6a3d20877a7c0e724e5a6d473">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="CommentBlock.md#a9ea821a6a3d20877a7c0e724e5a6d473"
+href="CommentBlock#a9ea821a6a3d20877a7c0e724e5a6d473"
 class="el">is_current_line_comment_end</a> (self, str current_line)</td>
 </tr>
 <tr class="odd memdesc:a9ea821a6a3d20877a7c0e724e5a6d473">
@@ -210,7 +210,7 @@ class="odd memitem:acb303d68ad3dd6289199e43fe187aa8f">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="CommentBlock.md#acb303d68ad3dd6289199e43fe187aa8f"
+href="CommentBlock#acb303d68ad3dd6289199e43fe187aa8f"
 class="el">find_next_comment_block</a> (self)</td>
 </tr>
 <tr class="even memdesc:acb303d68ad3dd6289199e43fe187aa8f">
@@ -322,7 +322,7 @@ class="even memitem:aeb8a215eb794f263252564bb6622a05f">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="CommentBlock.md#aeb8a215eb794f263252564bb6622a05f"
+href="CommentBlock#aeb8a215eb794f263252564bb6622a05f"
 class="el">_is_previous_line_comment_start</a> (self, str previous_line,
 str current_line)</td>
 </tr>
@@ -340,7 +340,7 @@ class="odd memitem:ad113ae023cf7462288dcada616b988cc">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="CommentBlock.md#ad113ae023cf7462288dcada616b988cc"
+href="CommentBlock#ad113ae023cf7462288dcada616b988cc"
 class="el">_is_previous_line_comment_end</a> (self, str previous_line,
 str current_line)</td>
 </tr>
@@ -426,7 +426,7 @@ Parameters
 | comment_markers | (CommentBlockDelim element): Comment deliminter markers for the input file type. |
 
 Reimplemented in <a
-href="CopyrightCommentBlock.md#a3ca86a2eaa85293a79945de9eabb520e"
+href="CopyrightCommentBlock#a3ca86a2eaa85293a79945de9eabb520e"
 class="el">copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock</a>.
 
 </div>
@@ -686,4 +686,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

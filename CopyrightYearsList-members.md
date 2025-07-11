@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_tools**
 - <a
-  href="copyright__tools_1_1CopyrightYearsList.md"
+  href="copyright__tools_1_1CopyrightYearsList"
   class="el">CopyrightYearsList</a>
 
 </div>
@@ -106,71 +106,71 @@ Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="copyright__tools_1_1CopyrightYearsList.md"
+href="copyright__tools_1_1CopyrightYearsList"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>,
 including all inherited members.
 
 |                                                                                                                                   |                                                                                                 |                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#aa12f417a1aad2ed6ec316d82280e7cd1"  
+ href="copyright__tools_1_1CopyrightYearsList#aa12f417a1aad2ed6ec316d82280e7cd1"  
  class="el">__init__</a>(self, str year_string, str year_regex, int base_index=0)                                                   | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a32a20bc7d2d456d31d34840932fe4665"  
+ href="copyright__tools_1_1CopyrightYearsList#a32a20bc7d2d456d31d34840932fe4665"  
  class="el">_end</a>                                                                                                                | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#abba22c59763589f950f1ad97514b37c4"  
+ href="copyright__tools_1_1CopyrightYearsList#abba22c59763589f950f1ad97514b37c4"  
  class="el">_intyears</a>                                                                                                           | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a5f609afe2a55bd5ff3a95ed1f8ada8da"  
+ href="copyright__tools_1_1CopyrightYearsList#a5f609afe2a55bd5ff3a95ed1f8ada8da"  
  class="el">_parse_year_from_date_str</a>(self, str year_str)                                                                       | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a3c4992b7f3f8324b8e3db53cd8056485"  
+ href="copyright__tools_1_1CopyrightYearsList#a3c4992b7f3f8324b8e3db53cd8056485"  
  class="el">_start</a>                                                                                                              | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a1011ceacabf9d755ea525ecfea146591"  
+ href="copyright__tools_1_1CopyrightYearsList#a1011ceacabf9d755ea525ecfea146591"  
  class="el">_years</a>                                                                                                              | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#ae772a59908649892a040952b5b22bfb4"  
+ href="copyright__tools_1_1CopyrightYearsList#ae772a59908649892a040952b5b22bfb4"  
  class="el">get_ending_string_index</a>(self)                                                                                       | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a25f2e922163ff1d2108313e6b499dce0"  
+ href="copyright__tools_1_1CopyrightYearsList#a25f2e922163ff1d2108313e6b499dce0"  
  class="el">get_first_entry</a>(self)                                                                                               | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a3d203be975b1561b0dde46d1dc671ba0"  
+ href="copyright__tools_1_1CopyrightYearsList#a3d203be975b1561b0dde46d1dc671ba0"  
  class="el">get_last_entry</a>(self)                                                                                                | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a0c8d57480fbc6c7b9e46a025ed6821c7"  
+ href="copyright__tools_1_1CopyrightYearsList#a0c8d57480fbc6c7b9e46a025ed6821c7"  
  class="el">get_numeric_year_list</a>(self)                                                                                         | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#a71a6d485d3667b04327a6dd1229acd91"  
+ href="copyright__tools_1_1CopyrightYearsList#a71a6d485d3667b04327a6dd1229acd91"  
  class="el">get_starting_string_index</a>(self)                                                                                     | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 | <a                                                                                                                                
- href="copyright__tools_1_1CopyrightYearsList.md#aa26509ea624463cfabe866b64bc48610"  
+ href="copyright__tools_1_1CopyrightYearsList#aa26509ea624463cfabe866b64bc48610"  
  class="el">is_valid</a>(self)                                                                                                      | <a                                                                                              
-                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList.md"  
+                                                                                                                                     href="copyright__tools_1_1CopyrightYearsList"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>             |                                       |
 
 </div>
@@ -179,4 +179,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

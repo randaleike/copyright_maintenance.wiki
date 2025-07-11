@@ -96,7 +96,7 @@ Class Hierarchy
 
 <div class="textblock">
 
-[Go to the graphical class hierarchy](inherits.md)
+[Go to the graphical class hierarchy](inherits)
 
 This inheritance list is sorted roughly, but not completely,
 alphabetically:
@@ -115,67 +115,67 @@ alphabetically:
 |                                                                                                                                                                                          |                                                                                                          |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | <span style="width:0px;display:inline-block;"> </span><span id="arr_0_" class="arrow" onclick="toggleFolder('0_')">▼</span><span class="icona"><span class="icon">C</span></span><a      
- href="CommentBlock.md"                                                                                                   
+ href="CommentBlock"                                                                                                   
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>                                                                                                          | Identify the start and end of a comment block                                                            |
 | <span style="width:32px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="CopyrightCommentBlock.md"                                                                                       
+ href="CopyrightCommentBlock"                                                                                       
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock</a>                                                                                              | Identify the start and end of a comment blocks and determine if the copyright message is in the block(s) |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="CommentParams.md"                                                                                                  
+ href="CommentParams"                                                                                                  
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.comment_block.CommentParams</a>                                                                                                         | Comment marker definitions and static selection methods                                                  |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="CopyrightFinder.md"                                                                                             
+ href="CopyrightFinder"                                                                                             
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder</a>                                                                                                    | Copyright message finder class                                                                           |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="CopyrightGenerator.md"                                                                                       
+ href="CopyrightGenerator"                                                                                       
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator</a>                                                                                              | Copyright message generator                                                                              |
 | <span style="width:0px;display:inline-block;"> </span><span id="arr_4_" class="arrow" onclick="toggleFolder('4_')">▼</span><span class="icona"><span class="icon">C</span></span><a      
- href="copyright__tools_1_1CopyrightParse.md"                                                                                               
+ href="copyright__tools_1_1CopyrightParse"                                                                                               
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse</a>                                                                                                      | Copyright parsing and new message class                                                                  |
 | <span style="width:16px;display:inline-block;"> </span><span id="arr_4_0_" class="arrow" onclick="toggleFolder('4_0_')">▼</span><span class="icona"><span class="icon">C</span></span><a 
- href="copyright__tools_1_1CopyrightParseOrder1.md"                                                                                         
+ href="copyright__tools_1_1CopyrightParseOrder1"                                                                                         
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder1</a>                                                                                                | Copyright order parsing and new message class                                                            |
 | <span style="width:48px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="copyright__tools_1_1CopyrightParseEnglish.md"                                                                                        
+ href="copyright__tools_1_1CopyrightParseEnglish"                                                                                        
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>                                                                                               | English copyright parsing and new message class                                                          |
 | <span style="width:32px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="copyright__tools_1_1CopyrightParseOrder2.md"                                                                                         
+ href="copyright__tools_1_1CopyrightParseOrder2"                                                                                         
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseOrder2</a>                                                                                                | Copyright order parsing and new message class                                                            |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="copyright__tools_1_1CopyrightYearsList.md"                                                                                           
+ href="copyright__tools_1_1CopyrightYearsList"                                                                                           
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList</a>                                                                                                  | Parse dates return data structure                                                                        |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="GetFileSystemYears.md"                                                                                                
+ href="GetFileSystemYears"                                                                                                
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>                                                                                                       | File system creation and last modification identification class                                          |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="GetGitArchiveFileYears.md"                                                                                            
+ href="GetGitArchiveFileYears"                                                                                            
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears</a>                                                                                                   | File creation and last modification from git archive class                                               |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="LinuxShell.md"                                                                                                         
+ href="LinuxShell"                                                                                                         
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>                                                                                                               | Linux shell version                                                                                      |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="copyright__tools_1_1SubTextMarker.md"                                                                                                
+ href="copyright__tools_1_1SubTextMarker"                                                                                                
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>                                                                                                       | Regex trimmed substrng text and location information                                                     |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="TextFileCommentBlock.md"                                                                                           
+ href="TextFileCommentBlock"                                                                                           
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>                                                                                                  | Identify the start and end of a comment text block                                                       |
 | <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">C</span></span><a                                                                          
- href="WindowsPowerShell.md"                                                                                                  
+ href="WindowsPowerShell"                                                                                                  
  class="el"                                                                                                                                                                                
  target="_self">copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell</a>                                                                                                        | Windows shell version                                                                                    |
 
@@ -187,4 +187,4 @@ alphabetically:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

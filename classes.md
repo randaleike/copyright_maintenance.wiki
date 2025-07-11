@@ -102,99 +102,99 @@ Class Index
 
 <div class="classindex">
 
-<span id="letter_C">C</span>
+<span id="letter_C">C</span>  
 <a
 href="CommentBlock"
 class="el">CommentBlock</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
 <a
-href="CommentParams.md"
+href="CommentParams"
 class="el">CommentParams</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
 <a
-href="CopyrightCommentBlock.md"
+href="CopyrightCommentBlock"
 class="el">CopyrightCommentBlock</a>
 (copyright_maintenance_grocsoftware.update_copyright)
 
 <a
-href="CopyrightFinder.md"
+href="CopyrightFinder"
 class="el">CopyrightFinder</a>
 (copyright_maintenance_grocsoftware.copyright_finder)
 
 <a
-href="CopyrightGenerator.md"
+href="CopyrightGenerator"
 class="el">CopyrightGenerator</a>
 (copyright_maintenance_grocsoftware.copyright_generator)
 
 <a
-href="copyright__tools_1_1CopyrightParse.md"
+href="copyright__tools_1_1CopyrightParse"
 class="el">CopyrightParse</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="copyright__tools_1_1CopyrightParseEnglish.md"
+href="copyright__tools_1_1CopyrightParseEnglish"
 class="el">CopyrightParseEnglish</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="copyright__tools_1_1CopyrightParseOrder1.md"
+href="copyright__tools_1_1CopyrightParseOrder1"
 class="el">CopyrightParseOrder1</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="copyright__tools_1_1CopyrightParseOrder2.md"
+href="copyright__tools_1_1CopyrightParseOrder2"
 class="el">CopyrightParseOrder2</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <a
-href="copyright__tools_1_1CopyrightYearsList.md"
+href="copyright__tools_1_1CopyrightYearsList"
 class="el">CopyrightYearsList</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <!-- -->
 
-<span id="letter_G">G</span>
+<span id="letter_G">G</span>  
 <a
-href="GetFileSystemYears.md"
+href="GetFileSystemYears"
 class="el">GetFileSystemYears</a>
 (copyright_maintenance_grocsoftware.file_dates)
 
 <a
-href="GetGitArchiveFileYears.md"
+href="GetGitArchiveFileYears"
 class="el">GetGitArchiveFileYears</a>
 (copyright_maintenance_grocsoftware.file_dates)
 
 <!-- -->
 
-<span id="letter_L">L</span>
+<span id="letter_L">L</span>  
 <a
-href="LinuxShell.md"
+href="LinuxShell"
 class="el">LinuxShell</a>
 (copyright_maintenance_grocsoftware.oscmdshell)
 
 <!-- -->
 
-<span id="letter_S">S</span>
+<span id="letter_S">S</span>  
 <a
-href="copyright__tools_1_1SubTextMarker.md"
+href="copyright__tools_1_1SubTextMarker"
 class="el">SubTextMarker</a>
 (copyright_maintenance_grocsoftware.copyright_tools)
 
 <!-- -->
 
-<span id="letter_T">T</span>
+<span id="letter_T">T</span>  
 <a
-href="TextFileCommentBlock.md"
+href="TextFileCommentBlock"
 class="el">TextFileCommentBlock</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
 <!-- -->
 
-<span id="letter_W">W</span>
+<span id="letter_W">W</span>  
 <a
-href="WindowsPowerShell.md"
+href="WindowsPowerShell"
 class="el">WindowsPowerShell</a>
 (copyright_maintenance_grocsoftware.oscmdshell)
 
@@ -206,4 +206,4 @@ class="el">WindowsPowerShell</a>
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

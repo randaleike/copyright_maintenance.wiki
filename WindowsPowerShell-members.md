@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **oscmdshell**
 - <a
-  href="WindowsPowerShell.md"
+  href="WindowsPowerShell"
   class="el">WindowsPowerShell</a>
 
 </div>
@@ -106,31 +106,31 @@ List
 <div class="contents">
 
 This is the complete list of members for <a
-href="WindowsPowerShell.md"
+href="WindowsPowerShell"
 class="el">copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell</a>,
 including all inherited members.
 
 |                                                                                                                            |                                                                                          |                                       |
 |----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                         
- href="WindowsPowerShell.md#af269a1598e430216034056b862cbe60b"  
+ href="WindowsPowerShell#af269a1598e430216034056b862cbe60b"  
  class="el">__init__</a>(self)                                                                                               | <a                                                                                       
-                                                                                                                              href="WindowsPowerShell.md"  
+                                                                                                                              href="WindowsPowerShell"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell</a>            |                                       |
 | <a                                                                                                                         
- href="WindowsPowerShell.md#a3257eee7796a052184e940497dcb3d5a"  
+ href="WindowsPowerShell#a3257eee7796a052184e940497dcb3d5a"  
  class="el">_windows_version</a>                                                                                             | <a                                                                                       
-                                                                                                                              href="WindowsPowerShell.md"  
+                                                                                                                              href="WindowsPowerShell"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell</a>            | <span class="mlabel">protected</span> |
 | <a                                                                                                                         
- href="WindowsPowerShell.md#ae5b275ec590b327bedf2729576eb3937"  
+ href="WindowsPowerShell#ae5b275ec590b327bedf2729576eb3937"  
  class="el">seach_file</a>(self, str input_file_name, str searchregx)                                                        | <a                                                                                       
-                                                                                                                              href="WindowsPowerShell.md"  
+                                                                                                                              href="WindowsPowerShell"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell</a>            |                                       |
 | <a                                                                                                                         
- href="WindowsPowerShell.md#ada39c484d9e0021e975a83e7ac5a9505"  
+ href="WindowsPowerShell#ada39c484d9e0021e975a83e7ac5a9505"  
  class="el">stream_edit</a>(self, str input_file_name, str searchregx, str replaceregx, str output_file_name=None)           | <a                                                                                       
-                                                                                                                              href="WindowsPowerShell.md"  
+                                                                                                                              href="WindowsPowerShell"  
                                                                                                                               class="el">copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell</a>            |                                       |
 
 </div>
@@ -139,4 +139,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **comment_block**
 - <a
-  href="TextFileCommentBlock.md"
+  href="TextFileCommentBlock"
   class="el">TextFileCommentBlock</a>
 
 </div>
@@ -97,7 +97,7 @@ No Matches
 [Public Member Functions](#pub-methods) \| [Public
 Attributes](#pub-attribs) \| [Protected Attributes](#pro-attribs) \|
 [List of all
-members](TextFileCommentBlock-members.md)
+members](TextFileCommentBlock-members)
 
 </div>
 
@@ -117,7 +117,7 @@ Class Reference
 <div class="contents">
 
 Identify the start and end of a comment text block.
-[More...](TextFileCommentBlock.md#details)
+[More...](TextFileCommentBlock#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -135,7 +135,7 @@ class="even memitem:af4cf4ebb2e3bfcc8fc3cb59d5d0601ea">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="TextFileCommentBlock.md#af4cf4ebb2e3bfcc8fc3cb59d5d0601ea"
+href="TextFileCommentBlock#af4cf4ebb2e3bfcc8fc3cb59d5d0601ea"
 class="el">__init__</a> (self, input_file)</td>
 </tr>
 <tr class="odd memdesc:af4cf4ebb2e3bfcc8fc3cb59d5d0601ea">
@@ -151,7 +151,7 @@ class="odd memitem:a2b5e9249a072da9942cdddf71bffcd79">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="TextFileCommentBlock.md#a2b5e9249a072da9942cdddf71bffcd79"
+href="TextFileCommentBlock#a2b5e9249a072da9942cdddf71bffcd79"
 class="el">is_current_line_comment_start</a> (self, str
 current_line)</td>
 </tr>
@@ -169,7 +169,7 @@ class="even memitem:a84c6a6253746a5745cc8198f375635bb">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="TextFileCommentBlock.md#a84c6a6253746a5745cc8198f375635bb"
+href="TextFileCommentBlock#a84c6a6253746a5745cc8198f375635bb"
 class="el">is_current_line_comment_end</a> (self, str current_line)</td>
 </tr>
 <tr class="odd memdesc:a84c6a6253746a5745cc8198f375635bb">
@@ -186,7 +186,7 @@ class="odd memitem:ab331292f17b8bd1a1652e21731d2b07e">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="TextFileCommentBlock.md#ab331292f17b8bd1a1652e21731d2b07e"
+href="TextFileCommentBlock#ab331292f17b8bd1a1652e21731d2b07e"
 class="el">find_next_comment_block</a> (self)</td>
 </tr>
 <tr class="even memdesc:ab331292f17b8bd1a1652e21731d2b07e">
@@ -442,4 +442,4 @@ The documentation for this class was generated from the following file:
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>

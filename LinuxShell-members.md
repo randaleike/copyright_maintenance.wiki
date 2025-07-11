@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **oscmdshell**
 - <a
-  href="LinuxShell.md"
+  href="LinuxShell"
   class="el">LinuxShell</a>
 
 </div>
@@ -105,21 +105,21 @@ copyright_maintenance_grocsoftware.oscmdshell.LinuxShell Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="LinuxShell.md"
+href="LinuxShell"
 class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>,
 including all inherited members.
 
 |                                                                                                                     |                                                                                   |     |
 |---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----|
 | <a                                                                                                                  
- href="LinuxShell.md#a9161cf9c7270fa92e9d734404f63a233"  
+ href="LinuxShell#a9161cf9c7270fa92e9d734404f63a233"  
  class="el">seach_file</a>(self, str input_file_name, str searchregx)                                                 | <a                                                                                
-                                                                                                                       href="LinuxShell.md"  
+                                                                                                                       href="LinuxShell"  
                                                                                                                        class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>            |     |
 | <a                                                                                                                  
- href="LinuxShell.md#a6155751233807012dab98ddb8e49b508"  
+ href="LinuxShell#a6155751233807012dab98ddb8e49b508"  
  class="el">stream_edit</a>(self, str input_file_name, str searchregx, str replaceregx, str output_file_name=None)    | <a                                                                                
-                                                                                                                       href="LinuxShell.md"  
+                                                                                                                       href="LinuxShell"  
                                                                                                                        class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>            |     |
 
 </div>
@@ -128,4 +128,4 @@ including all inherited members.
 
 <span class="small">Generated
 by [<img src="doxygen.svg" class="footer" width="104" height="31"
-alt="doxygen" />](https://www.doxygen.org/index.md) 1.9.8</span>
+alt="doxygen" />](https://www.doxygen.org/index) 1.9.8</span>
