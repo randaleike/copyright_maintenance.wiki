@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker Class
-  Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,93 +14,24 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_tools**
+-   <a
+    href="copyright__tools_1_1SubTextMarker"
+    class="el">SubTextMarker</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_tools**
-- <a
-  href="copyright__tools_1_1SubTextMarker"
-  class="el">SubTextMarker</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Public
-Attributes](#pub-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Public
+Attributes](#pub-attribs) | [List of all
 members](copyright__tools_1_1SubTextMarker-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker Class
-Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
+copyright\_maintenance\_grocsoftware.copyright\_tools.SubTextMarker
+Class Reference
 
 Regex trimmed substrng text and location information.
 [More...](copyright__tools_1_1SubTextMarker#details)
@@ -264,11 +182,7 @@ string plus original_start value.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Regex trimmed substrng text and location information.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -276,125 +190,138 @@ Regex trimmed substrng text and location information.
 
 ## <span class="permalink">[◆ ](#a486c5581e4a2973fd12106cd1eb9074c)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                               |     |      |                   |
-|-------------------------------------------------------------------------------|-----|------|-------------------|
-| copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.\_\_init\_\_ | (   |      | *self*,           |
-|                                                                               |     | str  | *new_text*,       |
-|                                                                               |     | int  | *original_start*  |
-|                                                                               | )   |      |                   |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>new_text</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>original_start</em> </td>
+</tr>
+<tr class="even">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Process the input string to remove leading and trailing white space.
 
 \*\* and store the results
 
-- 
+-   
 
-- Parameters  
-  |          |                         |
-  |----------|-------------------------|
-  | new_text | {string} - String data. |
+-   Parameters  
+    <table class="params">
+    <tbody>
+    <tr class="odd">
+    <td class="paramname">new_text</td>
+    <td>{string} - String data.</td>
+    </tr>
+    </tbody>
+    </table>
 
-- Parameters  
-  |                |                                                        |
-  |----------------|--------------------------------------------------------|
-  | original_start | {int} - starting index new_text within the base string |
-
-</div>
-
-</div>
+-   Parameters  
+    <table class="params">
+    <tbody>
+    <tr class="odd">
+    <td class="paramname">original_start</td>
+    <td>{int} - starting index new_text within the base string</td>
+    </tr>
+    </tbody>
+    </table>
 
 ## Member Function Documentation
 
 <span id="aa2622dabca28d7e62c16b483f7de1a9c"></span>
 
-## <span class="permalink">[◆ ](#aa2622dabca28d7e62c16b483f7de1a9c)</span>get_end()
+## <span class="permalink">[◆ ](#aa2622dabca28d7e62c16b483f7de1a9c)</span>get\_end()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                              |     |     |        |     |     |
-|------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| int copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.get_end | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">int
+copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.get_end</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the ending text position in the original string.
 
 Returns  
 int - Original string ending position
 
-</div>
-
-</div>
-
 <span id="ae5501e4351bbe78bd368f9256f5ab277"></span>
 
-## <span class="permalink">[◆ ](#ae5501e4351bbe78bd368f9256f5ab277)</span>get_start()
+## <span class="permalink">[◆ ](#ae5501e4351bbe78bd368f9256f5ab277)</span>get\_start()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                |     |     |        |     |     |
-|--------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| int copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.get_start | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">int
+copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.get_start</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the starting text position in the original string.
 
 Returns  
 int - Original string starting position
 
-</div>
-
-</div>
-
 <span id="a5a26cbff8df7e310ef558e97d44b464b"></span>
 
-## <span class="permalink">[◆ ](#a5a26cbff8df7e310ef558e97d44b464b)</span>get_text()
+## <span class="permalink">[◆ ](#a5a26cbff8df7e310ef558e97d44b464b)</span>get\_text()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                               |     |     |        |     |     |
-|-------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| str copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.get_text | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">str
+copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker.get_text</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the trimmed text value.
 
 Returns  
 string - Trimmed text value
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**copyright_tools.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**copyright\_tools.py**
 
 ------------------------------------------------------------------------
 

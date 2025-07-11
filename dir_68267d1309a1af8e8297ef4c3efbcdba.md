@@ -1,14 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: src Directory Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -25,80 +14,15 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- <a href="dir_68267d1309a1af8e8297ef4c3efbcdba" class="el">src</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
+-   <a href="dir_68267d1309a1af8e8297ef4c3efbcdba" class="el">src</a>
 
 src Directory Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 <table class="memberdecls">
 <colgroup>
@@ -122,8 +46,6 @@ class="el">copyright_maintenance_grocsoftware</a></td>
 </tr>
 </tbody>
 </table>
-
-</div>
 
 ------------------------------------------------------------------------
 

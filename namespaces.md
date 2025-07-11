@@ -1,14 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: Namespace List"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -25,93 +14,39 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
 
 Namespace List
 
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
-
-<div class="textblock">
-
 Here is a list of all documented namespaces with brief descriptions:
 
-</div>
-
-<div class="directory">
-
-|                                                                                                                                                                              |                                                                                                                                              |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">N</span></span><a href="namespacecopyright__maintenance" class="el"       
- target="_self">copyright_maintenance</a>                                                                                                                                      | Utilities to get the creation and last modification years of a file                                                                          |
-| <span style="width:16px;display:inline-block;"> </span><span class="icona"><span class="icon">N</span></span><a href="namespaceupcopyright__maintenancedate__copyright" 
- class="el" target="_self">upcopyright_maintenancedate_copyright</a>                                                                                                           | Scan source files and update copyright years Scan the source files and update the copyright year in the header section of any modified files |
-
-</div>
-
-</div>
+<table class="directory">
+<tbody>
+<tr id="row_0_" class="odd even">
+<td class="entry"><span
+style="width:16px;display:inline-block;"> </span><span
+class="icona"><span class="icon">N</span></span><a
+href="namespacecopyright__maintenance" class="el"
+target="_self">copyright_maintenance</a></td>
+<td class="desc">Utilities to get the creation and last modification
+years of a file</td>
+</tr>
+<tr id="row_1_" class="even odd">
+<td class="entry"><span
+style="width:16px;display:inline-block;"> </span><span
+class="icona"><span class="icon">N</span></span><a
+href="namespaceupcopyright__maintenancedate__copyright" class="el"
+target="_self">upcopyright_maintenancedate_copyright</a></td>
+<td class="desc">Scan source files and update copyright years Scan the
+source files and update the copyright year in the header section of any
+modified files</td>
+</tr>
+</tbody>
+</table>
 
 ------------------------------------------------------------------------
 

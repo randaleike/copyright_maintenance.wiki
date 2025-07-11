@@ -1,14 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: Member List"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -25,115 +14,70 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_tools**
+-   <a
+    href="copyright__tools_1_1CopyrightParseEnglish"
+    class="el">CopyrightParseEnglish</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_tools**
-- <a
-  href="copyright__tools_1_1CopyrightParseEnglish"
-  class="el">CopyrightParseEnglish</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightParseEnglish
 Member List
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 This is the complete list of members for <a
 href="copyright__tools_1_1CopyrightParseEnglish"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>,
 including all inherited members.
 
-|                                                                                                                                                                                                                                   |                                                                                                    |                                    |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------|
-| <a                                                                                                                                                                                                                                
- href="copyright__tools_1_1CopyrightParseEnglish#a93814114a047fd8b96dac0e85fbf3dbe"                                                                                               
- class="el">__init__</a>(self, copyright_search_msg=r 'Copyright\|COPYRIGHT\|copyright', copyright_search_tag=r'\\(\[cC\]\\)', copyright_search_date=r'(\d{4})', copyright_owner_spec=r'\[a-zA-Z0-9,\\/\\ @\]', use_unicode=False)  | <a                                                                                                 
-                                                                                                                                                                                                                                     href="copyright__tools_1_1CopyrightParseEnglish"  
-                                                                                                                                                                                                                                     class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>             |                                    |
-| <a                                                                                                                                                                                                                                
- href="copyright__tools_1_1CopyrightParseEnglish#a3c3e91b883c0054fd058f2e06e25f727"                                                                                               
- class="el">create_copyright_msg</a>(self, str owner, int create_year, int last_modify_year=None)                                                                                                                                   | <a                                                                                                 
-                                                                                                                                                                                                                                     href="copyright__tools_1_1CopyrightParseEnglish"  
-                                                                                                                                                                                                                                     class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>             |                                    |
-| <a                                                                                                                                                                                                                                
- href="copyright__tools_1_1CopyrightParseEnglish#abebf44b7dca60437538ea63ffe8f1fa7"                                                                                               
- class="el">defaultCopyrightMsgText</a>                                                                                                                                                                                             | <a                                                                                                 
-                                                                                                                                                                                                                                     href="copyright__tools_1_1CopyrightParseEnglish"  
-                                                                                                                                                                                                                                     class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>             | <span class="mlabel">static</span> |
-| <a                                                                                                                                                                                                                                
- href="copyright__tools_1_1CopyrightParseEnglish#a79972e2ab0470ee883173c40710d12da"                                                                                               
- class="el">defaultCopyrightTagText</a>                                                                                                                                                                                             | <a                                                                                                 
-                                                                                                                                                                                                                                     href="copyright__tools_1_1CopyrightParseEnglish"  
-                                                                                                                                                                                                                                     class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>             | <span class="mlabel">static</span> |
-
-</div>
+<table class="directory">
+<tbody>
+<tr class="odd even">
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish#a93814114a047fd8b96dac0e85fbf3dbe"
+class="el">__init__</a>(self, copyright_search_msg=r
+'Copyright|COPYRIGHT|copyright', copyright_search_tag=r'\‍([cC]\‍)',
+copyright_search_date=r'(\d{4})',
+copyright_owner_spec=r'[a-zA-Z0-9,\./\- @]', use_unicode=False)</td>
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish#a3c3e91b883c0054fd058f2e06e25f727"
+class="el">create_copyright_msg</a>(self, str owner, int create_year,
+int last_modify_year=None)</td>
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish#abebf44b7dca60437538ea63ffe8f1fa7"
+class="el">defaultCopyrightMsgText</a></td>
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a></td>
+<td class="entry"><span class="mlabel">static</span></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish#a79972e2ab0470ee883173c40710d12da"
+class="el">defaultCopyrightTagText</a></td>
+<td class="entry"><a
+href="copyright__tools_1_1CopyrightParseEnglish"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a></td>
+<td class="entry"><span class="mlabel">static</span></td>
+</tr>
+</tbody>
+</table>
 
 ------------------------------------------------------------------------
 

@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,94 +14,25 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_tools**
+-   <a
+    href="copyright__tools_1_1CopyrightYearsList"
+    class="el">CopyrightYearsList</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_tools**
-- <a
-  href="copyright__tools_1_1CopyrightYearsList"
-  class="el">CopyrightYearsList</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Protected Member
-Functions](#pro-methods) \| [Protected Attributes](#pro-attribs) \|
-[List of all
+[Public Member Functions](#pub-methods) | [Protected Member
+Functions](#pro-methods) | [Protected Attributes](#pro-attribs) | [List
+of all
 members](copyright__tools_1_1CopyrightYearsList-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightYearsList
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Parse dates return data structure.
 [More...](copyright__tools_1_1CopyrightYearsList#details)
@@ -364,11 +282,7 @@ input string.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Parse dates return data structure.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -376,44 +290,68 @@ Parse dates return data structure.
 
 ## <span class="permalink">[◆ ](#aa12f417a1aad2ed6ec316d82280e7cd1)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                    |     |       |                     |
-|------------------------------------------------------------------------------------|-----|-------|---------------------|
-| copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.\_\_init\_\_ | (   |       | *self*,             |
-|                                                                                    |     | str   | *year_string*,      |
-|                                                                                    |     | str   | *year_regex*,       |
-|                                                                                    |     | int   | *base_index* = `0`  |
-|                                                                                    | )   |       |                     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>year_string</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>year_regex</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int  </td>
+<td class="paramname"><em>base_index</em> = <code>0</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Default constructor.
 
 Parameters  
-|             |                                                                     |
-|-------------|---------------------------------------------------------------------|
-| year_string | {string} - String to parse years from                               |
-| year_regex  | {RegExp} - Regex year matching criteria                             |
-| base_index  | {int} - Index of the year data substring within the original string |
-
-</div>
-
-</div>
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">year_string</td>
+<td>{string} - String to parse years from</td>
+</tr>
+<tr class="even">
+<td class="paramname">year_regex</td>
+<td>{RegExp} - Regex year matching criteria</td>
+</tr>
+<tr class="odd">
+<td class="paramname">base_index</td>
+<td>{int} - Index of the year data substring within the original
+string</td>
+</tr>
+</tbody>
+</table>
 
 ## Member Function Documentation
 
 <span id="a5f609afe2a55bd5ff3a95ed1f8ada8da"></span>
 
-## <span class="permalink">[◆ ](#a5f609afe2a55bd5ff3a95ed1f8ada8da)</span>\_parse_year_from_date_str()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a5f609afe2a55bd5ff3a95ed1f8ada8da)</span>\_parse\_year\_from\_date\_str()
 
 <table class="mlabels">
 <colgroup>
@@ -451,41 +389,40 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Convert year text to year int.
 
 Parameters  
-|          |                                   |
-|----------|-----------------------------------|
-| year_str | {string} - Date string to convert |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">year_str</td>
+<td>{string} - Date string to convert</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 int - Year as a numeric value
 
-</div>
-
-</div>
-
 <span id="ae772a59908649892a040952b5b22bfb4"></span>
 
-## <span class="permalink">[◆ ](#ae772a59908649892a040952b5b22bfb4)</span>get_ending_string_index()
+## <span class="permalink">[◆ ](#ae772a59908649892a040952b5b22bfb4)</span>get\_ending\_string\_index()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                   |     |     |        |     |     |
-|---------------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| int copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_ending_string_index | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">int
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_ending_string_index</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Return the ending index of last year in the year list.
 
@@ -494,100 +431,92 @@ Returns -1 if the list is empty.
 Returns  
 int - Starting index of the first entry or -1 if list is empty
 
-</div>
-
-</div>
-
 <span id="a25f2e922163ff1d2108313e6b499dce0"></span>
 
-## <span class="permalink">[◆ ](#a25f2e922163ff1d2108313e6b499dce0)</span>get_first_entry()
+## <span class="permalink">[◆ ](#a25f2e922163ff1d2108313e6b499dce0)</span>get\_first\_entry()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                           |     |     |        |     |     |
-|-------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| int copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_first_entry | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">int
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_first_entry</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the first year entry.
 
 Returns  
 Entry 0 or None if the list is empty
 
-</div>
-
-</div>
-
 <span id="a3d203be975b1561b0dde46d1dc671ba0"></span>
 
-## <span class="permalink">[◆ ](#a3d203be975b1561b0dde46d1dc671ba0)</span>get_last_entry()
+## <span class="permalink">[◆ ](#a3d203be975b1561b0dde46d1dc671ba0)</span>get\_last\_entry()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                          |     |     |        |     |     |
-|------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| int copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_last_entry | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">int
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_last_entry</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the last year entry.
 
 Returns  
 Last year entry or None if the list is empty
 
-</div>
-
-</div>
-
 <span id="a0c8d57480fbc6c7b9e46a025ed6821c7"></span>
 
-## <span class="permalink">[◆ ](#a0c8d57480fbc6c7b9e46a025ed6821c7)</span>get_numeric_year_list()
+## <span class="permalink">[◆ ](#a0c8d57480fbc6c7b9e46a025ed6821c7)</span>get\_numeric\_year\_list()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                  |     |     |        |     |     |
-|--------------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| list copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_numeric_year_list | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">list
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_numeric_year_list</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Pull the numeric year data from the years list.
 
 Returns  
 int\[\] - Numeric List of years
 
-</div>
-
-</div>
-
 <span id="a71a6d485d3667b04327a6dd1229acd91"></span>
 
-## <span class="permalink">[◆ ](#a71a6d485d3667b04327a6dd1229acd91)</span>get_starting_string_index()
+## <span class="permalink">[◆ ](#a71a6d485d3667b04327a6dd1229acd91)</span>get\_starting\_string\_index()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                     |     |     |        |     |     |
-|-----------------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| int copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_starting_string_index | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">int
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.get_starting_string_index</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Return the starting index of first year in the year list.
 
@@ -596,42 +525,34 @@ Returns -1 if the list is empty.
 Returns  
 int - Starting index of the first entry or -1 if list is empty
 
-</div>
-
-</div>
-
 <span id="aa26509ea624463cfabe866b64bc48610"></span>
 
-## <span class="permalink">[◆ ](#aa26509ea624463cfabe866b64bc48610)</span>is_valid()
+## <span class="permalink">[◆ ](#aa26509ea624463cfabe866b64bc48610)</span>is\_valid()
 
-<div class="memitem">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.is_valid</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
-<div class="memproto">
-
-|                                                                                     |     |     |        |     |     |
-|-------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| bool copyright_maintenance_grocsoftware.copyright_tools.CopyrightYearsList.is_valid | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
-
-- Determine if anything was added to the list
+-   Determine if anything was added to the list
 
 Returns  
 \- True if list is not empty, else false
-
-</div>
-
-</div>
 
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**copyright_tools.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**copyright\_tools.py**
 
 ------------------------------------------------------------------------
 

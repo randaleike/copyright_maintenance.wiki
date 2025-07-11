@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,108 +14,31 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_tools**
+-   <a
+    href="copyright__tools_1_1CopyrightParse"
+    class="el">CopyrightParse</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_tools**
-- <a
-  href="copyright__tools_1_1CopyrightParse"
-  class="el">CopyrightParse</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Public
-Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
-\| [List of all
+[Public Member Functions](#pub-methods) | [Public
+Attributes](#pub-attribs) | [Protected Member Functions](#pro-methods) |
+[List of all
 members](copyright__tools_1_1CopyrightParse-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse Class
-Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightParse
+Class Reference
 
 Copyright parsing and new message class.
 [More...](copyright__tools_1_1CopyrightParse#details)
 
-<div class="dynheader">
-
 Inheritance diagram for
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse:
-
-</div>
-
-<div class="dyncontent">
-
-<div class="center">
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightParse:
 
 <img
 src="copyright__tools_1_1CopyrightParse__inherit__graph.png"
@@ -136,11 +46,7 @@ data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8copyright__tools_8CopyrightParse_inherit__map"
 alt="Inheritance graph" />
 
-</div>
-
 <span class="legend">\[[legend](graph_legend)\]</span>
-
-</div>
 
 <table class="memberdecls">
 <colgroup>
@@ -641,15 +547,11 @@ last_modify_year=None)</td>
 
 ## Detailed Description
 
-<div class="textblock">
-
 Copyright parsing and new message class.
 
 Utility class used to parse the existing copyright message into it's
 component parts and generate a new copyright message if the copyright
 years change.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -657,52 +559,96 @@ years change.
 
 ## <span class="permalink">[◆ ](#a1b26b86f222ecbeb562e4b32902ea05c)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                |     |        |                          |
-|--------------------------------------------------------------------------------|-----|--------|--------------------------|
-| copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.\_\_init\_\_ | (   |        | *self*,                  |
-|                                                                                |     | str    | *copyright_search_msg*,  |
-|                                                                                |     | str    | *copyright_search_tag*,  |
-|                                                                                |     | str    | *copyright_search_date*, |
-|                                                                                |     | str    | *copyright_owner_spec*,  |
-|                                                                                |     | bool   | *use_unicode* = `False`  |
-|                                                                                | )   |        |                          |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>copyright_search_msg</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>copyright_search_tag</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>copyright_search_date</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>copyright_owner_spec</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">bool  </td>
+<td class="paramname"><em>use_unicode</em> = <code>False</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|                       |                                                                                                                        |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------|
-| copyright_search_msg  | (string): Regular expresssion string used to identify the copyright word from the input copyright message string       |
-| copyright_search_tag  | (string): Regular expresssion string used to identify the copyright tag marker from the input copyright message string |
-| copyright_search_date | (string): Regular expresssion string used to parse the date vaule(s) from the input copyright message string           |
-| copyright_owner_spec  | (string): Regular expresssion containing the allowed owner characters                                                  |
-| use_unicode           | (bool) - Set to true if unicode matching is required. Default is ASCII only processing                                 |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">copyright_search_msg</td>
+<td>(string): Regular expresssion string used to identify the copyright
+word from the input copyright message string</td>
+</tr>
+<tr class="even">
+<td class="paramname">copyright_search_tag</td>
+<td>(string): Regular expresssion string used to identify the copyright
+tag marker from the input copyright message string</td>
+</tr>
+<tr class="odd">
+<td class="paramname">copyright_search_date</td>
+<td>(string): Regular expresssion string used to parse the date vaule(s)
+from the input copyright message string</td>
+</tr>
+<tr class="even">
+<td class="paramname">copyright_owner_spec</td>
+<td>(string): Regular expresssion containing the allowed owner
+characters</td>
+</tr>
+<tr class="odd">
+<td class="paramname">use_unicode</td>
+<td>(bool) - Set to true if unicode matching is required. Default is
+ASCII only processing</td>
+</tr>
+</tbody>
+</table>
 
 Reimplemented in <a
 href="copyright__tools_1_1CopyrightParseEnglish#a93814114a047fd8b96dac0e85fbf3dbe"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish</a>.
 
-</div>
-
-</div>
-
 ## Member Function Documentation
 
 <span id="ad217cd499f11633d88b112386ae0fa4e"></span>
 
-## <span class="permalink">[◆ ](#ad217cd499f11633d88b112386ae0fa4e)</span>\_add_eol_text()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#ad217cd499f11633d88b112386ae0fa4e)</span>\_add\_eol\_text()
 
 <table class="mlabels">
 <colgroup>
@@ -740,33 +686,26 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Append the EOL text to the new copyright message.
 
 Parameters  
-|                   |                                                 |
-|-------------------|-------------------------------------------------|
-| new_copyright_msg | (string) Current copyright message to append to |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">new_copyright_msg</td>
+<td>(string) Current copyright message to append to</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
-string new_copyright_msg with self.copyright_text_eol appended
-
-</div>
-
-</div>
+string new\_copyright\_msg with self.copyright\_text\_eol appended
 
 <span id="a11fdf5426e992e44861dceb5fb8b03d8"></span>
 
-## <span class="permalink">[◆ ](#a11fdf5426e992e44861dceb5fb8b03d8)</span>\_build_copyright_year_string()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a11fdf5426e992e44861dceb5fb8b03d8)</span>\_build\_copyright\_year\_string()
 
 <table class="mlabels">
 <colgroup>
@@ -811,34 +750,30 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Build the proper copyright year string.
 
 Parameters  
-|                  |                                                |
-|------------------|------------------------------------------------|
-| create_year      | (integer): File creation date                  |
-| last_modify_year | (integer): File last modification date or None |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">last_modify_year</td>
+<td>(integer): File last modification date or None</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 string : proper constructed year string
 
-</div>
-
-</div>
-
 <span id="aceea5aefd79378d184f4c63d85c8792b"></span>
 
-## <span class="permalink">[◆ ](#aceea5aefd79378d184f4c63d85c8792b)</span>\_check_components()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#aceea5aefd79378d184f4c63d85c8792b)</span>\_check\_components()
 
 <table class="mlabels">
 <colgroup>
@@ -898,36 +833,39 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Determine if the current line matches the copyright search criteria.
 
 Parameters  
-|            |                                                                   |
-|------------|-------------------------------------------------------------------|
-| msg_marker | {re.Match} - Copyright match output or None if no match found     |
-| tag_marker | {re.Match} - Copyright tag match output or None if no match found |
-| year_list  | {CopyrightYearsList} - List of copyright year matches             |
-| owner      | {SubTextMarker} - Owner SubTextMarker object                      |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">msg_marker</td>
+<td>{re.Match} - Copyright match output or None if no match found</td>
+</tr>
+<tr class="even">
+<td class="paramname">tag_marker</td>
+<td>{re.Match} - Copyright tag match output or None if no match
+found</td>
+</tr>
+<tr class="odd">
+<td class="paramname">year_list</td>
+<td>{CopyrightYearsList} - List of copyright year matches</td>
+</tr>
+<tr class="even">
+<td class="paramname">owner</td>
+<td>{SubTextMarker} - Owner SubTextMarker object</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool - True if regx search criteria matched, else False
 
-</div>
-
-</div>
-
 <span id="a83ee410317e3b04e42666a3eb66055ee"></span>
 
-## <span class="permalink">[◆ ](#a83ee410317e3b04e42666a3eb66055ee)</span>\_parse_copyright_components()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a83ee410317e3b04e42666a3eb66055ee)</span>\_parse\_copyright\_components()
 
 <table class="mlabels">
 <colgroup>
@@ -965,16 +903,17 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Parse the copyright line into it's components.
 
 Parameters  
-|             |                                     |
-|-------------|-------------------------------------|
-| current_msg | (string): Current copyright message |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_msg</td>
+<td>(string): Current copyright message</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -985,17 +924,9 @@ re.Match - Copyright tag match output or None if no match found
 
 CopyrightYearsList object - List of copyright year matches
 
-</div>
-
-</div>
-
 <span id="a485b74936641d568baa50d4fbfdb8511"></span>
 
-## <span class="permalink">[◆ ](#a485b74936641d568baa50d4fbfdb8511)</span>\_parse_eol_string()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a485b74936641d568baa50d4fbfdb8511)</span>\_parse\_eol\_string()
 
 <table class="mlabels">
 <colgroup>
@@ -1041,20 +972,26 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Parse the EOL text string out of the message substring.
 
 The owner string is defined as any regex match in the copyrightEolTag
 constructor input parameter.
 
 Parameters  
-|             |                                                                                                                                                                             |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| test_string | (string): Sub-string to parse                                                                                                                                               |
-| base_index  | (integer): Starting index value of the input sub-string to parse within the full copyright string. Used to properly set 'start' values within the full string. Default = 0. |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">test_string</td>
+<td>(string): Sub-string to parse</td>
+</tr>
+<tr class="even">
+<td class="paramname">base_index</td>
+<td>(integer): Starting index value of the input sub-string to parse
+within the full copyright string. Used to properly set 'start' values
+within the full string. Default = 0.</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -1062,17 +999,9 @@ Returns
 SubTextMarker object containing EOL text data or None if there is no EOL
 text.
 
-</div>
-
-</div>
-
 <span id="a71205c6e5298a2f1752b54276749b2f5"></span>
 
-## <span class="permalink">[◆ ](#a71205c6e5298a2f1752b54276749b2f5)</span>\_parse_owner_string()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a71205c6e5298a2f1752b54276749b2f5)</span>\_parse\_owner\_string()
 
 <table class="mlabels">
 <colgroup>
@@ -1118,20 +1047,26 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Parse the owner string out of the message substring.
 
 The owner string is defined as any regex match in the copyrightEolTag
 constructor input parameter.
 
 Parameters  
-|             |                                                                                                                                                                             |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| test_string | (string): Sub-string to parse                                                                                                                                               |
-| base_index  | (integer): Starting index value of the input sub-string to parse within the full copyright string. Used to properly set 'start' values within the full string. Default = 0. |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">test_string</td>
+<td>(string): Sub-string to parse</td>
+</tr>
+<tr class="even">
+<td class="paramname">base_index</td>
+<td>(integer): Starting index value of the input sub-string to parse
+within the full copyright string. Used to properly set 'start' values
+within the full string. Default = 0.</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -1139,17 +1074,9 @@ Returns
 SubTextMarker object containing owner text data or None if there is no
 valid owner string
 
-</div>
-
-</div>
-
 <span id="afa85380d3f5ef0bc0e5c6fa6894496c4"></span>
 
-## <span class="permalink">[◆ ](#afa85380d3f5ef0bc0e5c6fa6894496c4)</span>\_parse_years()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#afa85380d3f5ef0bc0e5c6fa6894496c4)</span>\_parse\_years()
 
 <table class="mlabels">
 <colgroup>
@@ -1189,33 +1116,26 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Parse the dates from the input string.
 
 Parameters  
-|             |                                     |
-|-------------|-------------------------------------|
-| current_msg | (string): Current copyright message |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_msg</td>
+<td>(string): Current copyright message</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 CopyrightYearsList object list of matching date values
 
-</div>
-
-</div>
-
 <span id="a1674d27143027ba706731fe228a60709"></span>
 
-## <span class="permalink">[◆ ](#a1674d27143027ba706731fe228a60709)</span>\_set_parsed_copyright_data()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a1674d27143027ba706731fe228a60709)</span>\_set\_parsed\_copyright\_data()
 
 <table class="mlabels">
 <colgroup>
@@ -1295,203 +1215,228 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Set the parsed copyright data elements.
 
 Parameters  
-|             |                                                                                        |
-|-------------|----------------------------------------------------------------------------------------|
-| current_msg | {string} - Current message                                                             |
-| msg_marker  | {re.Match} - Copyright match output or None if no match found                          |
-| tag_marker  | {re.Match} - Copyright tag match output or None if no match found                      |
-| year_list   | {CopyrightYearsList} - List of copyright year matches                                  |
-| owner       | {SubTextMarker} - Owner SubTextMarker object or None if owner text was not found       |
-| sol_text    | {string} - Start of line (SOL) text                                                    |
-| eol_marker  | {SubTextMarker} - End of line (EOL) SubTextMarker object or None if no EOL text exists |
-
-</div>
-
-</div>
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_msg</td>
+<td>{string} - Current message</td>
+</tr>
+<tr class="even">
+<td class="paramname">msg_marker</td>
+<td>{re.Match} - Copyright match output or None if no match found</td>
+</tr>
+<tr class="odd">
+<td class="paramname">tag_marker</td>
+<td>{re.Match} - Copyright tag match output or None if no match
+found</td>
+</tr>
+<tr class="even">
+<td class="paramname">year_list</td>
+<td>{CopyrightYearsList} - List of copyright year matches</td>
+</tr>
+<tr class="odd">
+<td class="paramname">owner</td>
+<td>{SubTextMarker} - Owner SubTextMarker object or None if owner text
+was not found</td>
+</tr>
+<tr class="even">
+<td class="paramname">sol_text</td>
+<td>{string} - Start of line (SOL) text</td>
+</tr>
+<tr class="odd">
+<td class="paramname">eol_marker</td>
+<td>{SubTextMarker} - End of line (EOL) SubTextMarker object or None if
+no EOL text exists</td>
+</tr>
+</tbody>
+</table>
 
 <span id="ad9bda5adbbf852413a664f2164e6c8b3"></span>
 
-## <span class="permalink">[◆ ](#ad9bda5adbbf852413a664f2164e6c8b3)</span>add_owner()
+## <span class="permalink">[◆ ](#ad9bda5adbbf852413a664f2164e6c8b3)</span>add\_owner()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                  |     |      |              |
-|----------------------------------------------------------------------------------|-----|------|--------------|
-| bool copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.add_owner | (   |      | *self*,      |
-|                                                                                  |     | str  | *new_owner*  |
-|                                                                                  | )   |      |              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.add_owner</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>new_owner</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Add an owner to the ownership string.
 
 Parameters  
-|           |                          |
-|-----------|--------------------------|
-| new_owner | (string): New owner name |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">new_owner</td>
+<td>(string): New owner name</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool - True if successfully added, else False
 
-</div>
-
-</div>
-
 <span id="a3994e06c996d47e00901361ab7044a2d"></span>
 
-## <span class="permalink">[◆ ](#a3994e06c996d47e00901361ab7044a2d)</span>get_copyright_dates()
+## <span class="permalink">[◆ ](#a3994e06c996d47e00901361ab7044a2d)</span>get\_copyright\_dates()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                            |     |     |        |     |     |
-|--------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| list copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.get_copyright_dates | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">list
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.get_copyright_dates</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the last valid parsed copyright date list.
 
 Returns  
 int list - List of parsed copyright years
 
-</div>
-
-</div>
-
 <span id="aa920fe5cc63c3150011a54607ca616c5"></span>
 
-## <span class="permalink">[◆ ](#aa920fe5cc63c3150011a54607ca616c5)</span>get_copyright_text()
+## <span class="permalink">[◆ ](#aa920fe5cc63c3150011a54607ca616c5)</span>get\_copyright\_text()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                          |     |     |        |     |     |
-|------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| str copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.get_copyright_text | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">str
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.get_copyright_text</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the last valid parsed copyright text.
 
 Returns  
 string - Last parsed copyright text original string
 
-</div>
-
-</div>
-
 <span id="a7a55631ff49806abdca25c9d3e4d2d81"></span>
 
-## <span class="permalink">[◆ ](#a7a55631ff49806abdca25c9d3e4d2d81)</span>is_copyright_text_valid()
+## <span class="permalink">[◆ ](#a7a55631ff49806abdca25c9d3e4d2d81)</span>is\_copyright\_text\_valid()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                |     |     |        |     |     |
-|------------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| bool copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.is_copyright_text_valid | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.is_copyright_text_valid</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Determine if a previous parse was run and valid.
 
 Returns  
 Bool - True, Copyright line was parsed and was valid
 
-</div>
-
-</div>
-
 <span id="a9a4efd2febaaa90ce5809323f52c8f06"></span>
 
-## <span class="permalink">[◆ ](#a9a4efd2febaaa90ce5809323f52c8f06)</span>replace_owner()
+## <span class="permalink">[◆ ](#a9a4efd2febaaa90ce5809323f52c8f06)</span>replace\_owner()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                      |     |      |              |
-|--------------------------------------------------------------------------------------|-----|------|--------------|
-| bool copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.replace_owner | (   |      | *self*,      |
-|                                                                                      |     | str  | *new_owner*  |
-|                                                                                      | )   |      |              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.replace_owner</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>new_owner</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Replace the ownership string with a new ownership string.
 
 Parameters  
-|           |                          |
-|-----------|--------------------------|
-| new_owner | (string): New owner name |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">new_owner</td>
+<td>(string): New owner name</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool - True if successfully added, else False
 
-</div>
-
-</div>
-
 ## Member Data Documentation
 
 <span id="af4307df9fd5c090fca7c1a7e0dcd336f"></span>
 
-## <span class="permalink">[◆ ](#af4307df9fd5c090fca7c1a7e0dcd336f)</span>copyright_text_valid
+## <span class="permalink">[◆ ](#af4307df9fd5c090fca7c1a7e0dcd336f)</span>copyright\_text\_valid
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                        |
-|----------------------------------------------------------------------------------------|
-| copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.copyright_text_valid |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse.copyright_text_valid</td>
+</tr>
+</tbody>
+</table>
 
 Copyright message valid flag.
 
 False until a valid copyright message is found
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**copyright_tools.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**copyright\_tools.py**
 
 ------------------------------------------------------------------------
 

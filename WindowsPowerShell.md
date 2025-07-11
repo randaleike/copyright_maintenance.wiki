@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell Class
-  Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,93 +14,24 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **oscmdshell**
+-   <a
+    href="WindowsPowerShell"
+    class="el">WindowsPowerShell</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **oscmdshell**
-- <a
-  href="WindowsPowerShell"
-  class="el">WindowsPowerShell</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Protected
-Attributes](#pro-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Protected
+Attributes](#pro-attribs) | [List of all
 members](WindowsPowerShell-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell Class
+copyright\_maintenance\_grocsoftware.oscmdshell.WindowsPowerShell Class
 Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Windows shell version.
 [More...](WindowsPowerShell#details)
@@ -216,40 +134,59 @@ tool and sequence.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Windows shell version.
-
-</div>
 
 ## Member Function Documentation
 
 <span id="ae5b275ec590b327bedf2729576eb3937"></span>
 
-## <span class="permalink">[◆ ](#ae5b275ec590b327bedf2729576eb3937)</span>seach_file()
+## <span class="permalink">[◆ ](#ae5b275ec590b327bedf2729576eb3937)</span>seach\_file()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                  |     |      |                    |
-|----------------------------------------------------------------------------------|-----|------|--------------------|
-| tuple copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell.seach_file | (   |      | *self*,            |
-|                                                                                  |     | str  | *input_file_name*, |
-|                                                                                  |     | str  | *searchregx*       |
-|                                                                                  | )   |      |                    |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell.seach_file</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>input_file_name</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>searchregx</em> </td>
+</tr>
+<tr class="even">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 String search within a file.
 
 Parameters  
-|                 |                                                                |
-|-----------------|----------------------------------------------------------------|
-| input_file_name | (string): file_path and name of the input file                 |
-| searchregx      | (regx string): Regx string describing the string to search for |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">input_file_name</td>
+<td>(string): file_path and name of the input file</td>
+</tr>
+<tr class="even">
+<td class="paramname">searchregx</td>
+<td>(regx string): Regx string describing the string to search for</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -258,57 +195,88 @@ bool - True if found, False if there was an error
 
 string list - matching string(s) or None if there was an error
 
-</div>
-
-</div>
-
 <span id="ada39c484d9e0021e975a83e7ac5a9505"></span>
 
-## <span class="permalink">[◆ ](#ada39c484d9e0021e975a83e7ac5a9505)</span>stream_edit()
+## <span class="permalink">[◆ ](#ada39c484d9e0021e975a83e7ac5a9505)</span>stream\_edit()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                  |     |       |                              |
-|----------------------------------------------------------------------------------|-----|-------|------------------------------|
-| bool copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell.stream_edit | (   |       | *self*,                      |
-|                                                                                  |     | str   | *input_file_name*,           |
-|                                                                                  |     | str   | *searchregx*,                |
-|                                                                                  |     | str   | *replaceregx*,               |
-|                                                                                  |     | str   | *output_file_name* = `None`  |
-|                                                                                  | )   |       |                              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.oscmdshell.WindowsPowerShell.stream_edit</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>input_file_name</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>searchregx</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>replaceregx</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str  </td>
+<td class="paramname"><em>output_file_name</em> =
+<code>None</code> </td>
+</tr>
+<tr class="even">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Inline stream editor function.
 
 Parameters  
-|                  |                                                                                |
-|------------------|--------------------------------------------------------------------------------|
-| input_file_name  | (string): file_path and name of the input file                                 |
-| searchregx       | (regx string): Regx string describing the string to search for                 |
-| replaceregx      | (regex string): Regx string describing the replacement string                  |
-| output_file_name | (string): file_path and name of the output file or None to force inline change |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">input_file_name</td>
+<td>(string): file_path and name of the input file</td>
+</tr>
+<tr class="even">
+<td class="paramname">searchregx</td>
+<td>(regx string): Regx string describing the string to search for</td>
+</tr>
+<tr class="odd">
+<td class="paramname">replaceregx</td>
+<td>(regex string): Regx string describing the replacement string</td>
+</tr>
+<tr class="even">
+<td class="paramname">output_file_name</td>
+<td>(string): file_path and name of the output file or None to force
+inline change</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool - True if replacement was successful, False if there was an error
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**oscmdshell.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**oscmdshell.py**
 
 ------------------------------------------------------------------------
 

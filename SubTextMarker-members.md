@@ -1,14 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: Member List"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -25,130 +14,93 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_tools**
+-   <a
+    href="copyright__tools_1_1SubTextMarker"
+    class="el">SubTextMarker</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_tools**
-- <a
-  href="copyright__tools_1_1SubTextMarker"
-  class="el">SubTextMarker</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker Member
-List
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
+copyright\_maintenance\_grocsoftware.copyright\_tools.SubTextMarker
+Member List
 
 This is the complete list of members for <a
 href="copyright__tools_1_1SubTextMarker"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>,
 including all inherited members.
 
-|                                                                                                                              |                                                                                            |     |
-|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-----|
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#a486c5581e4a2973fd12106cd1eb9074c"  
- class="el">__init__</a>(self, str new_text, int original_start)                                                               | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#a858f96a6c6dc210f719ba076aff4f377"  
- class="el">end</a>                                                                                                            | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#aa2622dabca28d7e62c16b483f7de1a9c"  
- class="el">get_end</a>(self)                                                                                                  | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#ae5501e4351bbe78bd368f9256f5ab277"  
- class="el">get_start</a>(self)                                                                                                | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#a5a26cbff8df7e310ef558e97d44b464b"  
- class="el">get_text</a>(self)                                                                                                 | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#a93573e11c227ae36a793553e373f77d0"  
- class="el">start</a>                                                                                                          | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-| <a                                                                                                                           
- href="copyright__tools_1_1SubTextMarker#afa6c469637eab9a6ce4e748e203efc7a"  
- class="el">text</a>                                                                                                           | <a                                                                                         
-                                                                                                                                href="copyright__tools_1_1SubTextMarker"  
-                                                                                                                                class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a>             |     |
-
-</div>
+<table class="directory">
+<tbody>
+<tr class="odd even">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#a486c5581e4a2973fd12106cd1eb9074c"
+class="el">__init__</a>(self, str new_text, int original_start)</td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#a858f96a6c6dc210f719ba076aff4f377"
+class="el">end</a></td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#aa2622dabca28d7e62c16b483f7de1a9c"
+class="el">get_end</a>(self)</td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#ae5501e4351bbe78bd368f9256f5ab277"
+class="el">get_start</a>(self)</td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#a5a26cbff8df7e310ef558e97d44b464b"
+class="el">get_text</a>(self)</td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#a93573e11c227ae36a793553e373f77d0"
+class="el">start</a></td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker#afa6c469637eab9a6ce4e748e203efc7a"
+class="el">text</a></td>
+<td class="entry"><a
+href="copyright__tools_1_1SubTextMarker"
+class="el">copyright_maintenance_grocsoftware.copyright_tools.SubTextMarker</a></td>
+<td class="entry"></td>
+</tr>
+</tbody>
+</table>
 
 ------------------------------------------------------------------------
 

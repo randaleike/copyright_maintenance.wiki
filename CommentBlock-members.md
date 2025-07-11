@@ -1,14 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: Member List"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -25,150 +14,133 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **comment\_block**
+-   <a
+    href="CommentBlock"
+    class="el">CommentBlock</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **comment_block**
-- <a
-  href="CommentBlock"
-  class="el">CommentBlock</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.comment_block.CommentBlock Member
+copyright\_maintenance\_grocsoftware.comment\_block.CommentBlock Member
 List
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 This is the complete list of members for <a
 href="CommentBlock"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>,
 including all inherited members.
 
-|                                                                                                                           |                                                                                         |                                       |
-|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|---------------------------------------|
-| <a                                                                                                                        
- href="CommentBlock#aa0ec13b9b779b6a37f2a4b6e29a12649"  
- class="el">__init__</a>(self, input_file, dict comment_markers=None)                                                       | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#a985aec8e0ec5bb740acaae25a17e6750"  
- class="el">_input_file</a>                                                                                                 | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             | <span class="mlabel">protected</span> |
-| <a                                                                                                                        
- href="CommentBlock#ad113ae023cf7462288dcada616b988cc"  
- class="el">_is_previous_line_comment_end</a>(self, str previous_line, str current_line)                                    | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             | <span class="mlabel">protected</span> |
-| <a                                                                                                                        
- href="CommentBlock#aeb8a215eb794f263252564bb6622a05f"  
- class="el">_is_previous_line_comment_start</a>(self, str previous_line, str current_line)                                  | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             | <span class="mlabel">protected</span> |
-| <a                                                                                                                        
- href="CommentBlock#a94c615989f41df467999c317a5c4a3c4"  
- class="el">comment_blk_eol_off</a>                                                                                         | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#a106b17373f7f3d8cdae9b82f3223f693"  
- class="el">comment_blk_sol_off</a>                                                                                         | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#a43f8246a2ea7984c6cd7a7a14084be3f"  
- class="el">comment_blk_strt_off</a>                                                                                        | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#a05fe149015fdb9e7c86dcfcd593d2262"  
- class="el">comment_data</a>                                                                                                | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#acb303d68ad3dd6289199e43fe187aa8f"  
- class="el">find_next_comment_block</a>(self)                                                                               | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#a9ea821a6a3d20877a7c0e724e5a6d473"  
- class="el">is_current_line_comment_end</a>(self, str current_line)                                                         | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-| <a                                                                                                                        
- href="CommentBlock#a18bf69dd1ed8de0b1224cce62327b2b1"  
- class="el">is_current_line_comment_start</a>(self, str current_line)                                                       | <a                                                                                      
-                                                                                                                             href="CommentBlock"  
-                                                                                                                             class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>             |                                       |
-
-</div>
+<table class="directory">
+<tbody>
+<tr class="odd even">
+<td class="entry"><a
+href="CommentBlock#aa0ec13b9b779b6a37f2a4b6e29a12649"
+class="el">__init__</a>(self, input_file, dict
+comment_markers=None)</td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="CommentBlock#a985aec8e0ec5bb740acaae25a17e6750"
+class="el">_input_file</a></td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"><span class="mlabel">protected</span></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="CommentBlock#ad113ae023cf7462288dcada616b988cc"
+class="el">_is_previous_line_comment_end</a>(self, str previous_line,
+str current_line)</td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"><span class="mlabel">protected</span></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="CommentBlock#aeb8a215eb794f263252564bb6622a05f"
+class="el">_is_previous_line_comment_start</a>(self, str previous_line,
+str current_line)</td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"><span class="mlabel">protected</span></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="CommentBlock#a94c615989f41df467999c317a5c4a3c4"
+class="el">comment_blk_eol_off</a></td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="CommentBlock#a106b17373f7f3d8cdae9b82f3223f693"
+class="el">comment_blk_sol_off</a></td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="CommentBlock#a43f8246a2ea7984c6cd7a7a14084be3f"
+class="el">comment_blk_strt_off</a></td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="CommentBlock#a05fe149015fdb9e7c86dcfcd593d2262"
+class="el">comment_data</a></td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="CommentBlock#acb303d68ad3dd6289199e43fe187aa8f"
+class="el">find_next_comment_block</a>(self)</td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="CommentBlock#a9ea821a6a3d20877a7c0e724e5a6d473"
+class="el">is_current_line_comment_end</a>(self, str current_line)</td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="odd even">
+<td class="entry"><a
+href="CommentBlock#a18bf69dd1ed8de0b1224cce62327b2b1"
+class="el">is_current_line_comment_start</a>(self, str
+current_line)</td>
+<td class="entry"><a
+href="CommentBlock"
+class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
+<td class="entry"></td>
+</tr>
+</tbody>
+</table>
 
 ------------------------------------------------------------------------
 

@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,94 +14,25 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **comment\_block**
+-   <a
+    href="TextFileCommentBlock"
+    class="el">TextFileCommentBlock</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **comment_block**
-- <a
-  href="TextFileCommentBlock"
-  class="el">TextFileCommentBlock</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Public
-Attributes](#pub-attribs) \| [Protected Attributes](#pro-attribs) \|
-[List of all
+[Public Member Functions](#pub-methods) | [Public
+Attributes](#pub-attribs) | [Protected Attributes](#pro-attribs) | [List
+of all
 members](TextFileCommentBlock-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock
+copyright\_maintenance\_grocsoftware.comment\_block.TextFileCommentBlock
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Identify the start and end of a comment text block.
 [More...](TextFileCommentBlock#details)
@@ -298,11 +216,7 @@ data-valign="bottom"><strong>_foundtext_start</strong></td>
 
 ## Detailed Description
 
-<div class="textblock">
-
 Identify the start and end of a comment text block.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -310,133 +224,163 @@ Identify the start and end of a comment text block.
 
 ## <span class="permalink">[◆ ](#af4cf4ebb2e3bfcc8fc3cb59d5d0601ea)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                    |     |     |               |
-|------------------------------------------------------------------------------------|-----|-----|---------------|
-| copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.\_\_init\_\_ | (   |     | *self*,       |
-|                                                                                    |     |     | *input_file*  |
-|                                                                                    | )   |     |               |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>input_file</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|            |                                                                       |
-|------------|-----------------------------------------------------------------------|
-| input_file | (file): Open file object to read and identify the copyright block in. |
-
-</div>
-
-</div>
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">input_file</td>
+<td>(file): Open file object to read and identify the copyright block
+in.</td>
+</tr>
+</tbody>
+</table>
 
 ## Member Function Documentation
 
 <span id="ab331292f17b8bd1a1652e21731d2b07e"></span>
 
-## <span class="permalink">[◆ ](#ab331292f17b8bd1a1652e21731d2b07e)</span>find_next_comment_block()
+## <span class="permalink">[◆ ](#ab331292f17b8bd1a1652e21731d2b07e)</span>find\_next\_comment\_block()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                               |     |     |        |     |     |
-|-----------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.find_next_comment_block | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.find_next_comment_block</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Scan the current file from the current location to find a comment block.
 
 Returns  
 bool: True if comment block found, else False
 
-</div>
-
-</div>
-
 <span id="a84c6a6253746a5745cc8198f375635bb"></span>
 
-## <span class="permalink">[◆ ](#a84c6a6253746a5745cc8198f375635bb)</span>is_current_line_comment_end()
+## <span class="permalink">[◆ ](#a84c6a6253746a5745cc8198f375635bb)</span>is\_current\_line\_comment\_end()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                        |     |      |                 |
-|--------------------------------------------------------------------------------------------------------|-----|------|-----------------|
-| bool copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.is_current_line_comment_end | (   |      | *self*,         |
-|                                                                                                        |     | str  | *current_line*  |
-|                                                                                                        | )   |      |                 |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.is_current_line_comment_end</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>current_line</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Check if the line is the end of a comment block.
 
 Parameters  
-|              |                                                      |
-|--------------|------------------------------------------------------|
-| current_line | (string): current line current line of the test file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_line</td>
+<td>(string): current line current line of the test file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool: True if the current line is the end of a comment block, else False
 
-</div>
-
-</div>
-
 <span id="a2b5e9249a072da9942cdddf71bffcd79"></span>
 
-## <span class="permalink">[◆ ](#a2b5e9249a072da9942cdddf71bffcd79)</span>is_current_line_comment_start()
+## <span class="permalink">[◆ ](#a2b5e9249a072da9942cdddf71bffcd79)</span>is\_current\_line\_comment\_start()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                          |     |      |                 |
-|----------------------------------------------------------------------------------------------------------|-----|------|-----------------|
-| bool copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.is_current_line_comment_start | (   |      | *self*,         |
-|                                                                                                          |     | str  | *current_line*  |
-|                                                                                                          | )   |      |                 |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock.is_current_line_comment_start</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>current_line</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Determine if the input current line is the start of a comment block.
 
 Parameters  
-|              |                                                      |
-|--------------|------------------------------------------------------|
-| current_line | (string): current line current line of the test file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_line</td>
+<td>(string): current line current line of the test file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool: True if this line is the start of a comment block, else False
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**comment_block.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**comment\_block.py**
 
 ------------------------------------------------------------------------
 

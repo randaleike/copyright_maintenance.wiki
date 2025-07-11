@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears Class
-  Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,93 +14,24 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **file\_dates**
+-   <a
+    href="GetFileSystemYears"
+    class="el">GetFileSystemYears</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **file_dates**
-- <a
-  href="GetFileSystemYears"
-  class="el">GetFileSystemYears</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Protected
-Attributes](#pro-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Protected
+Attributes](#pro-attribs) | [List of all
 members](GetFileSystemYears-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears Class
-Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
+copyright\_maintenance\_grocsoftware.file\_dates.GetFileSystemYears
+Class Reference
 
 File system creation and last modification identification class.
 [More...](GetFileSystemYears#details)
@@ -210,11 +128,7 @@ data-valign="bottom"><strong>_file_path</strong></td>
 
 ## Detailed Description
 
-<div class="textblock">
-
 File system creation and last modification identification class.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -222,57 +136,83 @@ File system creation and last modification identification class.
 
 ## <span class="permalink">[◆ ](#a2d8df3048faeb2b71d5f76ccc4960f3c)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                               |     |      |              |
-|-------------------------------------------------------------------------------|-----|------|--------------|
-| copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears.\_\_init\_\_ | (   |      | *self*,      |
-|                                                                               |     | str  | *file_path*  |
-|                                                                               | )   |      |              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>file_path</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|           |                                                   |
-|-----------|---------------------------------------------------|
-| file_path | (string): Path and file name of the file to query |
-
-</div>
-
-</div>
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">file_path</td>
+<td>(string): Path and file name of the file to query</td>
+</tr>
+</tbody>
+</table>
 
 ## Member Function Documentation
 
 <span id="a1ac871cbcc757a8f27c5f5ed2a0bf7d0"></span>
 
-## <span class="permalink">[◆ ](#a1ac871cbcc757a8f27c5f5ed2a0bf7d0)</span>cvt_timestamp_to_year()
+## <span class="permalink">[◆ ](#a1ac871cbcc757a8f27c5f5ed2a0bf7d0)</span>cvt\_timestamp\_to\_year()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                            |     |        |            |
-|--------------------------------------------------------------------------------------------|-----|--------|------------|
-| str copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears.cvt_timestamp_to_year | (   |        | *self*,    |
-|                                                                                            |     | float  | *seconds*  |
-|                                                                                            | )   |        |            |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">str
+copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears.cvt_timestamp_to_year</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">float </td>
+<td class="paramname"><em>seconds</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Convert the input seconds timestamp to the year value.
 
 Parameters  
-|         |                                             |
-|---------|---------------------------------------------|
-| seconds | (float) Number of seconds since 01-Jan-1970 |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">seconds</td>
+<td>(float) Number of seconds since 01-Jan-1970</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -280,42 +220,34 @@ Returns
 str - Year value string corresponding to the input seconds or None if
 there was a conversion error
 
-</div>
-
-</div>
-
 <span id="aa935889ddb0ced80dcf1b95c4c364239"></span>
 
-## <span class="permalink">[◆ ](#aa935889ddb0ced80dcf1b95c4c364239)</span>get_file_years()
+## <span class="permalink">[◆ ](#aa935889ddb0ced80dcf1b95c4c364239)</span>get\_file\_years()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                       |     |     |        |     |     |
-|---------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| tuple copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears.get_file_years | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears.get_file_years</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the file creation year and last modification n year.
 
 Returns  
 tuple - creation year string, last modification year string
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**file_dates.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**file\_dates.py**
 
 ------------------------------------------------------------------------
 

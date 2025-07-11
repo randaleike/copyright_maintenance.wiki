@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,93 +14,24 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **file\_dates**
+-   <a
+    href="GetGitArchiveFileYears"
+    class="el">GetGitArchiveFileYears</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **file_dates**
-- <a
-  href="GetGitArchiveFileYears"
-  class="el">GetGitArchiveFileYears</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Protected
-Attributes](#pro-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Protected
+Attributes](#pro-attribs) | [List of all
 members](GetGitArchiveFileYears-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears
+copyright\_maintenance\_grocsoftware.file\_dates.GetGitArchiveFileYears
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 File creation and last modification from git archive class.
 [More...](GetGitArchiveFileYears#details)
@@ -232,11 +150,7 @@ data-valign="bottom"><strong>_file_path</strong></td>
 
 ## Detailed Description
 
-<div class="textblock">
-
 File creation and last modification from git archive class.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -244,115 +158,118 @@ File creation and last modification from git archive class.
 
 ## <span class="permalink">[◆ ](#a9b990f445a252efcc7ef2959f58a0f1a)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                   |     |      |              |
-|-----------------------------------------------------------------------------------|-----|------|--------------|
-| copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.\_\_init\_\_ | (   |      | *self*,      |
-|                                                                                   |     | str  | *file_path*  |
-|                                                                                   | )   |      |              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>file_path</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|           |                                                   |
-|-----------|---------------------------------------------------|
-| file_path | (string): Path and file name of the file to query |
-
-</div>
-
-</div>
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">file_path</td>
+<td>(string): Path and file name of the file to query</td>
+</tr>
+</tbody>
+</table>
 
 ## Member Function Documentation
 
 <span id="ac90b9112de213d5aabe88b402076ce33"></span>
 
-## <span class="permalink">[◆ ](#ac90b9112de213d5aabe88b402076ce33)</span>get_creation_year()
+## <span class="permalink">[◆ ](#ac90b9112de213d5aabe88b402076ce33)</span>get\_creation\_year()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                            |     |     |        |     |     |
-|--------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| str copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.get_creation_year | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">str
+copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.get_creation_year</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the file creation year from the git archive.
 
 Returns  
 str - creation year string or None if the git call failed
 
-</div>
-
-</div>
-
 <span id="ae9602bda576727a6701b0dd5e03ecfff"></span>
 
-## <span class="permalink">[◆ ](#ae9602bda576727a6701b0dd5e03ecfff)</span>get_file_years()
+## <span class="permalink">[◆ ](#ae9602bda576727a6701b0dd5e03ecfff)</span>get\_file\_years()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                           |     |     |        |     |     |
-|-------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| tuple copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.get_file_years | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.get_file_years</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the file creation year and last modification n year.
 
 Returns  
 tuple - creation year string, last modification year string
 
-</div>
-
-</div>
-
 <span id="a52344528b0ab4dbf225742708601f960"></span>
 
-## <span class="permalink">[◆ ](#a52344528b0ab4dbf225742708601f960)</span>get_last_modification_year()
+## <span class="permalink">[◆ ](#a52344528b0ab4dbf225742708601f960)</span>get\_last\_modification\_year()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                     |     |     |        |     |     |
-|-----------------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| str copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.get_last_modification_year | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">str
+copyright_maintenance_grocsoftware.file_dates.GetGitArchiveFileYears.get_last_modification_year</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Get the file last modification year from the git archive.
 
 Returns  
 str - last modification year string or None if the git call failed
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**file_dates.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**file\_dates.py**
 
 ------------------------------------------------------------------------
 

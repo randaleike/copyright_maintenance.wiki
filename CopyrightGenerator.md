@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,95 +14,25 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_generator**
+-   <a
+    href="CopyrightGenerator"
+    class="el">CopyrightGenerator</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_generator**
-- <a
-  href="CopyrightGenerator"
-  class="el">CopyrightGenerator</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Public
-Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
-\| [Static Protected Member Functions](#pro-static-methods) \| [List of
-all
+[Public Member Functions](#pub-methods) | [Public
+Attributes](#pub-attribs) | [Protected Member Functions](#pro-methods) |
+[Static Protected Member Functions](#pro-static-methods) | [List of all
 members](CopyrightGenerator-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator
+copyright\_maintenance\_grocsoftware.copyright\_generator.CopyrightGenerator
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Copyright message generator.
 [More...](CopyrightGenerator#details)
@@ -342,25 +259,17 @@ message.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Copyright message generator.
 
 This class is used to generate new copyright message values based on a
 previously parsed copyright message and new dates or completely new
 copyright messages if a previously parsed message is unavailable.
 
-</div>
-
 ## Member Function Documentation
 
 <span id="a9cc15b1617e72dd5c72ea0bc33235ae4"></span>
 
-## <span class="permalink">[◆ ](#a9cc15b1617e72dd5c72ea0bc33235ae4)</span>\_get_default_copyright_msg()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a9cc15b1617e72dd5c72ea0bc33235ae4)</span>\_get\_default\_copyright\_msg()
 
 <table class="mlabels">
 <colgroup>
@@ -405,17 +314,21 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Generate a new multiyear copyright message using default values.
 
 Parameters  
-|                  |                                               |
-|------------------|-----------------------------------------------|
-| create_year      | (integer): File creation date                 |
-| last_modify_year | (integer): Last modification date of the file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -424,17 +337,9 @@ bool: True is the copyright dates changed, else false
 
 string : New or old copyright message
 
-</div>
-
-</div>
-
 <span id="aa370e62539c856256d561021baceac75"></span>
 
-## <span class="permalink">[◆ ](#aa370e62539c856256d561021baceac75)</span>\_get_new_copyright_msg()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#aa370e62539c856256d561021baceac75)</span>\_get\_new\_copyright\_msg()
 
 <table class="mlabels">
 <colgroup>
@@ -479,18 +384,22 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Determine if a new copyright message is required and return if message
 changed and the new copyright message.
 
 Parameters  
-|                  |                                               |
-|------------------|-----------------------------------------------|
-| create_year      | (integer): File creation date                 |
-| last_modify_year | (integer): Last modification date of the file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -499,17 +408,9 @@ bool: True is the copyright dates changed, else false
 
 string : New or old copyright message
 
-</div>
-
-</div>
-
 <span id="a369e7dc9ed1b18610e3adf5df37012cd"></span>
 
-## <span class="permalink">[◆ ](#a369e7dc9ed1b18610e3adf5df37012cd)</span>\_is_multi_year()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a369e7dc9ed1b18610e3adf5df37012cd)</span>\_is\_multi\_year()
 
 <table class="mlabels">
 <colgroup>
@@ -549,58 +450,89 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Determine if this is a multi or single year message.
 
 Parameters  
-|                  |                                                       |
-|------------------|-------------------------------------------------------|
-| create_year      | (integer): File creation date                         |
-| last_modify_year | (integer): Last modification date of the file or None |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file or None</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
-bool - True if last_modify_year is not None and last_modify_year !=
-create_year
-
-</div>
-
-</div>
+bool - True if last\_modify\_year is not None and last\_modify\_year !=
+create\_year
 
 <span id="a6d647b56d7b0c130fd308411edb08afa"></span>
 
-## <span class="permalink">[◆ ](#a6d647b56d7b0c130fd308411edb08afa)</span>add_copyright_owner()
+## <span class="permalink">[◆ ](#a6d647b56d7b0c130fd308411edb08afa)</span>add\_copyright\_owner()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                     |     |      |                     |
-|-----------------------------------------------------------------------------------------------------|-----|------|---------------------|
-| tuple copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.add_copyright_owner | (   |      | *self*,             |
-|                                                                                                     |     | int  | *create_year*,      |
-|                                                                                                     |     | int  | *last_modify_year*, |
-|                                                                                                     |     | str  | *new_owner*         |
-|                                                                                                     | )   |      |                     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.add_copyright_owner</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>create_year</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>last_modify_year</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>new_owner</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Modify the old copyright message to end with the transition year input
 and create a new copyright message with the transition year and new
 owner.
 
 Parameters  
-|                  |                                               |
-|------------------|-----------------------------------------------|
-| create_year      | (integer): File creation date                 |
-| last_modify_year | (integer): Last modification date of the file |
-| new_owner        | (string): Owner for the new message           |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file</td>
+</tr>
+<tr class="odd">
+<td class="paramname">new_owner</td>
+<td>(string): Owner for the new message</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -609,42 +541,78 @@ bool: True is the copyright dates changed, else false
 
 string : New owner copyright message
 
-</div>
-
-</div>
-
 <span id="a9d0859544cad7398c8e61496433a77a4"></span>
 
-## <span class="permalink">[◆ ](#a9d0859544cad7398c8e61496433a77a4)</span>create_copyright_transition()
+## <span class="permalink">[◆ ](#a9d0859544cad7398c8e61496433a77a4)</span>create\_copyright\_transition()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                             |     |      |                     |
-|-------------------------------------------------------------------------------------------------------------|-----|------|---------------------|
-| tuple copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.create_copyright_transition | (   |      | *self*,             |
-|                                                                                                             |     | int  | *create_year*,      |
-|                                                                                                             |     | int  | *transition_year*,  |
-|                                                                                                             |     | int  | *last_modify_year*, |
-|                                                                                                             |     | str  | *new_owner*         |
-|                                                                                                             | )   |      |                     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.create_copyright_transition</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>create_year</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>transition_year</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>last_modify_year</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>new_owner</em> </td>
+</tr>
+<tr class="even">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Modify the old copyright message to end with the transition year input
 and create a new copyright message with the transition year and new
 owner.
 
 Parameters  
-|                  |                                                                  |
-|------------------|------------------------------------------------------------------|
-| create_year      | (integer): File creation date                                    |
-| transition_year  | (integer): Last year of first message, first year of new message |
-| last_modify_year | (integer): Last modification date of the file                    |
-| new_owner        | (string): Owner for the new message                              |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">transition_year</td>
+<td>(integer): Last year of first message, first year of new
+message</td>
+</tr>
+<tr class="odd">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file</td>
+</tr>
+<tr class="even">
+<td class="paramname">new_owner</td>
+<td>(string): Owner for the new message</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -655,75 +623,123 @@ string : New or old copyright message
 
 string : New owner copyright message
 
-</div>
-
-</div>
-
 <span id="a3b57d9cb8e7881f61f6bd8f2a67fa86b"></span>
 
-## <span class="permalink">[◆ ](#a3b57d9cb8e7881f61f6bd8f2a67fa86b)</span>create_new_copyright()
+## <span class="permalink">[◆ ](#a3b57d9cb8e7881f61f6bd8f2a67fa86b)</span>create\_new\_copyright()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                    |     |       |                              |
-|----------------------------------------------------------------------------------------------------|-----|-------|------------------------------|
-| str copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.create_new_copyright | (   |       | *self*,                      |
-|                                                                                                    |     | str   | *owner*,                     |
-|                                                                                                    |     | int   | *create_year*,               |
-|                                                                                                    |     | int   | *last_modify_year* = `None`  |
-|                                                                                                    | )   |       |                              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">str
+copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.create_new_copyright</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>owner</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>create_year</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int  </td>
+<td class="paramname"><em>last_modify_year</em> =
+<code>None</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Create a new copyright message from scratch.
 
 Parameters  
-|                  |                                               |
-|------------------|-----------------------------------------------|
-| owner            | (string): Owner for the new message           |
-| create_year      | (integer): File creation date                 |
-| last_modify_year | (integer): Last modification date of the file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">owner</td>
+<td>(string): Owner for the new message</td>
+</tr>
+<tr class="even">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="odd">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 string : New owner copyright message
 
-</div>
-
-</div>
-
 <span id="a8858b4fd8e41314ca845531b7b854b0f"></span>
 
-## <span class="permalink">[◆ ](#a8858b4fd8e41314ca845531b7b854b0f)</span>get_new_copyright_msg()
+## <span class="permalink">[◆ ](#a8858b4fd8e41314ca845531b7b854b0f)</span>get\_new\_copyright\_msg()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                       |     |       |                              |
-|-------------------------------------------------------------------------------------------------------|-----|-------|------------------------------|
-| tuple copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.get_new_copyright_msg | (   |       | *self*,                      |
-|                                                                                                       |     | int   | *create_year*,               |
-|                                                                                                       |     | int   | *last_modify_year* = `None`  |
-|                                                                                                       | )   |       |                              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.copyright_generator.CopyrightGenerator.get_new_copyright_msg</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>create_year</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int  </td>
+<td class="paramname"><em>last_modify_year</em> =
+<code>None</code> </td>
+</tr>
+<tr class="even">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Determine if a new copyright message is required and return if message
 changed and the new copyright message.
 
 Parameters  
-|                  |                                                       |
-|------------------|-------------------------------------------------------|
-| create_year      | (integer): File creation date                         |
-| last_modify_year | (integer): Last modification date of the file or None |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="even">
+<td class="paramname">last_modify_year</td>
+<td>(integer): Last modification date of the file or None</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -732,17 +748,11 @@ bool: True is the copyright dates changed, else false
 
 string : New or old copyright message
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**copyright_generator.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**copyright\_generator.py**
 
 ------------------------------------------------------------------------
 

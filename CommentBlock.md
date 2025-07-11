@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.comment_block.CommentBlock Class
-  Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,108 +14,31 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **comment\_block**
+-   <a
+    href="CommentBlock"
+    class="el">CommentBlock</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **comment_block**
-- <a
-  href="CommentBlock"
-  class="el">CommentBlock</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Public
-Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
-\| [Protected Attributes](#pro-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Public
+Attributes](#pub-attribs) | [Protected Member Functions](#pro-methods) |
+[Protected Attributes](#pro-attribs) | [List of all
 members](CommentBlock-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.comment_block.CommentBlock Class
+copyright\_maintenance\_grocsoftware.comment\_block.CommentBlock Class
 Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Identify the start and end of a comment block.
 [More...](CommentBlock#details)
 
-<div class="dynheader">
-
 Inheritance diagram for
-copyright_maintenance_grocsoftware.comment_block.CommentBlock:
-
-</div>
-
-<div class="dyncontent">
-
-<div class="center">
+copyright\_maintenance\_grocsoftware.comment\_block.CommentBlock:
 
 <img
 src="CommentBlock__inherit__graph.png"
@@ -136,11 +46,7 @@ data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8comment__block_8CommentBlock_inherit__map"
 alt="Inheritance graph" />
 
-</div>
-
 <span class="legend">\[[legend](graph_legend)\]</span>
-
-</div>
 
 <table class="memberdecls">
 <colgroup>
@@ -390,11 +296,7 @@ message.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Identify the start and end of a comment block.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -402,46 +304,63 @@ Identify the start and end of a comment block.
 
 ## <span class="permalink">[◆ ](#aa0ec13b9b779b6a37f2a4b6e29a12649)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                            |     |        |                             |
-|----------------------------------------------------------------------------|-----|--------|-----------------------------|
-| copyright_maintenance_grocsoftware.comment_block.CommentBlock.\_\_init\_\_ | (   |        | *self*,                     |
-|                                                                            |     |        | *input_file*,               |
-|                                                                            |     | dict   | *comment_markers* = `None`  |
-|                                                                            | )   |        |                             |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.comment_block.CommentBlock.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>input_file</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">dict  </td>
+<td class="paramname"><em>comment_markers</em> = <code>None</code> </td>
+</tr>
+<tr class="even">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|                 |                                                                                  |
-|-----------------|----------------------------------------------------------------------------------|
-| input_file      | (file): Open file object to read and identify the copyright block in.            |
-| comment_markers | (CommentBlockDelim element): Comment deliminter markers for the input file type. |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">input_file</td>
+<td>(file): Open file object to read and identify the copyright block
+in.</td>
+</tr>
+<tr class="even">
+<td class="paramname">comment_markers</td>
+<td>(CommentBlockDelim element): Comment deliminter markers for the
+input file type.</td>
+</tr>
+</tbody>
+</table>
 
 Reimplemented in <a
 href="CopyrightCommentBlock#a3ca86a2eaa85293a79945de9eabb520e"
 class="el">copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock</a>.
 
-</div>
-
-</div>
-
 ## Member Function Documentation
 
 <span id="ad113ae023cf7462288dcada616b988cc"></span>
 
-## <span class="permalink">[◆ ](#ad113ae023cf7462288dcada616b988cc)</span>\_is_previous_line_comment_end()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#ad113ae023cf7462288dcada616b988cc)</span>\_is\_previous\_line\_comment\_end()
 
 <table class="mlabels">
 <colgroup>
@@ -485,17 +404,21 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Check if the previous line is the end of a comment block.
 
 Parameters  
-|               |                                                        |
-|---------------|--------------------------------------------------------|
-| previous_line | (string): previous line previous line of the test file |
-| current_line  | (string): current line current line of the test file   |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">previous_line</td>
+<td>(string): previous line previous line of the test file</td>
+</tr>
+<tr class="even">
+<td class="paramname">current_line</td>
+<td>(string): current line current line of the test file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -503,17 +426,9 @@ Returns
 bool: True if the previous line is the end of a comment block, else
 False
 
-</div>
-
-</div>
-
 <span id="aeb8a215eb794f263252564bb6622a05f"></span>
 
-## <span class="permalink">[◆ ](#aeb8a215eb794f263252564bb6622a05f)</span>\_is_previous_line_comment_start()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#aeb8a215eb794f263252564bb6622a05f)</span>\_is\_previous\_line\_comment\_start()
 
 <table class="mlabels">
 <colgroup>
@@ -557,17 +472,21 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Check if the previous line is the start of a comment block.
 
 Parameters  
-|               |                                                        |
-|---------------|--------------------------------------------------------|
-| previous_line | (string): previous line previous line of the test file |
-| current_line  | (string): current line current line of the test file   |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">previous_line</td>
+<td>(string): previous line previous line of the test file</td>
+</tr>
+<tr class="even">
+<td class="paramname">current_line</td>
+<td>(string): current line current line of the test file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -575,25 +494,23 @@ Returns
 bool: True if the previous line is the start of a comment block, else
 False
 
-</div>
-
-</div>
-
 <span id="acb303d68ad3dd6289199e43fe187aa8f"></span>
 
-## <span class="permalink">[◆ ](#acb303d68ad3dd6289199e43fe187aa8f)</span>find_next_comment_block()
+## <span class="permalink">[◆ ](#acb303d68ad3dd6289199e43fe187aa8f)</span>find\_next\_comment\_block()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                            |     |     |        |     |     |
-|--------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| bool copyright_maintenance_grocsoftware.comment_block.CommentBlock.find_next_comment_block | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.comment_block.CommentBlock.find_next_comment_block</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Scan the current file from the current location to find a copyright
 comment block.
@@ -602,85 +519,101 @@ Returns
 bool: True if comment block found, else False if end of file found
 before next comment block
 
-</div>
-
-</div>
-
 <span id="a9ea821a6a3d20877a7c0e724e5a6d473"></span>
 
-## <span class="permalink">[◆ ](#a9ea821a6a3d20877a7c0e724e5a6d473)</span>is_current_line_comment_end()
+## <span class="permalink">[◆ ](#a9ea821a6a3d20877a7c0e724e5a6d473)</span>is\_current\_line\_comment\_end()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                |     |      |                 |
-|------------------------------------------------------------------------------------------------|-----|------|-----------------|
-| bool copyright_maintenance_grocsoftware.comment_block.CommentBlock.is_current_line_comment_end | (   |      | *self*,         |
-|                                                                                                |     | str  | *current_line*  |
-|                                                                                                | )   |      |                 |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.comment_block.CommentBlock.is_current_line_comment_end</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>current_line</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Check if the line is the end of a comment block.
 
 Parameters  
-|              |                                                      |
-|--------------|------------------------------------------------------|
-| current_line | (string): current line current line of the test file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_line</td>
+<td>(string): current line current line of the test file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool: True if the current line is the end of a comment block, else False
 
-</div>
-
-</div>
-
 <span id="a18bf69dd1ed8de0b1224cce62327b2b1"></span>
 
-## <span class="permalink">[◆ ](#a18bf69dd1ed8de0b1224cce62327b2b1)</span>is_current_line_comment_start()
+## <span class="permalink">[◆ ](#a18bf69dd1ed8de0b1224cce62327b2b1)</span>is\_current\_line\_comment\_start()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                  |     |      |                 |
-|--------------------------------------------------------------------------------------------------|-----|------|-----------------|
-| bool copyright_maintenance_grocsoftware.comment_block.CommentBlock.is_current_line_comment_start | (   |      | *self*,         |
-|                                                                                                  |     | str  | *current_line*  |
-|                                                                                                  | )   |      |                 |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">bool
+copyright_maintenance_grocsoftware.comment_block.CommentBlock.is_current_line_comment_start</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>current_line</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Determine if the input current line is the start of a comment block.
 
 Parameters  
-|              |                                                      |
-|--------------|------------------------------------------------------|
-| current_line | (string): current line current line of the test file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">current_line</td>
+<td>(string): current line current line of the test file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 bool: True if this line is the start of a comment block, else False
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**comment_block.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**comment\_block.py**
 
 ------------------------------------------------------------------------
 

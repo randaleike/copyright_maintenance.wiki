@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,107 +14,30 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_tools**
+-   <a
+    href="copyright__tools_1_1CopyrightParseEnglish"
+    class="el">CopyrightParseEnglish</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_tools**
-- <a
-  href="copyright__tools_1_1CopyrightParseEnglish"
-  class="el">CopyrightParseEnglish</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Static Public
-Attributes](#pub-static-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Static Public
+Attributes](#pub-static-attribs) | [List of all
 members](copyright__tools_1_1CopyrightParseEnglish-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightParseEnglish
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 English copyright parsing and new message class.
 [More...](copyright__tools_1_1CopyrightParseEnglish#details)
 
-<div class="dynheader">
-
 Inheritance diagram for
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish:
-
-</div>
-
-<div class="dyncontent">
-
-<div class="center">
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightParseEnglish:
 
 <img
 src="copyright__tools_1_1CopyrightParseEnglish__inherit__graph.png"
@@ -135,22 +45,10 @@ data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8copyright__tools_8CopyrightParseEnglish_inherit__map"
 alt="Inheritance graph" />
 
-</div>
-
 <span class="legend">\[[legend](graph_legend)\]</span>
 
-</div>
-
-<div class="dynheader">
-
 Collaboration diagram for
-copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish:
-
-</div>
-
-<div class="dyncontent">
-
-<div class="center">
+copyright\_maintenance\_grocsoftware.copyright\_tools.CopyrightParseEnglish:
 
 <img
 src="copyright__tools_1_1CopyrightParseEnglish__coll__graph.png"
@@ -158,11 +56,7 @@ data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8copyright__tools_8CopyrightParseEnglish_coll__map"
 alt="Collaboration graph" />
 
-</div>
-
 <span class="legend">\[[legend](graph_legend)\]</span>
-
-</div>
 
 <table class="memberdecls">
 <colgroup>
@@ -907,15 +801,11 @@ class="even separator:a11fdf5426e992e44861dceb5fb8b03d8 inherit pro_methods_copy
 
 ## Detailed Description
 
-<div class="textblock">
-
 English copyright parsing and new message class.
 
 Utility class used to parse the existing copyright message into it's
 component parts and generate a new copyright message if the copyright
 years change.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -923,91 +813,169 @@ years change.
 
 ## <span class="permalink">[◆ ](#a93814114a047fd8b96dac0e85fbf3dbe)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                       |     |     |                                                              |
-|---------------------------------------------------------------------------------------|-----|-----|--------------------------------------------------------------|
-| copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish.\_\_init\_\_ | (   |     | *self*,                                                      |
-|                                                                                       |     |     | *copyright_search_msg* = `r'Copyright|COPYRIGHT|copyright'`, |
-|                                                                                       |     |     | *copyright_search_tag* = `r'\([cC]\)'`,                      |
-|                                                                                       |     |     | *copyright_search_date* = `r'(\d{4})'`,                      |
-|                                                                                       |     |     | *copyright_owner_spec* = `r'[a-zA-Z0-9,\./\- @]'`,           |
-|                                                                                       |     |     | *use_unicode* = `False`                                      |
-|                                                                                       | )   |     |                                                              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>copyright_search_msg</em> =
+<code>r'Copyright|COPYRIGHT|copyright'</code>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>copyright_search_tag</em> =
+<code>r'\([cC]\)'</code>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>copyright_search_date</em> =
+<code>r'(\d{4})'</code>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>copyright_owner_spec</em> =
+<code>r'[a-zA-Z0-9,\./\- @]'</code>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>use_unicode</em> = <code>False</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|                       |                                                                                                                        |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------|
-| copyright_search_msg  | (string): Regular expresssion string used to identify the copyright word from the input copyright message string       |
-| copyright_search_tag  | (string): Regular expresssion string used to identify the copyright tag marker from the input copyright message string |
-| copyright_search_date | (string): Regular expresssion string used to parse the date vaule(s) from the input copyright message string           |
-| copyright_owner_spec  | (string): Regular expresssion containing the allowed owner characters                                                  |
-| use_unicode           | (bool): Set to true if unicode matching is required. Default is ASCII only processing                                  |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">copyright_search_msg</td>
+<td>(string): Regular expresssion string used to identify the copyright
+word from the input copyright message string</td>
+</tr>
+<tr class="even">
+<td class="paramname">copyright_search_tag</td>
+<td>(string): Regular expresssion string used to identify the copyright
+tag marker from the input copyright message string</td>
+</tr>
+<tr class="odd">
+<td class="paramname">copyright_search_date</td>
+<td>(string): Regular expresssion string used to parse the date vaule(s)
+from the input copyright message string</td>
+</tr>
+<tr class="even">
+<td class="paramname">copyright_owner_spec</td>
+<td>(string): Regular expresssion containing the allowed owner
+characters</td>
+</tr>
+<tr class="odd">
+<td class="paramname">use_unicode</td>
+<td>(bool): Set to true if unicode matching is required. Default is
+ASCII only processing</td>
+</tr>
+</tbody>
+</table>
 
 Reimplemented from <a
 href="copyright__tools_1_1CopyrightParse#a1b26b86f222ecbeb562e4b32902ea05c"
 class="el">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParse</a>.
 
-</div>
-
-</div>
-
 ## Member Function Documentation
 
 <span id="a3c3e91b883c0054fd058f2e06e25f727"></span>
 
-## <span class="permalink">[◆ ](#a3c3e91b883c0054fd058f2e06e25f727)</span>create_copyright_msg()
+## <span class="permalink">[◆ ](#a3c3e91b883c0054fd058f2e06e25f727)</span>create\_copyright\_msg()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                               |     |       |                              |
-|-----------------------------------------------------------------------------------------------|-----|-------|------------------------------|
-| copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish.create_copyright_msg | (   |       | *self*,                      |
-|                                                                                               |     | str   | *owner*,                     |
-|                                                                                               |     | int   | *create_year*,               |
-|                                                                                               |     | int   | *last_modify_year* = `None`  |
-|                                                                                               | )   |       |                              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_tools.CopyrightParseEnglish.create_copyright_msg</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">str </td>
+<td class="paramname"><em>owner</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>create_year</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int  </td>
+<td class="paramname"><em>last_modify_year</em> =
+<code>None</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Generate a new multiple year copyright message for the input creation
 year with the parsed copyright message, tag and owner.
 
 Parameters  
-|                  |                                        |
-|------------------|----------------------------------------|
-| owner            | (string): Owner string to use          |
-| create_year      | (integer): File creation date          |
-| last_modify_year | (integer): File last modification date |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">owner</td>
+<td>(string): Owner string to use</td>
+</tr>
+<tr class="even">
+<td class="paramname">create_year</td>
+<td>(integer): File creation date</td>
+</tr>
+<tr class="odd">
+<td class="paramname">last_modify_year</td>
+<td>(integer): File last modification date</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
 Returns  
 string : New copyright message
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**copyright_tools.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**copyright\_tools.py**
 
 ------------------------------------------------------------------------
 

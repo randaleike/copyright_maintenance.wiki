@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,109 +14,32 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **update\_copyright**
+-   <a
+    href="CopyrightCommentBlock"
+    class="el">CopyrightCommentBlock</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **update_copyright**
-- <a
-  href="CopyrightCommentBlock"
-  class="el">CopyrightCommentBlock</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Public
-Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
-\| [Protected Attributes](#pro-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Public
+Attributes](#pub-attribs) | [Protected Member Functions](#pro-methods) |
+[Protected Attributes](#pro-attribs) | [List of all
 members](CopyrightCommentBlock-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock
+copyright\_maintenance\_grocsoftware.update\_copyright.CopyrightCommentBlock
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Identify the start and end of a comment blocks and determine if the
 copyright message is in the block(s)
 [More...](CopyrightCommentBlock#details)
 
-<div class="dynheader">
-
 Inheritance diagram for
-copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock:
-
-</div>
-
-<div class="dyncontent">
-
-<div class="center">
+copyright\_maintenance\_grocsoftware.update\_copyright.CopyrightCommentBlock:
 
 <img
 src="CopyrightCommentBlock__inherit__graph.png"
@@ -137,22 +47,10 @@ data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8update__copyright_8CopyrightCommentBlock_inherit__map"
 alt="Inheritance graph" />
 
-</div>
-
 <span class="legend">\[[legend](graph_legend)\]</span>
 
-</div>
-
-<div class="dynheader">
-
 Collaboration diagram for
-copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock:
-
-</div>
-
-<div class="dyncontent">
-
-<div class="center">
+copyright\_maintenance\_grocsoftware.update\_copyright.CopyrightCommentBlock:
 
 <img
 src="CopyrightCommentBlock__coll__graph.png"
@@ -160,11 +58,7 @@ data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8update__copyright_8CopyrightCommentBlock_coll__map"
 alt="Collaboration graph" />
 
-</div>
-
 <span class="legend">\[[legend](graph_legend)\]</span>
-
-</div>
 
 <table class="memberdecls">
 <colgroup>
@@ -588,12 +482,8 @@ class="odd separator:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_Comme
 
 ## Detailed Description
 
-<div class="textblock">
-
 Identify the start and end of a comment blocks and determine if the
 copyright message is in the block(s)
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -601,31 +491,67 @@ copyright message is in the block(s)
 
 ## <span class="permalink">[◆ ](#a3ca86a2eaa85293a79945de9eabb520e)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                        |     |        |                              |
-|----------------------------------------------------------------------------------------|-----|--------|------------------------------|
-| copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock.\_\_init\_\_ | (   |        | *self*,                      |
-|                                                                                        |     |        | *input_file*,                |
-|                                                                                        |     | dict   | *comment_markers* = `None`,  |
-|                                                                                        |     |        | *copyright_parser* = `None`  |
-|                                                                                        | )   |        |                              |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>input_file</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">dict  </td>
+<td class="paramname"><em>comment_markers</em> = <code>None</code>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>copyright_parser</em> =
+<code>None</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|                                   |                                                                            |
-|-----------------------------------|----------------------------------------------------------------------------|
-| self(CopyrightCommentBlock)       | \- Object reference                                                        |
-| input_file(file)                  | \- Open file object to read and identify the copyright block in.           |
-| comment_markers(CommentBlockDelim | element) - Comment deliminter markers for the input file type.             |
-| copyright_parser(CopyrightParse   | object) - Copyright parser object or None if default parser is to be used. |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">self(CopyrightCommentBlock)</td>
+<td>- Object reference</td>
+</tr>
+<tr class="even">
+<td class="paramname">input_file(file)</td>
+<td>- Open file object to read and identify the copyright block in.</td>
+</tr>
+<tr class="odd">
+<td class="paramname">comment_markers(CommentBlockDelim</td>
+<td>element) - Comment deliminter markers for the input file type.</td>
+</tr>
+<tr class="even">
+<td class="paramname">copyright_parser(CopyrightParse</td>
+<td>object) - Copyright parser object or None if default parser is to be
+used.</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -636,19 +562,11 @@ Reimplemented from <a
 href="CommentBlock#aa0ec13b9b779b6a37f2a4b6e29a12649"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>.
 
-</div>
-
-</div>
-
 ## Member Function Documentation
 
 <span id="ace1a463e64100e733101c67fe489ffc3"></span>
 
-## <span class="permalink">[◆ ](#ace1a463e64100e733101c67fe489ffc3)</span>\_is_copyright_comment_block()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#ace1a463e64100e733101c67fe489ffc3)</span>\_is\_copyright\_comment\_block()
 
 <table class="mlabels">
 <colgroup>
@@ -692,17 +610,21 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Check if the copyright message is within the current comment block.
 
 Parameters  
-|                      |                                                      |
-|----------------------|------------------------------------------------------|
-| comment_blk_strt_off | (fileoffset): File offset of the comment block start |
-| comment_blk_end_off  | (fileoffset): File offset of the comment block start |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">comment_blk_strt_off</td>
+<td>(fileoffset): File offset of the comment block start</td>
+</tr>
+<tr class="even">
+<td class="paramname">comment_blk_end_off</td>
+<td>(fileoffset): File offset of the comment block start</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -712,17 +634,9 @@ bool: True if copyright message is found, else false
 dictionary: {'lineOffset': Starting file offset of the copyright message
 line, 'text': Current copyright text line}
 
-</div>
-
-</div>
-
 <span id="a3d58cd3236a6833c48983343f855ab00"></span>
 
-## <span class="permalink">[◆ ](#a3d58cd3236a6833c48983343f855ab00)</span>\_is_find_next_copyright_block()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#a3d58cd3236a6833c48983343f855ab00)</span>\_is\_find\_next\_copyright\_block()
 
 <table class="mlabels">
 <colgroup>
@@ -750,10 +664,6 @@ class="mlabel">protected</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Scan the current file from the current location to find a copyright
 comment block.
 
@@ -767,25 +677,23 @@ comment block ending line start file offset, 'copyrightMsgs': list of
 copyright data dictionaries \[{'lineOffset': Starting file offset of the
 copyright message line, 'text': Current copyright text line}\] }
 
-</div>
-
-</div>
-
 <span id="abd55a00700212f16024e77b6eb3adb32"></span>
 
-## <span class="permalink">[◆ ](#abd55a00700212f16024e77b6eb3adb32)</span>find_copyright_blocks()
+## <span class="permalink">[◆ ](#abd55a00700212f16024e77b6eb3adb32)</span>find\_copyright\_blocks()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                      |     |     |        |     |     |
-|------------------------------------------------------------------------------------------------------|-----|-----|--------|-----|-----|
-| list copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock.find_copyright_blocks | (   |     | *self* | )   |     |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">list
+copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock.find_copyright_blocks</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em></td>
+<td>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Scan the file for the comment block.
 
@@ -798,17 +706,11 @@ list of copyright data dictionaries \[{'lineOffset': Starting file
 offset of the copyright message line, 'text': Current copyright text
 line}\] }\]
 
-</div>
-
-</div>
-
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**update_copyright.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**update\_copyright.py**
 
 ------------------------------------------------------------------------
 

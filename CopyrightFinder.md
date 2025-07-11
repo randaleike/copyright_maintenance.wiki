@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder
-  Class Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,93 +14,24 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **copyright\_finder**
+-   <a
+    href="CopyrightFinder"
+    class="el">CopyrightFinder</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **copyright_finder**
-- <a
-  href="CopyrightFinder"
-  class="el">CopyrightFinder</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Public Member Functions](#pub-methods) \| [Protected
-Attributes](#pro-attribs) \| [List of all
+[Public Member Functions](#pub-methods) | [Protected
+Attributes](#pro-attribs) | [List of all
 members](CopyrightFinder-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder
+copyright\_maintenance\_grocsoftware.copyright\_finder.CopyrightFinder
 Class Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Copyright message finder class.
 [More...](CopyrightFinder#details)
@@ -234,11 +152,7 @@ criteria, default copyright text and order specification.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Copyright message finder class.
-
-</div>
 
 ## Constructor & Destructor Documentation
 
@@ -246,50 +160,72 @@ Copyright message finder class.
 
 ## <span class="permalink">[◆ ](#a08e2d54030a5d7083e847fb7feb4693b)</span>\_\_init\_\_()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                  |     |     |                    |
-|----------------------------------------------------------------------------------|-----|-----|--------------------|
-| copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.\_\_init\_\_ | (   |     | *self*,            |
-|                                                                                  |     |     | *parser* = `None`  |
-|                                                                                  | )   |     |                    |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td
+class="memname">copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.__init__</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>parser</em> = <code>None</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Constructor.
 
 Parameters  
-|        |                                                                                          |
-|--------|------------------------------------------------------------------------------------------|
-| parser | (CopyrightParse object) - Copyright parser object to use or None to use a default parser |
-
-</div>
-
-</div>
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">parser</td>
+<td>(CopyrightParse object) - Copyright parser object to use or None to
+use a default parser</td>
+</tr>
+</tbody>
+</table>
 
 ## Member Function Documentation
 
 <span id="a772665fcafc0c68428041eb5d346e0f7"></span>
 
-## <span class="permalink">[◆ ](#a772665fcafc0c68428041eb5d346e0f7)</span>find_all_copyright_msg()
+## <span class="permalink">[◆ ](#a772665fcafc0c68428041eb5d346e0f7)</span>find\_all\_copyright\_msg()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                                  |     |     |               |
-|--------------------------------------------------------------------------------------------------|-----|-----|---------------|
-| tuple copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.find_all_copyright_msg | (   |     | *self*,       |
-|                                                                                                  |     |     | *input_file*  |
-|                                                                                                  | )   |     |               |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.find_all_copyright_msg</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>input_file</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Scan the current file from the current location to find a copyright
 comment block.
@@ -301,35 +237,46 @@ list of dictionary: Copyright message location data dictionary
 {'lineOffset': file offset of the copy right line, 'text': Copyright
 text line from the file}
 
-</div>
-
-</div>
-
 <span id="ae8d21246592c765be6127942a3fbe37f"></span>
 
-## <span class="permalink">[◆ ](#ae8d21246592c765be6127942a3fbe37f)</span>find_copyright_msg()
+## <span class="permalink">[◆ ](#ae8d21246592c765be6127942a3fbe37f)</span>find\_copyright\_msg()
 
-<div class="memitem">
-
-<div class="memproto">
-
-|                                                                                              |     |     |               |
-|----------------------------------------------------------------------------------------------|-----|-----|---------------|
-| tuple copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.find_copyright_msg | (   |     | *self*,       |
-|                                                                                              |     |     | *input_file*  |
-|                                                                                              | )   |     |               |
-
-</div>
-
-<div class="memdoc">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.find_copyright_msg</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>input_file</em> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 Scan the current file from the current location to find a copyright
 messge.
 
 Parameters  
-|            |                                              |
-|------------|----------------------------------------------|
-| input_file | (file object): File object, open for reading |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">input_file</td>
+<td>(file object): File object, open for reading</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -339,40 +286,68 @@ bool: True if copyright block is found, else false
 dictionary: Copyright message location data dictionary {'lineOffset':
 file offset of the copy right line, 'text': Copyright text line from the
 file}
-
-</div>
-
-</div>
 
 <span id="a73f0f672d5b9b1aa27004a2bb12e1cd7"></span>
 
-## <span class="permalink">[◆ ](#a73f0f672d5b9b1aa27004a2bb12e1cd7)</span>find_next_copyright_msg()
+## <span class="permalink">[◆ ](#a73f0f672d5b9b1aa27004a2bb12e1cd7)</span>find\_next\_copyright\_msg()
 
-<div class="memitem">
+<table class="memname">
+<tbody>
+<tr class="odd">
+<td class="memname">tuple
+copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.find_next_copyright_msg</td>
+<td>(</td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>self</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"> </td>
+<td class="paramname"><em>input_file</em>,</td>
+</tr>
+<tr class="odd">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int </td>
+<td class="paramname"><em>start_offset</em>,</td>
+</tr>
+<tr class="even">
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">int  </td>
+<td class="paramname"><em>end_offset</em> = <code>None</code> </td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
-<div class="memproto">
-
-|                                                                                                   |     |       |                        |
-|---------------------------------------------------------------------------------------------------|-----|-------|------------------------|
-| tuple copyright_maintenance_grocsoftware.copyright_finder.CopyrightFinder.find_next_copyright_msg | (   |       | *self*,                |
-|                                                                                                   |     |       | *input_file*,          |
-|                                                                                                   |     | int   | *start_offset*,        |
-|                                                                                                   |     | int   | *end_offset* = `None`  |
-|                                                                                                   | )   |       |                        |
-
-</div>
-
-<div class="memdoc">
-
-Scan the current file from the start_offset location to find the next
+Scan the current file from the start\_offset location to find the next
 copyright message.
 
 Parameters  
-|              |                                                                                  |
-|--------------|----------------------------------------------------------------------------------|
-| input_file   | (file object): File object, open for reading                                     |
-| start_offset | (file offset): File offset to begin the scan at.                                 |
-| end_offset   | (file offset): File offset to end the scan at or None to continue to end of file |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">input_file</td>
+<td>(file object): File object, open for reading</td>
+</tr>
+<tr class="even">
+<td class="paramname">start_offset</td>
+<td>(file offset): File offset to begin the scan at.</td>
+</tr>
+<tr class="odd">
+<td class="paramname">end_offset</td>
+<td>(file offset): File offset to end the scan at or None to continue to
+end of file</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -382,18 +357,12 @@ bool: True if copyright block is found, else false
 dictionary: Copyright message location data dictionary {'lineOffset':
 file offset of the copy right line, 'text': Copyright text line from the
 file}
-
-</div>
-
-</div>
 
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**copyright_finder.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**copyright\_finder.py**
 
 ------------------------------------------------------------------------
 

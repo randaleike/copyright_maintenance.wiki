@@ -1,14 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: Member List"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -25,104 +14,49 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **oscmdshell**
+-   <a
+    href="LinuxShell"
+    class="el">LinuxShell</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **oscmdshell**
-- <a
-  href="LinuxShell"
-  class="el">LinuxShell</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.oscmdshell.LinuxShell Member List
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
+copyright\_maintenance\_grocsoftware.oscmdshell.LinuxShell Member List
 
 This is the complete list of members for <a
 href="LinuxShell"
 class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>,
 including all inherited members.
 
-|                                                                                                                     |                                                                                   |     |
-|---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----|
-| <a                                                                                                                  
- href="LinuxShell#a9161cf9c7270fa92e9d734404f63a233"  
- class="el">seach_file</a>(self, str input_file_name, str searchregx)                                                 | <a                                                                                
-                                                                                                                       href="LinuxShell"  
-                                                                                                                       class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>            |     |
-| <a                                                                                                                  
- href="LinuxShell#a6155751233807012dab98ddb8e49b508"  
- class="el">stream_edit</a>(self, str input_file_name, str searchregx, str replaceregx, str output_file_name=None)    | <a                                                                                
-                                                                                                                       href="LinuxShell"  
-                                                                                                                       class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>            |     |
-
-</div>
+<table class="directory">
+<tbody>
+<tr class="odd even">
+<td class="entry"><a
+href="LinuxShell#a9161cf9c7270fa92e9d734404f63a233"
+class="el">seach_file</a>(self, str input_file_name, str
+searchregx)</td>
+<td class="entry"><a
+href="LinuxShell"
+class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a></td>
+<td class="entry"></td>
+</tr>
+<tr class="even odd">
+<td class="entry"><a
+href="LinuxShell#a6155751233807012dab98ddb8e49b508"
+class="el">stream_edit</a>(self, str input_file_name, str searchregx,
+str replaceregx, str output_file_name=None)</td>
+<td class="entry"><a
+href="LinuxShell"
+class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a></td>
+<td class="entry"></td>
+</tr>
+</tbody>
+</table>
 
 ------------------------------------------------------------------------
 

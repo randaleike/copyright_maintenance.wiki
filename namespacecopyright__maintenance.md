@@ -1,15 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance: copyright_maintenance Namespace
-  Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -26,74 +14,13 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance Namespace Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
+copyright\_maintenance Namespace Reference
 
 Utilities to get the creation and last modification years of a file.
 [More...](namespacecopyright__maintenance#details)
@@ -101,8 +28,6 @@ Utilities to get the creation and last modification years of a file.
 <span id="details"></span>
 
 ## Detailed Description
-
-<div class="textblock">
 
 Utilities to get the creation and last modification years of a file.
 
@@ -127,10 +52,6 @@ copyright text
 
 Scan source files and find the copyright message, parse the copyright
 into it's component parts and generate updates copyright text
-
-</div>
-
-</div>
 
 ------------------------------------------------------------------------
 

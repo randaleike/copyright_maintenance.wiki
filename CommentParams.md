@@ -1,16 +1,3 @@
----
-generator: Doxygen 1.9.8
-lang: en-US
-title: "copyright_maintenance:
-  copyright_maintenance_grocsoftware.comment_block.CommentParams Class
-  Reference"
-viewport: width=device-width, initial-scale=1
----
-
-<div id="top">
-
-<div id="titlearea">
-
 <table data-cellspacing="0" data-cellpadding="0">
 <colgroup>
 <col style="width: 100%" />
@@ -27,93 +14,24 @@ Copyright maintenance tool for C/CPP/Python/Typescript files
 </tbody>
 </table>
 
-</div>
-
-<div id="main-nav">
-
-</div>
-
-<div id="MSearchSelectWindow"
-onmouseover="return searchBox.OnSearchSelectShow()"
-onmouseout="return searchBox.OnSearchSelectHide()"
-onkeydown="return searchBox.OnSearchSelectKey(event)">
-
-</div>
-
-<div id="MSearchResultsWindow">
-
-<div id="MSearchResults">
-
-<div class="SRPage">
-
-<div id="SRIndex">
-
-<div id="SRResults">
-
-</div>
-
-<div id="Loading" class="SRStatus">
-
 Loading...
-
-</div>
-
-<div id="Searching" class="SRStatus">
 
 Searching...
 
-</div>
-
-<div id="NoMatches" class="SRStatus">
-
 No Matches
 
-</div>
+-   **copyright\_maintenance\_grocsoftware**
+-   **comment\_block**
+-   <a
+    href="CommentParams"
+    class="el">CommentParams</a>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="nav-path" class="navpath">
-
-- **copyright_maintenance_grocsoftware**
-- **comment_block**
-- <a
-  href="CommentParams"
-  class="el">CommentParams</a>
-
-</div>
-
-</div>
-
-<div class="header">
-
-<div class="summary">
-
-[Static Public Member Functions](#pub-static-methods) \| [Static Public
-Attributes](#pub-static-attribs) \| [List of all
+[Static Public Member Functions](#pub-static-methods) | [Static Public
+Attributes](#pub-static-attribs) | [List of all
 members](CommentParams-members)
 
-</div>
-
-<div class="headertitle">
-
-<div class="title">
-
-copyright_maintenance_grocsoftware.comment_block.CommentParams Class
+copyright\_maintenance\_grocsoftware.comment\_block.CommentParams Class
 Reference
-
-</div>
-
-</div>
-
-</div>
-
-<div class="contents">
 
 Comment marker definitions and static selection methods.
 [More...](CommentParams#details)
@@ -249,21 +167,13 @@ dictionary.<br />
 
 ## Detailed Description
 
-<div class="textblock">
-
 Comment marker definitions and static selection methods.
-
-</div>
 
 ## Member Function Documentation
 
 <span id="adb4421e9fe6580b235e54c0ab2b4deac"></span>
 
-## <span class="permalink">[◆ ](#adb4421e9fe6580b235e54c0ab2b4deac)</span>get_comment_markers()
-
-<div class="memitem">
-
-<div class="memproto">
+## <span class="permalink">[◆ ](#adb4421e9fe6580b235e54c0ab2b4deac)</span>get\_comment\_markers()
 
 <table class="mlabels">
 <colgroup>
@@ -291,16 +201,17 @@ class="mlabel">static</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 Determine the comment marker values from the file name.
 
 Parameters  
-|          |                     |
-|----------|---------------------|
-| filename | (string): File name |
+<table class="params">
+<tbody>
+<tr class="odd">
+<td class="paramname">filename</td>
+<td>(string): File name</td>
+</tr>
+</tbody>
+</table>
 
 <!-- -->
 
@@ -308,19 +219,11 @@ Returns
 dictionary: commentBlockDelim entry that matches the file extension or
 None if no extension match is found
 
-</div>
-
-</div>
-
 ## Member Data Documentation
 
 <span id="a50b0c0fafc9c33428184168e9ef01f5d"></span>
 
 ## <span class="permalink">[◆ ](#a50b0c0fafc9c33428184168e9ef01f5d)</span>batCommentParms
-
-<div class="memitem">
-
-<div class="memproto">
 
 <table class="mlabels">
 <colgroup>
@@ -343,57 +246,25 @@ class="mlabel">static</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 **Initial value:**
-
-<div class="fragment">
-
-<div class="line">
 
 = {<span class="stringliteral">'blockStart'</span>:
 <span class="keywordtype">None</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'blockEnd'</span>:
 <span class="keywordtype">None</span>,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'blockLineStart'</span>:
 <span class="stringliteral">"REM "</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'singleLine'</span>:
 <span class="stringliteral">"REM "</span>}
 
-</div>
-
-</div>
-
 Batch comment marker dictionary.
-
-</div>
-
-</div>
 
 <span id="a56ea57d11c210c751b2440841939b6a6"></span>
 
 ## <span class="permalink">[◆ ](#a56ea57d11c210c751b2440841939b6a6)</span>cCommentParms
-
-<div class="memitem">
-
-<div class="memproto">
 
 <table class="mlabels">
 <colgroup>
@@ -416,57 +287,25 @@ class="mlabel">static</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 **Initial value:**
-
-<div class="fragment">
-
-<div class="line">
 
 = {<span class="stringliteral">'blockStart'</span>:
 <span class="stringliteral">"/\*"</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'blockEnd'</span>:
 <span class="stringliteral">"\*/"</span>,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'blockLineStart'</span>:
 <span class="stringliteral">""</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'singleLine'</span>:
 <span class="stringliteral">"//"</span>}
 
-</div>
-
-</div>
-
 C/C++/Typescript/Javascript comment marker dictionary.
-
-</div>
-
-</div>
 
 <span id="a98601989f38460214f3d69acee368770"></span>
 
 ## <span class="permalink">[◆ ](#a98601989f38460214f3d69acee368770)</span>commentBlockDelim
-
-<div class="memitem">
-
-<div class="memproto">
 
 <table class="mlabels">
 <colgroup>
@@ -489,89 +328,33 @@ class="mlabel">static</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 **Initial value:**
-
-<div class="fragment">
-
-<div class="line">
 
 = {<span class="stringliteral">'.c'</span>: cCommentParms,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'.cpp'</span>: cCommentParms,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'.h'</span>: cCommentParms,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'.hpp'</span>: cCommentParms,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'.js'</span>: cCommentParms,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'.ts'</span>: cCommentParms,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'.py'</span>: pyCommentParms,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'.sh'</span>: shCommentParms,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'.bat'</span>: batCommentParms,
 
-</div>
-
-<div class="line">
-
 }
 
-</div>
-
-</div>
-
 Comment block marker by file extention lookup dictionary.
-
-</div>
-
-</div>
 
 <span id="a7f33d09e00ca67ef1e9d222aecc6fbee"></span>
 
 ## <span class="permalink">[◆ ](#a7f33d09e00ca67ef1e9d222aecc6fbee)</span>pyCommentParms
-
-<div class="memitem">
-
-<div class="memproto">
 
 <table class="mlabels">
 <colgroup>
@@ -594,56 +377,24 @@ class="mlabel">static</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 **Initial value:**
-
-<div class="fragment">
-
-<div class="line">
 
 = {<span class="stringliteral">'blockStart'</span>:
 <span class="stringliteral">"\\\\\\"</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'blockEnd'</span>:<span class="stringliteral">"\\\\\\"</span>,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'blockLineStart'</span>:
 <span class="stringliteral">""</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'singleLine'</span>:
 <span class="stringliteral">"#"</span>}
 
-</div>
-
-</div>
-
 Python comment marker dictionary.
-
-</div>
-
-</div>
 
 <span id="a6cf5f5507a5b4350d7d9b833e35f4cb7"></span>
 
 ## <span class="permalink">[◆ ](#a6cf5f5507a5b4350d7d9b833e35f4cb7)</span>shCommentParms
-
-<div class="memitem">
-
-<div class="memproto">
 
 <table class="mlabels">
 <colgroup>
@@ -666,57 +417,27 @@ class="mlabel">static</span></span></td>
 </tbody>
 </table>
 
-</div>
-
-<div class="memdoc">
-
 **Initial value:**
-
-<div class="fragment">
-
-<div class="line">
 
 = {<span class="stringliteral">'blockStart'</span>:
 <span class="keywordtype">None</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'blockEnd'</span>:
 <span class="keywordtype">None</span>,
-
-</div>
-
-<div class="line">
 
 <span class="stringliteral">'blockLineStart'</span>:
 <span class="stringliteral">"#"</span>,
 
-</div>
-
-<div class="line">
-
 <span class="stringliteral">'singleLine'</span>:
 <span class="stringliteral">"#"</span>}
 
-</div>
-
-</div>
-
 Bash shell comment marker dictionary.
-
-</div>
-
-</div>
 
 ------------------------------------------------------------------------
 
 The documentation for this class was generated from the following file:
 
-- src/copyright_maintenance_grocsoftware/**comment_block.py**
-
-</div>
+-   src/copyright\_maintenance\_grocsoftware/**comment\_block.py**
 
 ------------------------------------------------------------------------
 
