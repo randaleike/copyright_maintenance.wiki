@@ -104,7 +104,7 @@ Class Index
 
 <span id="letter_C">C</span>
 <a
-href="./CommentBlock.md"
+href="CommentBlock"
 class="el">CommentBlock</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
