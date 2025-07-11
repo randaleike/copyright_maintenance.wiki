@@ -102,9 +102,9 @@ Class Index
 
 <div class="classindex">
 
-<span id="letter_C">C</span>  
+<span id="letter_C">C</span>
 <a
-href="CommentBlock.md"
+href="./CommentBlock.md"
 class="el">CommentBlock</a>
 (copyright_maintenance_grocsoftware.comment_block)
 
@@ -155,7 +155,7 @@ class="el">CopyrightYearsList</a>
 
 <!-- -->
 
-<span id="letter_G">G</span>  
+<span id="letter_G">G</span>
 <a
 href="GetFileSystemYears.md"
 class="el">GetFileSystemYears</a>
@@ -168,7 +168,7 @@ class="el">GetGitArchiveFileYears</a>
 
 <!-- -->
 
-<span id="letter_L">L</span>  
+<span id="letter_L">L</span>
 <a
 href="LinuxShell.md"
 class="el">LinuxShell</a>
@@ -176,7 +176,7 @@ class="el">LinuxShell</a>
 
 <!-- -->
 
-<span id="letter_S">S</span>  
+<span id="letter_S">S</span>
 <a
 href="copyright__tools_1_1SubTextMarker.md"
 class="el">SubTextMarker</a>
@@ -184,7 +184,7 @@ class="el">SubTextMarker</a>
 
 <!-- -->
 
-<span id="letter_T">T</span>  
+<span id="letter_T">T</span>
 <a
 href="TextFileCommentBlock.md"
 class="el">TextFileCommentBlock</a>
@@ -192,7 +192,7 @@ class="el">TextFileCommentBlock</a>
 
 <!-- -->
 
-<span id="letter_W">W</span>  
+<span id="letter_W">W</span>
 <a
 href="WindowsPowerShell.md"
 class="el">WindowsPowerShell</a>
