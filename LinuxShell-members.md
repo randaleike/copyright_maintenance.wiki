@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **oscmdshell**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md"
+  href="LinuxShell.md"
   class="el">LinuxShell</a>
 
 </div>
@@ -105,21 +105,21 @@ copyright_maintenance_grocsoftware.oscmdshell.LinuxShell Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md"
+href="LinuxShell.md"
 class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>,
 including all inherited members.
 
 |                                                                                                                     |                                                                                   |     |
 |---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----|
 | <a                                                                                                                  
- href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md#a9161cf9c7270fa92e9d734404f63a233"  
+ href="LinuxShell.md#a9161cf9c7270fa92e9d734404f63a233"  
  class="el">seach_file</a>(self, str input_file_name, str searchregx)                                                 | <a                                                                                
-                                                                                                                       href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md"  
+                                                                                                                       href="LinuxShell.md"  
                                                                                                                        class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>            |     |
 | <a                                                                                                                  
- href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md#a6155751233807012dab98ddb8e49b508"  
+ href="LinuxShell.md#a6155751233807012dab98ddb8e49b508"  
  class="el">stream_edit</a>(self, str input_file_name, str searchregx, str replaceregx, str output_file_name=None)    | <a                                                                                
-                                                                                                                       href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1LinuxShell.md"  
+                                                                                                                       href="LinuxShell.md"  
                                                                                                                        class="el">copyright_maintenance_grocsoftware.oscmdshell.LinuxShell</a>            |     |
 
 </div>

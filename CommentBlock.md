@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **comment_block**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md"
+  href="CommentBlock.md"
   class="el">CommentBlock</a>
 
 </div>
@@ -97,7 +97,7 @@ No Matches
 [Public Member Functions](#pub-methods) \| [Public
 Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
 \| [Protected Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock-members.md)
+members](CommentBlock-members.md)
 
 </div>
 
@@ -117,7 +117,7 @@ Reference
 <div class="contents">
 
 Identify the start and end of a comment block.
-[More...](classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#details)
+[More...](CommentBlock.md#details)
 
 <div class="dynheader">
 
@@ -131,7 +131,7 @@ copyright_maintenance_grocsoftware.comment_block.CommentBlock:
 <div class="center">
 
 <img
-src="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock__inherit__graph.png"
+src="CommentBlock__inherit__graph.png"
 data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8comment__block_8CommentBlock_inherit__map"
 alt="Inheritance graph" />
@@ -158,7 +158,7 @@ class="even memitem:aa0ec13b9b779b6a37f2a4b6e29a12649">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#aa0ec13b9b779b6a37f2a4b6e29a12649"
+href="CommentBlock.md#aa0ec13b9b779b6a37f2a4b6e29a12649"
 class="el">__init__</a> (self, input_file, dict
 comment_markers=None)</td>
 </tr>
@@ -175,7 +175,7 @@ class="odd memitem:a18bf69dd1ed8de0b1224cce62327b2b1">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#a18bf69dd1ed8de0b1224cce62327b2b1"
+href="CommentBlock.md#a18bf69dd1ed8de0b1224cce62327b2b1"
 class="el">is_current_line_comment_start</a> (self, str
 current_line)</td>
 </tr>
@@ -193,7 +193,7 @@ class="even memitem:a9ea821a6a3d20877a7c0e724e5a6d473">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#a9ea821a6a3d20877a7c0e724e5a6d473"
+href="CommentBlock.md#a9ea821a6a3d20877a7c0e724e5a6d473"
 class="el">is_current_line_comment_end</a> (self, str current_line)</td>
 </tr>
 <tr class="odd memdesc:a9ea821a6a3d20877a7c0e724e5a6d473">
@@ -210,7 +210,7 @@ class="odd memitem:acb303d68ad3dd6289199e43fe187aa8f">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#acb303d68ad3dd6289199e43fe187aa8f"
+href="CommentBlock.md#acb303d68ad3dd6289199e43fe187aa8f"
 class="el">find_next_comment_block</a> (self)</td>
 </tr>
 <tr class="even memdesc:acb303d68ad3dd6289199e43fe187aa8f">
@@ -322,7 +322,7 @@ class="even memitem:aeb8a215eb794f263252564bb6622a05f">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#aeb8a215eb794f263252564bb6622a05f"
+href="CommentBlock.md#aeb8a215eb794f263252564bb6622a05f"
 class="el">_is_previous_line_comment_start</a> (self, str previous_line,
 str current_line)</td>
 </tr>
@@ -340,7 +340,7 @@ class="odd memitem:ad113ae023cf7462288dcada616b988cc">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#ad113ae023cf7462288dcada616b988cc"
+href="CommentBlock.md#ad113ae023cf7462288dcada616b988cc"
 class="el">_is_previous_line_comment_end</a> (self, str previous_line,
 str current_line)</td>
 </tr>
@@ -426,7 +426,7 @@ Parameters
 | comment_markers | (CommentBlockDelim element): Comment deliminter markers for the input file type. |
 
 Reimplemented in <a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#a3ca86a2eaa85293a79945de9eabb520e"
+href="CopyrightCommentBlock.md#a3ca86a2eaa85293a79945de9eabb520e"
 class="el">copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock</a>.
 
 </div>

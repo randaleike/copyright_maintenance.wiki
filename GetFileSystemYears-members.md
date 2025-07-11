@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **file_dates**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"
+  href="GetFileSystemYears.md"
   class="el">GetFileSystemYears</a>
 
 </div>
@@ -106,31 +106,31 @@ List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"
+href="GetFileSystemYears.md"
 class="el">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>,
 including all inherited members.
 
 |                                                                                                                              |                                                                                            |                                       |
 |------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#a2d8df3048faeb2b71d5f76ccc4960f3c"  
+ href="GetFileSystemYears.md#a2d8df3048faeb2b71d5f76ccc4960f3c"  
  class="el">__init__</a>(self, str file_path)                                                                                  | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"  
+                                                                                                                                href="GetFileSystemYears.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>             |                                       |
 | **\_file_path** (defined in <a                                                                                               
- href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"                                    
+ href="GetFileSystemYears.md"                                    
  class="el">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>)                                              | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"  
+                                                                                                                                href="GetFileSystemYears.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#a1ac871cbcc757a8f27c5f5ed2a0bf7d0"  
+ href="GetFileSystemYears.md#a1ac871cbcc757a8f27c5f5ed2a0bf7d0"  
  class="el">cvt_timestamp_to_year</a>(self, float seconds)                                                                     | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"  
+                                                                                                                                href="GetFileSystemYears.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>             |                                       |
 | <a                                                                                                                           
- href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#aa935889ddb0ced80dcf1b95c4c364239"  
+ href="GetFileSystemYears.md#aa935889ddb0ced80dcf1b95c4c364239"  
  class="el">get_file_years</a>(self)                                                                                           | <a                                                                                         
-                                                                                                                                href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"  
+                                                                                                                                href="GetFileSystemYears.md"  
                                                                                                                                 class="el">copyright_maintenance_grocsoftware.file_dates.GetFileSystemYears</a>             |                                       |
 
 </div>

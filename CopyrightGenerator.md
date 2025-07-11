@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **copyright_generator**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md"
+  href="CopyrightGenerator.md"
   class="el">CopyrightGenerator</a>
 
 </div>
@@ -98,7 +98,7 @@ No Matches
 Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
 \| [Static Protected Member Functions](#pro-static-methods) \| [List of
 all
-members](classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator-members.md)
+members](CopyrightGenerator-members.md)
 
 </div>
 
@@ -118,7 +118,7 @@ Class Reference
 <div class="contents">
 
 Copyright message generator.
-[More...](classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#details)
+[More...](CopyrightGenerator.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -138,7 +138,7 @@ data-valign="top"><span id="a81bf19aabd139d224d0e5caefde31dae"></span>
  </td>
 <td class="memItemRight" data-valign="bottom"><strong>__init__</strong>
 (self, <a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a321a0c26ddc10802d922a539396d937f"
+href="CopyrightGenerator.md#a321a0c26ddc10802d922a539396d937f"
 class="el">parser</a>=None)</td>
 </tr>
 <tr class="odd memdesc:a81bf19aabd139d224d0e5caefde31dae">
@@ -154,7 +154,7 @@ class="odd memitem:a8858b4fd8e41314ca845531b7b854b0f">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a8858b4fd8e41314ca845531b7b854b0f"
+href="CopyrightGenerator.md#a8858b4fd8e41314ca845531b7b854b0f"
 class="el">get_new_copyright_msg</a> (self, int create_year, int
 last_modify_year=None)</td>
 </tr>
@@ -172,7 +172,7 @@ class="even memitem:a9d0859544cad7398c8e61496433a77a4">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a9d0859544cad7398c8e61496433a77a4"
+href="CopyrightGenerator.md#a9d0859544cad7398c8e61496433a77a4"
 class="el">create_copyright_transition</a> (self, int create_year, int
 transition_year, int last_modify_year, str new_owner)</td>
 </tr>
@@ -191,7 +191,7 @@ class="odd memitem:a6d647b56d7b0c130fd308411edb08afa">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a6d647b56d7b0c130fd308411edb08afa"
+href="CopyrightGenerator.md#a6d647b56d7b0c130fd308411edb08afa"
 class="el">add_copyright_owner</a> (self, int create_year, int
 last_modify_year, str new_owner)</td>
 </tr>
@@ -210,7 +210,7 @@ class="even memitem:a3b57d9cb8e7881f61f6bd8f2a67fa86b">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a3b57d9cb8e7881f61f6bd8f2a67fa86b"
+href="CopyrightGenerator.md#a3b57d9cb8e7881f61f6bd8f2a67fa86b"
 class="el">create_new_copyright</a> (self, str owner, int create_year,
 int last_modify_year=None)</td>
 </tr>
@@ -272,7 +272,7 @@ class="even memitem:aa370e62539c856256d561021baceac75">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#aa370e62539c856256d561021baceac75"
+href="CopyrightGenerator.md#aa370e62539c856256d561021baceac75"
 class="el">_get_new_copyright_msg</a> (self, int create_year, int
 last_modify_year=None)</td>
 </tr>
@@ -290,7 +290,7 @@ class="odd memitem:a9cc15b1617e72dd5c72ea0bc33235ae4">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a9cc15b1617e72dd5c72ea0bc33235ae4"
+href="CopyrightGenerator.md#a9cc15b1617e72dd5c72ea0bc33235ae4"
 class="el">_get_default_copyright_msg</a> (self, int create_year, int
 last_modify_year=None)</td>
 </tr>
@@ -322,7 +322,7 @@ class="even memitem:a369e7dc9ed1b18610e3adf5df37012cd">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1copyright__generator_1_1CopyrightGenerator.md#a369e7dc9ed1b18610e3adf5df37012cd"
+href="CopyrightGenerator.md#a369e7dc9ed1b18610e3adf5df37012cd"
 class="el">_is_multi_year</a> (int create_year, int
 last_modify_year=None)</td>
 </tr>

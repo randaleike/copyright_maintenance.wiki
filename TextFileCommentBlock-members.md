@@ -81,7 +81,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **comment_block**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"
+  href="TextFileCommentBlock.md"
   class="el">TextFileCommentBlock</a>
 
 </div>
@@ -106,51 +106,51 @@ Member List
 <div class="contents">
 
 This is the complete list of members for <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"
+href="TextFileCommentBlock.md"
 class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>,
 including all inherited members.
 
 |                                                                                                                                   |                                                                                                 |                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------|
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#af4cf4ebb2e3bfcc8fc3cb59d5d0601ea"  
+ href="TextFileCommentBlock.md#af4cf4ebb2e3bfcc8fc3cb59d5d0601ea"  
  class="el">__init__</a>(self, input_file)                                                                                          | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             |                                       |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#a9117bf3b251ceb18755e233559c6f8ed"  
+ href="TextFileCommentBlock.md#a9117bf3b251ceb18755e233559c6f8ed"  
  class="el">_foundtext_start</a>                                                                                                    | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#a175b9bf99fdec05110e64980e5e7997f"  
+ href="TextFileCommentBlock.md#a175b9bf99fdec05110e64980e5e7997f"  
  class="el">_input_file</a>                                                                                                         | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             | <span class="mlabel">protected</span> |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#a6ae6f5de9d7a4a9f980d497e87d1c47d"  
+ href="TextFileCommentBlock.md#a6ae6f5de9d7a4a9f980d497e87d1c47d"  
  class="el">comment_blk_eol_off</a>                                                                                                 | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             |                                       |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#a0cdcb7453f2d4eaa35bd51c1819a3396"  
+ href="TextFileCommentBlock.md#a0cdcb7453f2d4eaa35bd51c1819a3396"  
  class="el">comment_blk_strt_off</a>                                                                                                | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             |                                       |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#ab331292f17b8bd1a1652e21731d2b07e"  
+ href="TextFileCommentBlock.md#ab331292f17b8bd1a1652e21731d2b07e"  
  class="el">find_next_comment_block</a>(self)                                                                                       | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             |                                       |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#a84c6a6253746a5745cc8198f375635bb"  
+ href="TextFileCommentBlock.md#a84c6a6253746a5745cc8198f375635bb"  
  class="el">is_current_line_comment_end</a>(self, str current_line)                                                                 | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             |                                       |
 | <a                                                                                                                                
- href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md#a2b5e9249a072da9942cdddf71bffcd79"  
+ href="TextFileCommentBlock.md#a2b5e9249a072da9942cdddf71bffcd79"  
  class="el">is_current_line_comment_start</a>(self, str current_line)                                                               | <a                                                                                              
-                                                                                                                                     href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1TextFileCommentBlock.md"  
+                                                                                                                                     href="TextFileCommentBlock.md"  
                                                                                                                                      class="el">copyright_maintenance_grocsoftware.comment_block.TextFileCommentBlock</a>             |                                       |
 
 </div>

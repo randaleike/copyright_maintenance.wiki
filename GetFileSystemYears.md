@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **file_dates**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md"
+  href="GetFileSystemYears.md"
   class="el">GetFileSystemYears</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Public Member Functions](#pub-methods) \| [Protected
 Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears-members.md)
+members](GetFileSystemYears-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Reference
 <div class="contents">
 
 File system creation and last modification identification class.
-[More...](classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#details)
+[More...](GetFileSystemYears.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -134,7 +134,7 @@ class="even memitem:a2d8df3048faeb2b71d5f76ccc4960f3c">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#a2d8df3048faeb2b71d5f76ccc4960f3c"
+href="GetFileSystemYears.md#a2d8df3048faeb2b71d5f76ccc4960f3c"
 class="el">__init__</a> (self, str file_path)</td>
 </tr>
 <tr class="odd memdesc:a2d8df3048faeb2b71d5f76ccc4960f3c">
@@ -150,7 +150,7 @@ class="odd memitem:a1ac871cbcc757a8f27c5f5ed2a0bf7d0">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">str </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#a1ac871cbcc757a8f27c5f5ed2a0bf7d0"
+href="GetFileSystemYears.md#a1ac871cbcc757a8f27c5f5ed2a0bf7d0"
 class="el">cvt_timestamp_to_year</a> (self, float seconds)</td>
 </tr>
 <tr class="even memdesc:a1ac871cbcc757a8f27c5f5ed2a0bf7d0">
@@ -167,7 +167,7 @@ class="even memitem:aa935889ddb0ced80dcf1b95c4c364239">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1file__dates_1_1GetFileSystemYears.md#aa935889ddb0ced80dcf1b95c4c364239"
+href="GetFileSystemYears.md#aa935889ddb0ced80dcf1b95c4c364239"
 class="el">get_file_years</a> (self)</td>
 </tr>
 <tr class="odd memdesc:aa935889ddb0ced80dcf1b95c4c364239">

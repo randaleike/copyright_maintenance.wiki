@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **oscmdshell**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell.md"
+  href="WindowsPowerShell.md"
   class="el">WindowsPowerShell</a>
 
 </div>
@@ -96,7 +96,7 @@ No Matches
 
 [Public Member Functions](#pub-methods) \| [Protected
 Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell-members.md)
+members](WindowsPowerShell-members.md)
 
 </div>
 
@@ -116,7 +116,7 @@ Reference
 <div class="contents">
 
 Windows shell version.
-[More...](classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell.md#details)
+[More...](WindowsPowerShell.md#details)
 
 <table class="memberdecls">
 <colgroup>
@@ -150,7 +150,7 @@ class="odd memitem:ada39c484d9e0021e975a83e7ac5a9505">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell.md#ada39c484d9e0021e975a83e7ac5a9505"
+href="WindowsPowerShell.md#ada39c484d9e0021e975a83e7ac5a9505"
 class="el">stream_edit</a> (self, str input_file_name, str searchregx,
 str replaceregx, str output_file_name=None)</td>
 </tr>
@@ -167,7 +167,7 @@ class="even memitem:ae5b275ec590b327bedf2729576eb3937">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1oscmdshell_1_1WindowsPowerShell.md#ae5b275ec590b327bedf2729576eb3937"
+href="WindowsPowerShell.md#ae5b275ec590b327bedf2729576eb3937"
 class="el">seach_file</a> (self, str input_file_name, str
 searchregx)</td>
 </tr>

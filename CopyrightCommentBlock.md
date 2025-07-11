@@ -83,7 +83,7 @@ No Matches
 - **copyright_maintenance_grocsoftware**
 - **update_copyright**
 - <a
-  href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md"
+  href="CopyrightCommentBlock.md"
   class="el">CopyrightCommentBlock</a>
 
 </div>
@@ -97,7 +97,7 @@ No Matches
 [Public Member Functions](#pub-methods) \| [Public
 Attributes](#pub-attribs) \| [Protected Member Functions](#pro-methods)
 \| [Protected Attributes](#pro-attribs) \| [List of all
-members](classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock-members.md)
+members](CopyrightCommentBlock-members.md)
 
 </div>
 
@@ -118,7 +118,7 @@ Class Reference
 
 Identify the start and end of a comment blocks and determine if the
 copyright message is in the block(s)
-[More...](classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#details)
+[More...](CopyrightCommentBlock.md#details)
 
 <div class="dynheader">
 
@@ -132,7 +132,7 @@ copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock:
 <div class="center">
 
 <img
-src="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock__inherit__graph.png"
+src="CopyrightCommentBlock__inherit__graph.png"
 data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8update__copyright_8CopyrightCommentBlock_inherit__map"
 alt="Inheritance graph" />
@@ -155,7 +155,7 @@ copyright_maintenance_grocsoftware.update_copyright.CopyrightCommentBlock:
 <div class="center">
 
 <img
-src="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock__coll__graph.png"
+src="CopyrightCommentBlock__coll__graph.png"
 data-border="0"
 usemap="#acopyright__maintenance__grocsoftware_8update__copyright_8CopyrightCommentBlock_coll__map"
 alt="Collaboration graph" />
@@ -182,9 +182,9 @@ class="even memitem:a3ca86a2eaa85293a79945de9eabb520e">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#a3ca86a2eaa85293a79945de9eabb520e"
+href="CopyrightCommentBlock.md#a3ca86a2eaa85293a79945de9eabb520e"
 class="el">__init__</a> (self, <a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#a77cdcb87ba0ffaa41ca257376ce0d0b4"
+href="CopyrightCommentBlock.md#a77cdcb87ba0ffaa41ca257376ce0d0b4"
 class="el">input_file</a>, dict comment_markers=None,
 copyright_parser=None)</td>
 </tr>
@@ -201,7 +201,7 @@ class="odd memitem:abd55a00700212f16024e77b6eb3adb32">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">list </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#abd55a00700212f16024e77b6eb3adb32"
+href="CopyrightCommentBlock.md#abd55a00700212f16024e77b6eb3adb32"
 class="el">find_copyright_blocks</a> (self)</td>
 </tr>
 <tr class="even memdesc:abd55a00700212f16024e77b6eb3adb32">
@@ -213,69 +213,69 @@ class="el">find_copyright_blocks</a> (self)</td>
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr
-class="even inherit_header pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even inherit_header pub_methods_CommentBlock">
 <td colspan="2"
-onclick="javascript:toggleInherit(&#39;pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock&#39;)"><img
+onclick="javascript:toggleInherit(&#39;pub_methods_CommentBlock&#39;)"><img
 src="closed.png" alt="-" /> Public Member Functions inherited from <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md"
+href="CommentBlock.md"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
 </tr>
 <tr id="r_a18bf69dd1ed8de0b1224cce62327b2b1"
-class="odd memitem:a18bf69dd1ed8de0b1224cce62327b2b1 inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memitem:a18bf69dd1ed8de0b1224cce62327b2b1 inherit pub_methods_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#a18bf69dd1ed8de0b1224cce62327b2b1"
+href="CommentBlock.md#a18bf69dd1ed8de0b1224cce62327b2b1"
 class="el">is_current_line_comment_start</a> (self, str
 current_line)</td>
 </tr>
 <tr
-class="even memdesc:a18bf69dd1ed8de0b1224cce62327b2b1 inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memdesc:a18bf69dd1ed8de0b1224cce62327b2b1 inherit pub_methods_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">Determine if the input current line is the start
 of a comment block.<br />
 </td>
 </tr>
 <tr
-class="odd separator:a18bf69dd1ed8de0b1224cce62327b2b1 inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd separator:a18bf69dd1ed8de0b1224cce62327b2b1 inherit pub_methods_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr id="r_a9ea821a6a3d20877a7c0e724e5a6d473"
-class="even memitem:a9ea821a6a3d20877a7c0e724e5a6d473 inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memitem:a9ea821a6a3d20877a7c0e724e5a6d473 inherit pub_methods_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#a9ea821a6a3d20877a7c0e724e5a6d473"
+href="CommentBlock.md#a9ea821a6a3d20877a7c0e724e5a6d473"
 class="el">is_current_line_comment_end</a> (self, str current_line)</td>
 </tr>
 <tr
-class="odd memdesc:a9ea821a6a3d20877a7c0e724e5a6d473 inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memdesc:a9ea821a6a3d20877a7c0e724e5a6d473 inherit pub_methods_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">Check if the line is the end of a comment
 block.<br />
 </td>
 </tr>
 <tr
-class="even separator:a9ea821a6a3d20877a7c0e724e5a6d473 inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even separator:a9ea821a6a3d20877a7c0e724e5a6d473 inherit pub_methods_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr id="r_acb303d68ad3dd6289199e43fe187aa8f"
-class="odd memitem:acb303d68ad3dd6289199e43fe187aa8f inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memitem:acb303d68ad3dd6289199e43fe187aa8f inherit pub_methods_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#acb303d68ad3dd6289199e43fe187aa8f"
+href="CommentBlock.md#acb303d68ad3dd6289199e43fe187aa8f"
 class="el">find_next_comment_block</a> (self)</td>
 </tr>
 <tr
-class="even memdesc:acb303d68ad3dd6289199e43fe187aa8f inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memdesc:acb303d68ad3dd6289199e43fe187aa8f inherit pub_methods_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">Scan the current file from the current location
 to find a copyright comment block.<br />
 </td>
 </tr>
 <tr
-class="odd separator:acb303d68ad3dd6289199e43fe187aa8f inherit pub_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd separator:acb303d68ad3dd6289199e43fe187aa8f inherit pub_methods_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 </tbody>
@@ -331,83 +331,83 @@ data-valign="bottom"><strong>comment_blk_sol_off</strong></td>
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr
-class="odd inherit_header pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd inherit_header pub_attribs_CommentBlock">
 <td colspan="2"
-onclick="javascript:toggleInherit(&#39;pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock&#39;)"><img
+onclick="javascript:toggleInherit(&#39;pub_attribs_CommentBlock&#39;)"><img
 src="closed.png" alt="-" /> Public Attributes inherited from <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md"
+href="CommentBlock.md"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
 </tr>
 <tr id="r_a43f8246a2ea7984c6cd7a7a14084be3f"
-class="even memitem:a43f8246a2ea7984c6cd7a7a14084be3f inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memitem:a43f8246a2ea7984c6cd7a7a14084be3f inherit pub_attribs_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight"
 data-valign="bottom"><strong>comment_blk_strt_off</strong></td>
 </tr>
 <tr
-class="odd memdesc:a43f8246a2ea7984c6cd7a7a14084be3f inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memdesc:a43f8246a2ea7984c6cd7a7a14084be3f inherit pub_attribs_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">File offset of the copyright comment block start
 if found or None if not found.<br />
 </td>
 </tr>
 <tr
-class="even separator:a43f8246a2ea7984c6cd7a7a14084be3f inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even separator:a43f8246a2ea7984c6cd7a7a14084be3f inherit pub_attribs_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr id="r_a94c615989f41df467999c317a5c4a3c4"
-class="odd memitem:a94c615989f41df467999c317a5c4a3c4 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memitem:a94c615989f41df467999c317a5c4a3c4 inherit pub_attribs_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight"
 data-valign="bottom"><strong>comment_blk_eol_off</strong></td>
 </tr>
 <tr
-class="even memdesc:a94c615989f41df467999c317a5c4a3c4 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memdesc:a94c615989f41df467999c317a5c4a3c4 inherit pub_attribs_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">File offset of the copyright comment block end
 end of line if found or None if not found.<br />
 </td>
 </tr>
 <tr
-class="odd separator:a94c615989f41df467999c317a5c4a3c4 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd separator:a94c615989f41df467999c317a5c4a3c4 inherit pub_attribs_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr id="r_a106b17373f7f3d8cdae9b82f3223f693"
-class="even memitem:a106b17373f7f3d8cdae9b82f3223f693 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memitem:a106b17373f7f3d8cdae9b82f3223f693 inherit pub_attribs_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight"
 data-valign="bottom"><strong>comment_blk_sol_off</strong></td>
 </tr>
 <tr
-class="odd memdesc:a106b17373f7f3d8cdae9b82f3223f693 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memdesc:a106b17373f7f3d8cdae9b82f3223f693 inherit pub_attribs_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">File offset of the copyright comment block end
 start of line if found or None if not found.<br />
 </td>
 </tr>
 <tr
-class="even separator:a106b17373f7f3d8cdae9b82f3223f693 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even separator:a106b17373f7f3d8cdae9b82f3223f693 inherit pub_attribs_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr id="r_a05fe149015fdb9e7c86dcfcd593d2262"
-class="odd memitem:a05fe149015fdb9e7c86dcfcd593d2262 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memitem:a05fe149015fdb9e7c86dcfcd593d2262 inherit pub_attribs_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight"
 data-valign="bottom"><strong>comment_data</strong></td>
 </tr>
 <tr
-class="even memdesc:a05fe149015fdb9e7c86dcfcd593d2262 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memdesc:a05fe149015fdb9e7c86dcfcd593d2262 inherit pub_attribs_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">Comment block markers typical for the file
 type.<br />
 </td>
 </tr>
 <tr
-class="odd separator:a05fe149015fdb9e7c86dcfcd593d2262 inherit pub_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd separator:a05fe149015fdb9e7c86dcfcd593d2262 inherit pub_attribs_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 </tbody>
@@ -429,9 +429,9 @@ class="even memitem:ace1a463e64100e733101c67fe489ffc3">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">tuple </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#ace1a463e64100e733101c67fe489ffc3"
+href="CopyrightCommentBlock.md#ace1a463e64100e733101c67fe489ffc3"
 class="el">_is_copyright_comment_block</a> (self, int <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#a43f8246a2ea7984c6cd7a7a14084be3f"
+href="CommentBlock.md#a43f8246a2ea7984c6cd7a7a14084be3f"
 class="el">comment_blk_strt_off</a>, int comment_blk_end_off)</td>
 </tr>
 <tr class="odd memdesc:ace1a463e64100e733101c67fe489ffc3">
@@ -448,7 +448,7 @@ class="odd memitem:a3d58cd3236a6833c48983343f855ab00">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">dict </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1update__copyright_1_1CopyrightCommentBlock.md#a3d58cd3236a6833c48983343f855ab00"
+href="CopyrightCommentBlock.md#a3d58cd3236a6833c48983343f855ab00"
 class="el">_is_find_next_copyright_block</a> (self)</td>
 </tr>
 <tr class="even memdesc:a3d58cd3236a6833c48983343f855ab00">
@@ -461,51 +461,51 @@ to find a copyright comment block.<br />
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr
-class="even inherit_header pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even inherit_header pro_methods_CommentBlock">
 <td colspan="2"
-onclick="javascript:toggleInherit(&#39;pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock&#39;)"><img
+onclick="javascript:toggleInherit(&#39;pro_methods_CommentBlock&#39;)"><img
 src="closed.png" alt="-" /> Protected Member Functions inherited from <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md"
+href="CommentBlock.md"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
 </tr>
 <tr id="r_aeb8a215eb794f263252564bb6622a05f"
-class="odd memitem:aeb8a215eb794f263252564bb6622a05f inherit pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memitem:aeb8a215eb794f263252564bb6622a05f inherit pro_methods_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#aeb8a215eb794f263252564bb6622a05f"
+href="CommentBlock.md#aeb8a215eb794f263252564bb6622a05f"
 class="el">_is_previous_line_comment_start</a> (self, str previous_line,
 str current_line)</td>
 </tr>
 <tr
-class="even memdesc:aeb8a215eb794f263252564bb6622a05f inherit pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memdesc:aeb8a215eb794f263252564bb6622a05f inherit pro_methods_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">Check if the previous line is the start of a
 comment block.<br />
 </td>
 </tr>
 <tr
-class="odd separator:aeb8a215eb794f263252564bb6622a05f inherit pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd separator:aeb8a215eb794f263252564bb6622a05f inherit pro_methods_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr id="r_ad113ae023cf7462288dcada616b988cc"
-class="even memitem:ad113ae023cf7462288dcada616b988cc inherit pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memitem:ad113ae023cf7462288dcada616b988cc inherit pro_methods_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top">bool </td>
 <td class="memItemRight" data-valign="bottom"><a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#ad113ae023cf7462288dcada616b988cc"
+href="CommentBlock.md#ad113ae023cf7462288dcada616b988cc"
 class="el">_is_previous_line_comment_end</a> (self, str previous_line,
 str current_line)</td>
 </tr>
 <tr
-class="odd memdesc:ad113ae023cf7462288dcada616b988cc inherit pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memdesc:ad113ae023cf7462288dcada616b988cc inherit pro_methods_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">Check if the previous line is the end of a
 comment block.<br />
 </td>
 </tr>
 <tr
-class="even separator:ad113ae023cf7462288dcada616b988cc inherit pro_methods_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even separator:ad113ae023cf7462288dcada616b988cc inherit pro_methods_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 </tbody>
@@ -556,29 +556,29 @@ entries found.<br />
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 <tr
-class="even inherit_header pro_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even inherit_header pro_attribs_CommentBlock">
 <td colspan="2"
-onclick="javascript:toggleInherit(&#39;pro_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock&#39;)"><img
+onclick="javascript:toggleInherit(&#39;pro_attribs_CommentBlock&#39;)"><img
 src="closed.png" alt="-" /> Protected Attributes inherited from <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md"
+href="CommentBlock.md"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a></td>
 </tr>
 <tr id="r_a985aec8e0ec5bb740acaae25a17e6750"
-class="odd memitem:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd memitem:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_CommentBlock">
 <td class="memItemLeft" style="text-align: right;"
 data-valign="top"> </td>
 <td class="memItemRight"
 data-valign="bottom"><strong>_input_file</strong></td>
 </tr>
 <tr
-class="even memdesc:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="even memdesc:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_CommentBlock">
 <td class="mdescLeft"> </td>
 <td class="mdescRight">File to parse and look for the copyright
 message.<br />
 </td>
 </tr>
 <tr
-class="odd separator:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock">
+class="odd separator:a985aec8e0ec5bb740acaae25a17e6750 inherit pro_attribs_CommentBlock">
 <td colspan="2" class="memSeparator"> </td>
 </tr>
 </tbody>
@@ -633,7 +633,7 @@ Returns
 pass
 
 Reimplemented from <a
-href="classcopyright__maintenance__grocsoftware_1_1comment__block_1_1CommentBlock.md#aa0ec13b9b779b6a37f2a4b6e29a12649"
+href="CommentBlock.md#aa0ec13b9b779b6a37f2a4b6e29a12649"
 class="el">copyright_maintenance_grocsoftware.comment_block.CommentBlock</a>.
 
 </div>
